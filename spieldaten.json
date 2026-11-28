@@ -604,16 +604,40 @@
           "datumAnzeige": "28.11.2026",
           "anstoss": "13:00",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [
             "smugglerauftrag"
           ],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen. Smugglerauftrag zum 13. Spieltag der 2. Bundesliga.",
           "quelleStand": "2026-09-10",
           "heimTeamId": "dynamo-dresden",
-          "auswaertsTeamId": "st-pauli"
+          "auswaertsTeamId": "st-pauli",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-11-28T14:45:53.586Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 17,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 33,
+                "prozent": 51.6
+              },
+              "2": {
+                "anzahl": 18,
+                "prozent": 28.1
+              },
+              "X": {
+                "anzahl": 13,
+                "prozent": 20.3
+              }
+            }
+          },
+          "aktualisiertAm": "2026-11-28T14:45:53.586Z"
         },
         {
           "id": "sma-2026-27-14-125",
@@ -5557,7 +5581,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-11-27T22:22:59.915Z",
+            "stand": "2026-11-27T22:34:17.475Z",
             "abgegeben": 68,
             "nichtAbgegeben": 13,
             "verborgen": 0,
@@ -5576,7 +5600,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-11-27T22:22:59.915Z"
+          "aktualisiertAm": "2026-11-27T22:34:17.475Z"
         },
         {
           "id": "bl-2026-27-11-099",
@@ -16363,6 +16387,6 @@
       ]
     }
   ],
-  "datenVersion": 110,
-  "aktualisiert": "2026-11-27"
+  "datenVersion": 111,
+  "aktualisiert": "2026-11-28"
 }
