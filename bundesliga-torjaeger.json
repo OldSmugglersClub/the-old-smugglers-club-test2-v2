@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 55,
-  "aktualisiert": "2026-11-27",
+  "datenVersion": 57,
+  "aktualisiert": "2026-11-29",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -12,10 +12,18 @@
     },
     {
       "name": "P. Schick",
-      "tore": 9
+      "tore": 10
+    },
+    {
+      "name": "Younes Ebnoutalib",
+      "tore": 7
     },
     {
       "name": "M. Gregoritsch",
+      "tore": 7
+    },
+    {
+      "name": "P. Tietz",
       "tore": 7
     },
     {
@@ -23,15 +31,19 @@
       "tore": 6
     },
     {
-      "name": "Younes Ebnoutalib",
-      "tore": 6
-    },
-    {
-      "name": "P. Tietz",
+      "name": "I. Matanovic",
       "tore": 6
     },
     {
       "name": "J. Burkardt",
+      "tore": 6
+    },
+    {
+      "name": "F. Nmecha",
+      "tore": 6
+    },
+    {
+      "name": "C. Nkunku",
       "tore": 6
     },
     {
@@ -43,11 +55,11 @@
       "tore": 5
     },
     {
-      "name": "Y. Suzuki",
+      "name": "S. El Mala",
       "tore": 5
     },
     {
-      "name": "I. Matanovic",
+      "name": "Y. Suzuki",
       "tore": 5
     },
     {
@@ -55,11 +67,7 @@
       "tore": 5
     },
     {
-      "name": "F. Nmecha",
-      "tore": 5
-    },
-    {
-      "name": "C. Nkunku",
+      "name": "S. Marino",
       "tore": 5
     },
     {
@@ -67,11 +75,11 @@
       "tore": 4
     },
     {
-      "name": "J. Scally",
+      "name": "M. Krattenmacher",
       "tore": 4
     },
     {
-      "name": "M. Krattenmacher",
+      "name": "J. Scally",
       "tore": 4
     },
     {
@@ -79,7 +87,15 @@
       "tore": 4
     },
     {
+      "name": "M. Eggestein",
+      "tore": 4
+    },
+    {
       "name": "H. Kane",
+      "tore": 4
+    },
+    {
+      "name": "A. Caci",
       "tore": 4
     },
     {
@@ -91,10 +107,6 @@
       "tore": 3
     },
     {
-      "name": "S. El Mala",
-      "tore": 3
-    },
-    {
       "name": "S. Guirassy",
       "tore": 3
     },
@@ -103,11 +115,11 @@
       "tore": 3
     },
     {
-      "name": "Ibrahim Maza",
+      "name": "E. Fernández",
       "tore": 3
     },
     {
-      "name": "M. Eggestein",
+      "name": "Ibrahim Maza",
       "tore": 3
     },
     {
@@ -115,7 +127,15 @@
       "tore": 3
     },
     {
+      "name": "F. Rieder",
+      "tore": 3
+    },
+    {
       "name": "T. Gomis",
+      "tore": 3
+    },
+    {
+      "name": "S. Tigges",
       "tore": 3
     },
     {
@@ -123,7 +143,11 @@
       "tore": 3
     },
     {
-      "name": "A. Caci",
+      "name": "C. Baumgartner",
+      "tore": 3
+    },
+    {
+      "name": "M. Bülter",
       "tore": 3
     },
     {
@@ -143,11 +167,11 @@
       "tore": 2
     },
     {
-      "name": "A. Daghim",
+      "name": "Thijs Dallinga",
       "tore": 2
     },
     {
-      "name": "Thijs Dallinga",
+      "name": "A. Daghim",
       "tore": 2
     },
     {
@@ -155,11 +179,15 @@
       "tore": 2
     },
     {
+      "name": "C. Kofane",
+      "tore": 2
+    },
+    {
       "name": "Cole Campbell",
       "tore": 2
     },
     {
-      "name": "C. Kofane",
+      "name": "A. Kade",
       "tore": 2
     },
     {
@@ -167,7 +195,7 @@
       "tore": 2
     },
     {
-      "name": "A. Kade",
+      "name": "G. Prömel",
       "tore": 2
     },
     {
@@ -179,15 +207,11 @@
       "tore": 2
     },
     {
-      "name": "E. Fernández",
+      "name": "F. Keidel",
       "tore": 2
     },
     {
       "name": "H. Bolin",
-      "tore": 2
-    },
-    {
-      "name": "F. Keidel",
       "tore": 2
     },
     {
@@ -203,7 +227,7 @@
       "tore": 2
     },
     {
-      "name": "F. Rieder",
+      "name": "A. Aouchiche",
       "tore": 2
     },
     {
@@ -247,14 +271,6 @@
       "tore": 2
     },
     {
-      "name": "S. Tigges",
-      "tore": 2
-    },
-    {
-      "name": "S. Marino",
-      "tore": 2
-    },
-    {
       "name": "L. Reis",
       "tore": 2
     },
@@ -287,15 +303,19 @@
       "tore": 2
     },
     {
-      "name": "C. Baumgartner",
-      "tore": 2
-    },
-    {
       "name": "J. Haberer",
       "tore": 2
     },
     {
       "name": "A. Moreira",
+      "tore": 2
+    },
+    {
+      "name": "M. Aebischer",
+      "tore": 2
+    },
+    {
+      "name": "J. Bah",
       "tore": 2
     },
     {
@@ -307,11 +327,11 @@
       "tore": 2
     },
     {
-      "name": "Emmanuel Latte Lath",
+      "name": "L. Querfeld",
       "tore": 1
     },
     {
-      "name": "L. Querfeld",
+      "name": "Emmanuel Latte Lath",
       "tore": 1
     },
     {
@@ -328,10 +348,6 @@
     },
     {
       "name": "D. Stalmach",
-      "tore": 1
-    },
-    {
-      "name": "G. Prömel",
       "tore": 1
     },
     {
@@ -359,15 +375,11 @@
       "tore": 1
     },
     {
-      "name": "M. Wöber",
-      "tore": 1
-    },
-    {
-      "name": "A. Aouchiche",
-      "tore": 1
-    },
-    {
       "name": "R. Gosens",
+      "tore": 1
+    },
+    {
+      "name": "M. Wöber",
       "tore": 1
     },
     {
@@ -387,6 +399,10 @@
       "tore": 1
     },
     {
+      "name": "E. Martel",
+      "tore": 1
+    },
+    {
       "name": "Danny da Costa",
       "tore": 1
     },
@@ -395,15 +411,11 @@
       "tore": 1
     },
     {
-      "name": "E. Martel",
+      "name": "R. Ache",
       "tore": 1
     },
     {
       "name": "N. Capaldo",
-      "tore": 1
-    },
-    {
-      "name": "R. Ache",
       "tore": 1
     },
     {
@@ -431,11 +443,11 @@
       "tore": 1
     },
     {
-      "name": "M. Diaby",
+      "name": "R. Andrich",
       "tore": 1
     },
     {
-      "name": "R. Andrich",
+      "name": "M. Diaby",
       "tore": 1
     },
     {
@@ -571,11 +583,11 @@
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
@@ -587,19 +599,43 @@
       "tore": 1
     },
     {
-      "name": "M. Aebischer",
-      "tore": 1
-    },
-    {
-      "name": "J. Bah",
-      "tore": 1
-    },
-    {
       "name": "M. Friedl",
       "tore": 1
     },
     {
       "name": "K. Diks",
+      "tore": 1
+    },
+    {
+      "name": "Felix Götze",
+      "tore": 1
+    },
+    {
+      "name": "Jano ter Horst",
+      "tore": 1
+    },
+    {
+      "name": "D. Zeitler",
+      "tore": 1
+    },
+    {
+      "name": "G. Vidovic",
+      "tore": 1
+    },
+    {
+      "name": "L. Jaquez",
+      "tore": 1
+    },
+    {
+      "name": "A. Knauff",
+      "tore": 1
+    },
+    {
+      "name": "Y. Keitel",
+      "tore": 1
+    },
+    {
+      "name": "M. Wolf",
       "tore": 1
     }
   ]
