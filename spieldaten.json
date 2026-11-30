@@ -5408,12 +5408,12 @@
           "datumAnzeige": "29.11.2026",
           "anstoss": "19:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-09-10",
+          "quelleStand": "2026-11-30",
           "heimTeamId": "dortmund",
           "auswaertsTeamId": "leverkusen"
         },
@@ -16507,6 +16507,6 @@
       ]
     }
   ],
-  "datenVersion": 113,
-  "aktualisiert": "2026-11-29"
+  "datenVersion": 114,
+  "aktualisiert": "2026-11-30"
 }
