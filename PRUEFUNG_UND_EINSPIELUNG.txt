@@ -1,0 +1,47 @@
+TOSMC KO38 – TEST2v2 – DFB-Pokal-Achtelfinale 2026/2027
+Version TEST2v2 4.9.37 -> 4.9.38, spieldaten.json 114 -> 115
+
+ERSETZEN/ERGÄNZEN IM TEST2v2-REPOSITORY:
+- index.html                         (nur Beschriftung von KO-Terminen in zwei miteinander verbundenen Kacheln)
+- spieldaten.json                    (8 bestätigte Begegnungen, 500 vorherige unverändert)
+- VERSION.txt                        (4.9.38)
+- scripts/ko-runden-import.mjs       (sicherer manueller Import für künftige ausgeloste KO-Runden)
+- datenimport/dfb-pokal-2026-27-achtelfinale.json (prüfbares Quellenmanifest)
+
+NICHT INS REPOSITORY:
+- SHA256SUMS, PRUEFUNG_UND_EINSPIELUNG.txt
+- teams.json, tippspieltage.json, schedule-timeline.js, scripts/ko38-regression.mjs
+  (wurden für Prüfungen verwendet, aber nicht verändert)
+
+ORIGINALQUELLEN:
+- TEST2v2 main zum Prüfbeginn: 776ceee1526e160fa88387e99c8b2898410249e9
+- TEST2v2 index.html: Git-Blob 0272219ae5a1da0e3e06c0fd62e5dcf3a74cb81c
+- TEST2v2 spieldaten.json: Git-Blob 3e6f5a1e4a7b4b34dcfc12bf8cbbf3fd4123263b
+- TEST2v2 VERSION.txt vor Update: 4.9.37
+- TEST2v2 tippspieltage.json: Git-Blob e989e142ed5bbf0e86198b51502345189a696d01
+- DFB Quelle 04.11.2026: https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv
+
+ERFOLGREICHE PRÜFUNGEN:
+- 8 Begegnungen, Daten/Anstoßzeiten/Heim/Auswärts mit offiziellem DFB abgeglichen.
+- 500 vorhandene Spiele semantisch zu 100 % unverändert, 8 neue ID-eindeutige Spiele.
+- Aktiver Spieltag 33/Achtelfinale: in tipsppieltage.json vorhanden und aktiviert.
+- 7-Tage-Anzeige enthält ab 30.11.2026 alle acht Pokalspiele.
+- Schmugglerrat (nächste Mission) verwendet dieselbe Terminquelle.
+- Kein Ergebnis, kein Tipp, keine Wertung, kein Abschluss erzeugt/verändert.
+- Wiederholter Import desselben Spielblocks wird gesperrt.
+- Vier vorhandene Inline-Skripte in index.html: node --check erfolgreich.
+- ZIP-CRC und SHA256SUMS bei Paketbildung geprüft.
+
+BETRIEBSWEISE FÜR KÜNFTIGE AUSLOSUNGEN:
+1. Offizielle Auslosung und genaue Anstoßdaten prüfen; keine Spielpaarungen vorab erfinden.
+2. Neues JSON-Manifest nach datenimport/dfb-pokal-2026-27-achtelfinale.json
+   mit neuer Runde, passender tippspieltagNummer, Quelle und neuer Spiel-ID erstellen.
+3. Nur bei entsprechend angelegter und aktiver Runde mit exakter spielAuswahl
+   node scripts/ko-runden-import.mjs datenimport/NEUE-RUNDE.json NEUE_TEST_VERSION
+   ausführen. Das Werkzeug prüft IDs, Teamstammdaten, Spieltagzuordnung, Daten und Versionssprung.
+4. Neue Dateiänderungen getrennt TEST2v2 prüfen, Sichtfunktion bestätigen; erst danach
+   separaten LIVE-Pfad auf frischer LIVE-Basis durchlaufen.
+5. Das Werkzeug ist absichtlich NICHT automatisch zeitgesteuert; keine Workflows geändert.
+
+HINWEIS: Für zukünftige Runden ist jeweils ein neuer bestätigter Import erforderlich.
+Es gibt keine ungeprüfte automatische Übernahme von Auslosungen.
