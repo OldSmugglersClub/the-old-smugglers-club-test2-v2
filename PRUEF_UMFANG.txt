@@ -1,0 +1,31 @@
+TOSMC TEAM40 · TEST2v2 · Version 4.9.39 · 01.12.2026
+
+AUSSCHLIESSLICH EINZUSPIELEN:
+  highscore.js
+  highscore.html
+  VERSION.txt
+
+Fehler: Die DFB-Pokal-Gesamt-Teamwertung blieb trotz Einzelgesamtpunkten leer,
+weil die zentrale Mitgliederliste die ID majus nicht enthielt.
+
+Korrektur: Explizite, aus den Kicktipp-geprueften Teamkontrollen eindeutig
+ableitbare Fallback-Zuordnung fuer majus -> New Smugglers Team.
+Sie wird nur genutzt, solange die ID in der zentralen Liste fehlt.
+Unbekannte weitere IDs bleiben Sperrgrund, nicht automatisch geraten.
+Die eigentlichen Punkte, Datenbanken und Team-Spieltagswertungen bleiben unveraendert.
+
+Nachweise 01.12.2026:
+  highscore.json DFB-Pokal: 82 Einzelgesamtwertungen, 325 Gesamtpunkte.
+  spielbetrieb.json: 18 Old (88 Punkte), 63 New (235 Punkte); majus fehlt.
+  Kicktipp-kontrollierte Teamwerte: 18 Old (88 Punkte), 64 New (237 Punkte).
+  Majus: 2 Punkte -> eindeutig New.
+  Berechnet: Old 4,89, New 3,70.
+
+Automatischer Test: JavaScript-Syntax; Fixture mit 82 aktuellen Spielern;
+unbekannte weitere ID -> keine stille Freigabe; kanonische Mitgliedschaft
+gewinnt, sobald die ID spaeter eingetragen wird.
+
+Grenze: Anzeige-Reparatur, keine Admin-/DB-Mutation. Langfristig soll der
+produktive Admin alle verifizierten Teammitgliedschaften kanonisch speichern.
+Weitere Wettbewerbe, weitere Mitglieds-IDs, GitHub-Workflows, LIVE und vNext
+bleiben unveraendert. Nach TEST2v2 Sicht-/Funktionsbestaetigung separater LIVE-Schritt.
