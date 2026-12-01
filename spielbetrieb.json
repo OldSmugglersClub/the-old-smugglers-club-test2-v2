@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "datenVersion": 66,
-  "aktualisiertAm": "2026-12-01T20:25:40.414Z",
+  "aktualisiertAm": "2026-12-01T20:57:47.659Z",
   "aktiveSaison": "2026-27",
   "quelle": "TOSMC-Admin 7.1.5 Zwischenstand",
   "regeln": {
@@ -18773,7 +18773,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-01T20:25:40.414Z",
+              "stand": "2026-12-01T20:57:47.659Z",
               "abgegeben": 62,
               "nichtAbgegeben": 20,
               "verborgen": 0,
@@ -18792,7 +18792,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-01T20:25:40.414Z"
+            "aktualisiertAm": "2026-12-01T20:57:47.659Z"
           },
           {
             "id": "dfb-2026-27-af-02",
@@ -18819,7 +18819,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-01T20:25:40.414Z",
+              "stand": "2026-12-01T20:57:47.659Z",
               "abgegeben": 62,
               "nichtAbgegeben": 20,
               "verborgen": 0,
@@ -18838,7 +18838,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-01T20:25:40.414Z"
+            "aktualisiertAm": "2026-12-01T20:57:47.659Z"
           },
           {
             "id": "dfb-2026-27-af-03",
@@ -968047,8 +968047,8 @@
         "wertung": "dfb-pokal",
         "label": "DFB-Pokal",
         "runde": "Achtelfinale",
-        "erstelltAm": "2026-12-01T20:24:55.810Z",
-        "aktualisiertAm": "2026-12-01T20:25:40.564Z",
+        "erstelltAm": "2026-12-01T20:57:04.972Z",
+        "aktualisiertAm": "2026-12-01T20:57:47.817Z",
         "spiele": [
           {
             "id": "dfb-2026-27-af-01",
@@ -968269,7 +968269,7 @@
         ],
         "tippImportHistorie": [],
         "status": "teilweise",
-        "statusErmitteltAm": "2026-12-01T20:24:55.811Z"
+        "statusErmitteltAm": "2026-12-01T20:57:04.972Z"
       }
     ]
   },
