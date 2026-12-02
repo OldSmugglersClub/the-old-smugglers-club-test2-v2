@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T02:12:30.110Z",
+  "updatedAt": "2026-12-02T23:09:19.272Z",
   "imports": [
     {
       "id": "2026-27__smugglerauftrag__1-spieltag__sma-2026-27-auftakt-001-1786299073479",
@@ -1695,15 +1695,15 @@
       }
     },
     {
-      "id": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099-1796004750886",
-      "createdAt": "2026-11-30T02:12:30.110Z",
-      "mode": "test",
+      "id": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099-1796005339048",
+      "createdAt": "2026-11-30T02:22:18.305Z",
+      "mode": "produktiv",
       "valuation": "bundesliga",
       "round": "11. Spieltag",
       "participantCount": 81,
       "oldSmugglers": 18,
       "newSmugglers": 63,
-      "status": "test",
+      "status": "ok",
       "files": {
         "history": {
           "fileName": "the-old-smugglers-club-main.zip",
@@ -1743,6 +1743,59 @@
         },
         "teamMatchdayNew": {
           "fileName": "kicktipp-the-old-smugglers-club-Neue Piraten_11. Spieltag-2026-11-30-02-08-35-+0000.zip",
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08-1796252960202",
+      "createdAt": "2026-12-02T23:09:19.272Z",
+      "mode": "test",
+      "valuation": "dfb-pokal",
+      "round": "Achtelfinale",
+      "participantCount": 83,
+      "oldSmugglers": 18,
+      "newSmugglers": 65,
+      "status": "test",
+      "files": {
+        "history": {
+          "fileName": "the-old-smugglers-club-main.zip",
+          "complete": true
+        },
+        "tips": {
+          "fileName": "kicktipp-the-old-smugglers-club-Tipps-Achtelfinale-2026-12-02-22-46-52-+0000.zip",
+          "complete": true
+        },
+        "overall": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Einzelwertung-2026-12-02-22-46-45-+0000.zip",
+          "complete": true
+        },
+        "matchday": {
+          "fileName": "kicktipp-the-old-smugglers-club-Rangliste-Einzelwertung_Achtelfinale-2026-12-02-22-46-36-+0000.zip",
+          "complete": true
+        },
+        "bonus": {
+          "fileName": "kicktipp-the-old-smugglers-club-Rangliste-Einzelwertung_Bonus-2026-12-02-22-46-59-+0000.zip",
+          "complete": true
+        },
+        "tipper": {
+          "fileName": "kicktipp-the-old-smugglers-club-Tipper-2026-12-02-22-46-26-+0000.zip",
+          "complete": true
+        },
+        "teamOverallOld": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Old Smugglers Team-2026-12-02-22-46-50-+0000.zip",
+          "complete": true
+        },
+        "teamOverallNew": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Neue Piraten-2026-12-02-22-46-47-+0000.zip",
+          "complete": true
+        },
+        "teamMatchdayOld": {
+          "fileName": "kicktipp-the-old-smugglers-club-Old Smugglers Team_Achtelfinale-2026-12-02-22-46-41-+0000.zip",
+          "complete": true
+        },
+        "teamMatchdayNew": {
+          "fileName": "kicktipp-the-old-smugglers-club-Neue Piraten_Achtelfinale-2026-12-02-22-46-39-+0000.zip",
           "complete": true
         }
       }
