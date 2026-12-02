@@ -2,7 +2,7 @@
   "meta": {
     "season": "2026-27",
     "matchday": "DFB-Pokal Achtelfinale",
-    "exportDate": "2026-12-01",
+    "exportDate": "2026-12-02",
     "source": "Kicktipp-Gesamtrangliste – direkter Zwischenstand",
     "privacy": "E-Mail-Adressen werden nicht übernommen.",
     "participantCount": 82,
@@ -17,7 +17,7 @@
         "name": "Olympiakos",
         "bonusPoints": 0,
         "matchdayWins": 1.22,
-        "totalPoints": 346
+        "totalPoints": 348
       },
       {
         "rank": 2,
@@ -25,7 +25,7 @@
         "name": "Dani1893",
         "bonusPoints": 0,
         "matchdayWins": 1.32,
-        "totalPoints": 338
+        "totalPoints": 340
       },
       {
         "rank": 3,
@@ -33,7 +33,7 @@
         "name": "Opipeter",
         "bonusPoints": 0,
         "matchdayWins": 1.25,
-        "totalPoints": 333
+        "totalPoints": 335
       },
       {
         "rank": 4,
@@ -41,23 +41,23 @@
         "name": "PochzerJung",
         "bonusPoints": 5,
         "matchdayWins": 1.94,
-        "totalPoints": 327
+        "totalPoints": 329
       },
       {
         "rank": 5,
+        "participantId": "g-threepwood",
+        "name": "G.Threepwood",
+        "bonusPoints": 5,
+        "matchdayWins": 1.32,
+        "totalPoints": 324
+      },
+      {
+        "rank": 6,
         "participantId": "rk69",
         "name": "RK69",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 319
-      },
-      {
-        "rank": 6,
-        "participantId": "g-threepwood",
-        "name": "G.Threepwood",
-        "bonusPoints": 5,
-        "matchdayWins": 0.82,
-        "totalPoints": 317
+        "totalPoints": 321
       },
       {
         "rank": 7,
@@ -65,7 +65,7 @@
         "name": "mariusv",
         "bonusPoints": 0,
         "matchdayWins": 0.11,
-        "totalPoints": 317
+        "totalPoints": 319
       },
       {
         "rank": 8,
@@ -73,7 +73,7 @@
         "name": "11LE",
         "bonusPoints": 0,
         "matchdayWins": 0.43,
-        "totalPoints": 316
+        "totalPoints": 318
       },
       {
         "rank": 9,
@@ -81,7 +81,7 @@
         "name": "Finch",
         "bonusPoints": 0,
         "matchdayWins": 0.26,
-        "totalPoints": 316
+        "totalPoints": 318
       },
       {
         "rank": 10,
@@ -89,7 +89,7 @@
         "name": "Pauli",
         "bonusPoints": 5,
         "matchdayWins": 0.27,
-        "totalPoints": 315
+        "totalPoints": 317
       },
       {
         "rank": 11,
@@ -97,7 +97,7 @@
         "name": "Xib0o",
         "bonusPoints": 0,
         "matchdayWins": 1.64,
-        "totalPoints": 314
+        "totalPoints": 316
       },
       {
         "rank": 12,
@@ -105,7 +105,7 @@
         "name": "Marius",
         "bonusPoints": 0,
         "matchdayWins": 0.48,
-        "totalPoints": 314
+        "totalPoints": 316
       },
       {
         "rank": 13,
@@ -113,15 +113,15 @@
         "name": "Bigdog",
         "bonusPoints": 0,
         "matchdayWins": 0.29,
-        "totalPoints": 306
+        "totalPoints": 308
       },
       {
         "rank": 14,
         "participantId": "tribuna33",
         "name": "TRIBUNA33",
         "bonusPoints": 0,
-        "matchdayWins": 0.69,
-        "totalPoints": 305
+        "matchdayWins": 0.19,
+        "totalPoints": 307
       },
       {
         "rank": 15,
@@ -129,7 +129,7 @@
         "name": "Mythos",
         "bonusPoints": 0,
         "matchdayWins": 1.59,
-        "totalPoints": 304
+        "totalPoints": 306
       },
       {
         "rank": 16,
@@ -137,7 +137,7 @@
         "name": "Cobra75",
         "bonusPoints": 0,
         "matchdayWins": 0.69,
-        "totalPoints": 304
+        "totalPoints": 306
       },
       {
         "rank": 17,
@@ -145,7 +145,7 @@
         "name": "HandGottes",
         "bonusPoints": 0,
         "matchdayWins": 0.15,
-        "totalPoints": 304
+        "totalPoints": 306
       },
       {
         "rank": 18,
@@ -153,7 +153,7 @@
         "name": "sgbw",
         "bonusPoints": 5,
         "matchdayWins": 0.24,
-        "totalPoints": 302
+        "totalPoints": 304
       },
       {
         "rank": 19,
@@ -161,10 +161,26 @@
         "name": "Gerrit1887",
         "bonusPoints": 0,
         "matchdayWins": 0.17,
-        "totalPoints": 302
+        "totalPoints": 304
       },
       {
         "rank": 20,
+        "participantId": "cobra",
+        "name": "cobra",
+        "bonusPoints": 0,
+        "matchdayWins": 0.07,
+        "totalPoints": 303
+      },
+      {
+        "rank": 21,
+        "participantId": "luki1887",
+        "name": "Luki1887",
+        "bonusPoints": 0,
+        "matchdayWins": 1.31,
+        "totalPoints": 302
+      },
+      {
+        "rank": 22,
         "participantId": "best10",
         "name": "Best10",
         "bonusPoints": 0,
@@ -172,7 +188,15 @@
         "totalPoints": 302
       },
       {
-        "rank": 21,
+        "rank": 23,
+        "participantId": "wildemoni",
+        "name": "WildeMoni",
+        "bonusPoints": 0,
+        "matchdayWins": 1.39,
+        "totalPoints": 301
+      },
+      {
+        "rank": 24,
         "participantId": "eckes2359",
         "name": "Eckes2359",
         "bonusPoints": 0,
@@ -180,39 +204,31 @@
         "totalPoints": 301
       },
       {
-        "rank": 22,
-        "participantId": "cobra",
-        "name": "cobra",
-        "bonusPoints": 0,
-        "matchdayWins": 0.07,
-        "totalPoints": 301
-      },
-      {
-        "rank": 23,
-        "participantId": "luki1887",
-        "name": "Luki1887",
-        "bonusPoints": 0,
-        "matchdayWins": 1.31,
-        "totalPoints": 300
-      },
-      {
-        "rank": 24,
-        "participantId": "wildemoni",
-        "name": "WildeMoni",
-        "bonusPoints": 0,
-        "matchdayWins": 1.39,
-        "totalPoints": 299
-      },
-      {
         "rank": 25,
         "participantId": "bvb09-opam",
         "name": "BvB09-OpaM",
         "bonusPoints": 0,
         "matchdayWins": 0.16,
-        "totalPoints": 298
+        "totalPoints": 300
       },
       {
         "rank": 26,
+        "participantId": "baslermario",
+        "name": "baslermario",
+        "bonusPoints": 0,
+        "matchdayWins": 0.37,
+        "totalPoints": 299
+      },
+      {
+        "rank": 27,
+        "participantId": "waltersen",
+        "name": "Waltersen",
+        "bonusPoints": 0,
+        "matchdayWins": 0.19,
+        "totalPoints": 298
+      },
+      {
+        "rank": 28,
         "participantId": "hardy17",
         "name": "Hardy17",
         "bonusPoints": 5,
@@ -220,28 +236,12 @@
         "totalPoints": 297
       },
       {
-        "rank": 27,
-        "participantId": "baslermario",
-        "name": "baslermario",
-        "bonusPoints": 0,
-        "matchdayWins": 0.37,
-        "totalPoints": 297
-      },
-      {
-        "rank": 28,
-        "participantId": "waltersen",
-        "name": "Waltersen",
-        "bonusPoints": 0,
-        "matchdayWins": 0.19,
-        "totalPoints": 296
-      },
-      {
         "rank": 29,
         "participantId": "maikiliii",
         "name": "Maikiliii",
         "bonusPoints": 0,
         "matchdayWins": 0.19,
-        "totalPoints": 294
+        "totalPoints": 296
       },
       {
         "rank": 30,
@@ -249,7 +249,7 @@
         "name": "dominik1966",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 289
+        "totalPoints": 291
       },
       {
         "rank": 31,
@@ -257,7 +257,7 @@
         "name": "Andy1304",
         "bonusPoints": 0,
         "matchdayWins": 0.74,
-        "totalPoints": 286
+        "totalPoints": 288
       },
       {
         "rank": 32,
@@ -265,30 +265,30 @@
         "name": "ZweikampfGott",
         "bonusPoints": 0,
         "matchdayWins": 0.13,
-        "totalPoints": 285
+        "totalPoints": 287
       },
       {
         "rank": 33,
-        "participantId": "sam-entspender",
-        "name": "SAM_ENTSPENDER",
-        "bonusPoints": 0,
-        "matchdayWins": 0.3,
-        "totalPoints": 283
-      },
-      {
-        "rank": 34,
         "participantId": "playboymarc88",
         "name": "PlayBoyMarc88",
         "bonusPoints": 0,
         "matchdayWins": 0.21,
-        "totalPoints": 283
+        "totalPoints": 285
       },
       {
-        "rank": 35,
+        "rank": 34,
         "participantId": "souvard",
         "name": "Souvard",
         "bonusPoints": 0,
         "matchdayWins": 0.1,
+        "totalPoints": 285
+      },
+      {
+        "rank": 35,
+        "participantId": "sam-entspender",
+        "name": "SAM_ENTSPENDER",
+        "bonusPoints": 0,
+        "matchdayWins": 0.3,
         "totalPoints": 283
       },
       {
@@ -297,31 +297,31 @@
         "name": "Realzaragoza",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 280
+        "totalPoints": 282
       },
       {
         "rank": 37,
-        "participantId": "manuel",
-        "name": "Manuel",
-        "bonusPoints": 0,
-        "matchdayWins": 0.18,
-        "totalPoints": 279
-      },
-      {
-        "rank": 38,
-        "participantId": "tortugasge",
-        "name": "TortugaSGE",
-        "bonusPoints": 0,
-        "matchdayWins": 0.18,
-        "totalPoints": 277
-      },
-      {
-        "rank": 39,
         "participantId": "18amfg99",
         "name": "18AMFG99",
         "bonusPoints": 0,
         "matchdayWins": 0.25,
-        "totalPoints": 276
+        "totalPoints": 281
+      },
+      {
+        "rank": 38,
+        "participantId": "manuel",
+        "name": "Manuel",
+        "bonusPoints": 0,
+        "matchdayWins": 0.18,
+        "totalPoints": 281
+      },
+      {
+        "rank": 39,
+        "participantId": "tortugasge",
+        "name": "TortugaSGE",
+        "bonusPoints": 0,
+        "matchdayWins": 0.18,
+        "totalPoints": 279
       },
       {
         "rank": 40,
@@ -329,7 +329,7 @@
         "name": "Sven_Huhn",
         "bonusPoints": 0,
         "matchdayWins": 0.24,
-        "totalPoints": 276
+        "totalPoints": 278
       },
       {
         "rank": 41,
@@ -337,7 +337,7 @@
         "name": "kleinersachse",
         "bonusPoints": 0,
         "matchdayWins": 0.31,
-        "totalPoints": 273
+        "totalPoints": 275
       },
       {
         "rank": 42,
@@ -345,7 +345,7 @@
         "name": "Flying-Dutchman",
         "bonusPoints": 0,
         "matchdayWins": 0.11,
-        "totalPoints": 270
+        "totalPoints": 275
       },
       {
         "rank": 43,
@@ -353,23 +353,23 @@
         "name": "FloKicker94",
         "bonusPoints": 0,
         "matchdayWins": 0.18,
-        "totalPoints": 268
+        "totalPoints": 270
       },
       {
         "rank": 44,
-        "participantId": "jwfussball",
-        "name": "JWFUSSBALL",
-        "bonusPoints": 0,
-        "matchdayWins": 0.25,
-        "totalPoints": 267
-      },
-      {
-        "rank": 45,
         "participantId": "kevin",
         "name": "Kevin",
         "bonusPoints": 0,
         "matchdayWins": 0.11,
-        "totalPoints": 267
+        "totalPoints": 269
+      },
+      {
+        "rank": 45,
+        "participantId": "oifinger",
+        "name": "Oifinger",
+        "bonusPoints": 5,
+        "matchdayWins": 0.72,
+        "totalPoints": 268
       },
       {
         "rank": 46,
@@ -377,31 +377,31 @@
         "name": "MiKoog",
         "bonusPoints": 0,
         "matchdayWins": 0.47,
-        "totalPoints": 265
+        "totalPoints": 267
       },
       {
         "rank": 47,
+        "participantId": "jwfussball",
+        "name": "JWFUSSBALL",
+        "bonusPoints": 0,
+        "matchdayWins": 0.25,
+        "totalPoints": 267
+      },
+      {
+        "rank": 48,
         "participantId": "glatze583",
         "name": "Glatze583",
         "bonusPoints": 5,
         "matchdayWins": 0.14,
-        "totalPoints": 265
+        "totalPoints": 267
       },
       {
-        "rank": 48,
+        "rank": 49,
         "participantId": "lattenkracher",
         "name": "Lattenkracher",
         "bonusPoints": 5,
         "matchdayWins": 0.27,
-        "totalPoints": 264
-      },
-      {
-        "rank": 49,
-        "participantId": "oifinger",
-        "name": "Oifinger",
-        "bonusPoints": 5,
-        "matchdayWins": 0.72,
-        "totalPoints": 263
+        "totalPoints": 266
       },
       {
         "rank": 50,
@@ -409,7 +409,7 @@
         "name": "AdamJ",
         "bonusPoints": 0,
         "matchdayWins": 0.2,
-        "totalPoints": 263
+        "totalPoints": 265
       },
       {
         "rank": 51,
@@ -417,10 +417,18 @@
         "name": "Stevie26",
         "bonusPoints": 0,
         "matchdayWins": 1.23,
-        "totalPoints": 261
+        "totalPoints": 263
       },
       {
         "rank": 52,
+        "participantId": "vebfriwiwerk",
+        "name": "VebFriwiwerk",
+        "bonusPoints": 0,
+        "matchdayWins": 0.54,
+        "totalPoints": 256
+      },
+      {
+        "rank": 53,
         "participantId": "juri",
         "name": "JuRi",
         "bonusPoints": 0,
@@ -428,7 +436,7 @@
         "totalPoints": 253
       },
       {
-        "rank": 53,
+        "rank": 54,
         "participantId": "gruber",
         "name": "gRuBer",
         "bonusPoints": 0,
@@ -436,7 +444,15 @@
         "totalPoints": 252
       },
       {
-        "rank": 54,
+        "rank": 55,
+        "participantId": "kevinhick",
+        "name": "Kevinhick",
+        "bonusPoints": 0,
+        "matchdayWins": 0.03,
+        "totalPoints": 252
+      },
+      {
+        "rank": 56,
         "participantId": "steff77",
         "name": "Steff77",
         "bonusPoints": 0,
@@ -444,23 +460,15 @@
         "totalPoints": 251
       },
       {
-        "rank": 55,
-        "participantId": "kevinhick",
-        "name": "Kevinhick",
-        "bonusPoints": 0,
-        "matchdayWins": 0.03,
-        "totalPoints": 250
-      },
-      {
-        "rank": 56,
-        "participantId": "vebfriwiwerk",
-        "name": "VebFriwiwerk",
-        "bonusPoints": 0,
-        "matchdayWins": 0.54,
-        "totalPoints": 249
-      },
-      {
         "rank": 57,
+        "participantId": "kev1999",
+        "name": "Kev1999",
+        "bonusPoints": 0,
+        "matchdayWins": 0.3,
+        "totalPoints": 248
+      },
+      {
+        "rank": 58,
         "participantId": "quick",
         "name": "Quick",
         "bonusPoints": 0,
@@ -468,20 +476,12 @@
         "totalPoints": 246
       },
       {
-        "rank": 58,
-        "participantId": "kev1999",
-        "name": "Kev1999",
-        "bonusPoints": 0,
-        "matchdayWins": 0.3,
-        "totalPoints": 243
-      },
-      {
         "rank": 59,
         "participantId": "salas1904",
         "name": "Salas1904",
         "bonusPoints": 0,
         "matchdayWins": 0.16,
-        "totalPoints": 242
+        "totalPoints": 244
       },
       {
         "rank": 60,
@@ -497,7 +497,7 @@
         "name": "MrJensationell",
         "bonusPoints": 5,
         "matchdayWins": 0.17,
-        "totalPoints": 236
+        "totalPoints": 238
       },
       {
         "rank": 62,
@@ -505,7 +505,7 @@
         "name": "Mary-Grace",
         "bonusPoints": 0,
         "matchdayWins": 0.4,
-        "totalPoints": 205
+        "totalPoints": 207
       },
       {
         "rank": 63,
@@ -513,7 +513,7 @@
         "name": "Seboso",
         "bonusPoints": 0,
         "matchdayWins": 0.65,
-        "totalPoints": 203
+        "totalPoints": 205
       },
       {
         "rank": 64,
@@ -521,7 +521,7 @@
         "name": "NurDerSCF",
         "bonusPoints": 0,
         "matchdayWins": 0.16,
-        "totalPoints": 182
+        "totalPoints": 184
       },
       {
         "rank": 65,
@@ -529,7 +529,7 @@
         "name": "Sam2004",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 174
+        "totalPoints": 176
       },
       {
         "rank": 66,
@@ -553,7 +553,7 @@
         "name": "xIMMOx",
         "bonusPoints": 5,
         "matchdayWins": 0.25,
-        "totalPoints": 141
+        "totalPoints": 143
       },
       {
         "rank": 69,
@@ -625,7 +625,7 @@
         "name": "Heini1860",
         "bonusPoints": 0,
         "matchdayWins": 0.5,
-        "totalPoints": 55
+        "totalPoints": 57
       },
       {
         "rank": 78,
@@ -633,7 +633,7 @@
         "name": "Max",
         "bonusPoints": 0,
         "matchdayWins": 0.02,
-        "totalPoints": 48
+        "totalPoints": 50
       },
       {
         "rank": 79,
@@ -665,7 +665,7 @@
         "name": "Majus",
         "bonusPoints": 0,
         "matchdayWins": 0,
-        "totalPoints": 0
+        "totalPoints": 2
       }
     ],
     "matchday": [
@@ -673,49 +673,19 @@
         "rank": 1,
         "participantId": "g-threepwood",
         "name": "G.Threepwood",
-        "points": 12,
+        "points": 14,
         "bonusPoints": 5,
         "matchdayWinner": 0,
-        "totalPoints": 322,
+        "totalPoints": 324,
         "matchdayWins": 1.32,
         "matchdayRank": 1,
         "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 1,
+        "exactHits": 2,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
         "rank": 2,
-        "participantId": "cobra75",
-        "name": "Cobra75",
-        "points": 10,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 309,
-        "matchdayWins": 0.69,
-        "matchdayRank": 2,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 1,
-        "differenceHits": 0,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 2,
-        "participantId": "18amfg99",
-        "name": "18AMFG99",
-        "points": 10,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 284,
-        "matchdayWins": 0.25,
-        "matchdayRank": 2,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 4,
         "participantId": "tribuna33",
         "name": "TRIBUNA33",
         "points": 9,
@@ -723,14 +693,14 @@
         "matchdayWinner": 0,
         "totalPoints": 307,
         "matchdayWins": 0.19,
-        "matchdayRank": 4,
+        "matchdayRank": 2,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 5,
+        "rank": 3,
         "participantId": "flying-dutchman",
         "name": "Flying-Dutchman",
         "points": 8,
@@ -738,14 +708,14 @@
         "matchdayWinner": 0,
         "totalPoints": 275,
         "matchdayWins": 0.11,
-        "matchdayRank": 5,
+        "matchdayRank": 3,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
-        "differenceHits": 1,
-        "tendencyHits": 0
+        "differenceHits": 2,
+        "tendencyHits": 1
       },
       {
-        "rank": 6,
+        "rank": 4,
         "participantId": "opipeter",
         "name": "Opipeter",
         "points": 7,
@@ -753,14 +723,14 @@
         "matchdayWinner": 0,
         "totalPoints": 335,
         "matchdayWins": 1.25,
-        "matchdayRank": 6,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
         "differenceHits": 0,
-        "tendencyHits": 0
+        "tendencyHits": 1
       },
       {
-        "rank": 6,
+        "rank": 4,
         "participantId": "pochzerjung",
         "name": "PochzerJung",
         "points": 7,
@@ -768,59 +738,14 @@
         "matchdayWinner": 0,
         "totalPoints": 329,
         "matchdayWins": 1.94,
-        "matchdayRank": 6,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
         "differenceHits": 0,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 6,
-        "participantId": "mariusv",
-        "name": "mariusv",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 322,
-        "matchdayWins": 0.11,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 6,
-        "participantId": "finch",
-        "name": "Finch",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 321,
-        "matchdayWins": 0.26,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
-        "participantId": "xib0o",
-        "name": "Xib0o",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 319,
-        "matchdayWins": 1.64,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
+        "rank": 4,
         "participantId": "11le",
         "name": "11LE",
         "points": 7,
@@ -828,134 +753,29 @@
         "matchdayWinner": 0,
         "totalPoints": 318,
         "matchdayWins": 0.43,
-        "matchdayRank": 6,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
-        "differenceHits": 0,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 6,
-        "participantId": "marius",
-        "name": "Marius",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 317,
-        "matchdayWins": 0.48,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 2
-      },
-      {
-        "rank": 6,
-        "participantId": "handgottes",
-        "name": "HandGottes",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 309,
-        "matchdayWins": 0.15,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
         "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 6,
-        "participantId": "cobra",
-        "name": "cobra",
+        "rank": 4,
+        "participantId": "cobra75",
+        "name": "Cobra75",
         "points": 7,
         "bonusPoints": 0,
         "matchdayWinner": 0,
         "totalPoints": 306,
-        "matchdayWins": 0.07,
-        "matchdayRank": 6,
+        "matchdayWins": 0.69,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
+        "exactHits": 1,
         "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 6,
-        "participantId": "luki1887",
-        "name": "Luki1887",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 305,
-        "matchdayWins": 1.31,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
-        "participantId": "wildemoni",
-        "name": "WildeMoni",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 304,
-        "matchdayWins": 1.39,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
-        "participantId": "bvb09-opam",
-        "name": "BvB09-OpaM",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 303,
-        "matchdayWins": 0.16,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
-        "participantId": "waltersen",
-        "name": "Waltersen",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 301,
-        "matchdayWins": 0.19,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
-        "participantId": "maikiliii",
-        "name": "Maikiliii",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 299,
-        "matchdayWins": 0.19,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
+        "rank": 4,
         "participantId": "zweikampfgott",
         "name": "ZweikampfGott",
         "points": 7,
@@ -963,29 +783,14 @@
         "matchdayWinner": 0,
         "totalPoints": 287,
         "matchdayWins": 0.13,
-        "matchdayRank": 6,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
-        "differenceHits": 0,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 6,
-        "participantId": "realzaragoza",
-        "name": "Realzaragoza",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 285,
-        "matchdayWins": 0.23,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
         "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 6,
+        "rank": 4,
         "participantId": "souvard",
         "name": "Souvard",
         "points": 7,
@@ -993,104 +798,74 @@
         "matchdayWinner": 0,
         "totalPoints": 285,
         "matchdayWins": 0.1,
-        "matchdayRank": 6,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
         "differenceHits": 0,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 6,
-        "participantId": "manuel",
-        "name": "Manuel",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 284,
-        "matchdayWins": 0.18,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 6,
-        "participantId": "kevin",
-        "name": "Kevin",
+        "rank": 4,
+        "participantId": "18amfg99",
+        "name": "18AMFG99",
         "points": 7,
         "bonusPoints": 0,
         "matchdayWinner": 0,
-        "totalPoints": 272,
-        "matchdayWins": 0.11,
-        "matchdayRank": 6,
+        "totalPoints": 281,
+        "matchdayWins": 0.25,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
+        "differenceHits": 1,
+        "tendencyHits": 2
       },
       {
-        "rank": 6,
-        "participantId": "mikoog",
-        "name": "MiKoog",
+        "rank": 4,
+        "participantId": "oifinger",
+        "name": "Oifinger",
         "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 270,
-        "matchdayWins": 0.47,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 6,
-        "participantId": "adamj",
-        "name": "AdamJ",
-        "points": 7,
-        "bonusPoints": 0,
+        "bonusPoints": 5,
         "matchdayWinner": 0,
         "totalPoints": 268,
-        "matchdayWins": 0.2,
-        "matchdayRank": 6,
+        "matchdayWins": 0.72,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
+        "exactHits": 1,
         "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 6,
-        "participantId": "kev1999",
-        "name": "Kev1999",
+        "rank": 4,
+        "participantId": "vebfriwiwerk",
+        "name": "VebFriwiwerk",
         "points": 7,
         "bonusPoints": 0,
         "matchdayWinner": 0,
-        "totalPoints": 250,
-        "matchdayWins": 0.3,
-        "matchdayRank": 6,
+        "totalPoints": 256,
+        "matchdayWins": 0.54,
+        "matchdayRank": 4,
         "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 6,
-        "participantId": "mary-grace",
-        "name": "Mary-Grace",
-        "points": 7,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 210,
-        "matchdayWins": 0.4,
-        "matchdayRank": 6,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
+        "exactHits": 1,
         "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 29,
+        "rank": 13,
+        "participantId": "marius",
+        "name": "Marius",
+        "points": 6,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 316,
+        "matchdayWins": 0.48,
+        "matchdayRank": 13,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 3
+      },
+      {
+        "rank": 13,
         "participantId": "andy1304",
         "name": "Andy1304",
         "points": 6,
@@ -1098,29 +873,14 @@
         "matchdayWinner": 0,
         "totalPoints": 288,
         "matchdayWins": 0.74,
-        "matchdayRank": 29,
+        "matchdayRank": 13,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 2
+        "tendencyHits": 3
       },
       {
-        "rank": 29,
-        "participantId": "tortugasge",
-        "name": "TortugaSGE",
-        "points": 6,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 280,
-        "matchdayWins": 0.18,
-        "matchdayRank": 29,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 1,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 31,
+        "rank": 15,
         "participantId": "eckes2359",
         "name": "Eckes2359",
         "points": 5,
@@ -1128,59 +888,29 @@
         "matchdayWinner": 0,
         "totalPoints": 301,
         "matchdayWins": 0.74,
-        "matchdayRank": 31,
+        "matchdayRank": 15,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
         "differenceHits": 0,
         "tendencyHits": 0
       },
       {
-        "rank": 31,
-        "participantId": "baslermario",
-        "name": "baslermario",
+        "rank": 15,
+        "participantId": "tortugasge",
+        "name": "TortugaSGE",
         "points": 5,
         "bonusPoints": 0,
         "matchdayWinner": 0,
-        "totalPoints": 300,
-        "matchdayWins": 0.37,
-        "matchdayRank": 31,
+        "totalPoints": 279,
+        "matchdayWins": 0.18,
+        "matchdayRank": 15,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
-        "differenceHits": 0,
+        "differenceHits": 1,
         "tendencyHits": 1
       },
       {
-        "rank": 31,
-        "participantId": "oifinger",
-        "name": "Oifinger",
-        "points": 5,
-        "bonusPoints": 5,
-        "matchdayWinner": 0,
-        "totalPoints": 266,
-        "matchdayWins": 0.72,
-        "matchdayRank": 31,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 1
-      },
-      {
-        "rank": 31,
-        "participantId": "vebfriwiwerk",
-        "name": "VebFriwiwerk",
-        "points": 5,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 254,
-        "matchdayWins": 0.54,
-        "matchdayRank": 31,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 31,
+        "rank": 15,
         "participantId": "gruber",
         "name": "gRuBer",
         "points": 5,
@@ -1188,14 +918,14 @@
         "matchdayWinner": 0,
         "totalPoints": 252,
         "matchdayWins": 0.68,
-        "matchdayRank": 31,
+        "matchdayRank": 15,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 1,
         "differenceHits": 0,
         "tendencyHits": 0
       },
       {
-        "rank": 31,
+        "rank": 15,
         "participantId": "kevinhick",
         "name": "Kevinhick",
         "points": 5,
@@ -1203,29 +933,29 @@
         "matchdayWinner": 0,
         "totalPoints": 252,
         "matchdayWins": 0.03,
-        "matchdayRank": 31,
+        "matchdayRank": 15,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 1,
-        "tendencyHits": 0
-      },
-      {
-        "rank": 31,
-        "participantId": "nurderscf",
-        "name": "NurDerSCF",
-        "points": 5,
-        "bonusPoints": 0,
-        "matchdayWinner": 0,
-        "totalPoints": 185,
-        "matchdayWins": 0.16,
-        "matchdayRank": 31,
-        "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 0,
-        "differenceHits": 0,
         "tendencyHits": 1
       },
       {
-        "rank": 38,
+        "rank": 15,
+        "participantId": "kev1999",
+        "name": "Kev1999",
+        "points": 5,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 248,
+        "matchdayWins": 0.3,
+        "matchdayRank": 15,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 1,
+        "tendencyHits": 1
+      },
+      {
+        "rank": 20,
         "participantId": "olympiakos",
         "name": "Olympiakos",
         "points": 4,
@@ -1233,14 +963,14 @@
         "matchdayWinner": 0,
         "totalPoints": 348,
         "matchdayWins": 1.22,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "dani1893",
         "name": "Dani1893",
         "points": 4,
@@ -1248,14 +978,14 @@
         "matchdayWinner": 0,
         "totalPoints": 340,
         "matchdayWins": 1.32,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "rk69",
         "name": "RK69",
         "points": 4,
@@ -1263,14 +993,44 @@
         "matchdayWinner": 0,
         "totalPoints": 321,
         "matchdayWins": 0.23,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "mariusv",
+        "name": "mariusv",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 319,
+        "matchdayWins": 0.11,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "finch",
+        "name": "Finch",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 318,
+        "matchdayWins": 0.26,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "pauli",
         "name": "Pauli",
         "points": 4,
@@ -1278,14 +1038,29 @@
         "matchdayWinner": 0,
         "totalPoints": 317,
         "matchdayWins": 0.27,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "xib0o",
+        "name": "Xib0o",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 316,
+        "matchdayWins": 1.64,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "bigdog",
         "name": "Bigdog",
         "points": 4,
@@ -1293,14 +1068,14 @@
         "matchdayWinner": 0,
         "totalPoints": 308,
         "matchdayWins": 0.29,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "mythos",
         "name": "Mythos",
         "points": 4,
@@ -1308,14 +1083,29 @@
         "matchdayWinner": 0,
         "totalPoints": 306,
         "matchdayWins": 1.59,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "handgottes",
+        "name": "HandGottes",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 306,
+        "matchdayWins": 0.15,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "sgbw",
         "name": "sgbw",
         "points": 4,
@@ -1323,14 +1113,14 @@
         "matchdayWinner": 0,
         "totalPoints": 304,
         "matchdayWins": 0.24,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "gerrit1887",
         "name": "Gerrit1887",
         "points": 4,
@@ -1338,14 +1128,119 @@
         "matchdayWinner": 0,
         "totalPoints": 304,
         "matchdayWins": 0.17,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "cobra",
+        "name": "cobra",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 303,
+        "matchdayWins": 0.07,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "luki1887",
+        "name": "Luki1887",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 302,
+        "matchdayWins": 1.31,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "wildemoni",
+        "name": "WildeMoni",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 301,
+        "matchdayWins": 1.39,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "bvb09-opam",
+        "name": "BvB09-OpaM",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 300,
+        "matchdayWins": 0.16,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "baslermario",
+        "name": "baslermario",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 299,
+        "matchdayWins": 0.37,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "waltersen",
+        "name": "Waltersen",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 298,
+        "matchdayWins": 0.19,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "maikiliii",
+        "name": "Maikiliii",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 296,
+        "matchdayWins": 0.19,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "dominik1966",
         "name": "dominik1966",
         "points": 4,
@@ -1353,14 +1248,14 @@
         "matchdayWinner": 0,
         "totalPoints": 291,
         "matchdayWins": 0.23,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "playboymarc88",
         "name": "PlayBoyMarc88",
         "points": 4,
@@ -1368,14 +1263,44 @@
         "matchdayWinner": 0,
         "totalPoints": 285,
         "matchdayWins": 0.21,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "realzaragoza",
+        "name": "Realzaragoza",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 282,
+        "matchdayWins": 0.23,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "manuel",
+        "name": "Manuel",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 281,
+        "matchdayWins": 0.18,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "kleinersachse",
         "name": "kleinersachse",
         "points": 4,
@@ -1383,14 +1308,44 @@
         "matchdayWinner": 0,
         "totalPoints": 275,
         "matchdayWins": 0.31,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "kevin",
+        "name": "Kevin",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 269,
+        "matchdayWins": 0.11,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
+        "participantId": "mikoog",
+        "name": "MiKoog",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 267,
+        "matchdayWins": 0.47,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "glatze583",
         "name": "Glatze583",
         "points": 4,
@@ -1398,14 +1353,29 @@
         "matchdayWinner": 0,
         "totalPoints": 267,
         "matchdayWins": 0.14,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "adamj",
+        "name": "AdamJ",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 265,
+        "matchdayWins": 0.2,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "stevie26",
         "name": "Stevie26",
         "points": 4,
@@ -1413,14 +1383,14 @@
         "matchdayWinner": 0,
         "totalPoints": 263,
         "matchdayWins": 1.23,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "salas1904",
         "name": "Salas1904",
         "points": 4,
@@ -1428,14 +1398,14 @@
         "matchdayWinner": 0,
         "totalPoints": 244,
         "matchdayWins": 0.16,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "mrjensationell",
         "name": "MrJensationell",
         "points": 4,
@@ -1443,14 +1413,29 @@
         "matchdayWinner": 0,
         "totalPoints": 238,
         "matchdayWins": 0.17,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "mary-grace",
+        "name": "Mary-Grace",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 207,
+        "matchdayWins": 0.4,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "seboso",
         "name": "Seboso",
         "points": 4,
@@ -1458,14 +1443,29 @@
         "matchdayWinner": 0,
         "totalPoints": 205,
         "matchdayWins": 0.65,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
+        "participantId": "nurderscf",
+        "name": "NurDerSCF",
+        "points": 4,
+        "bonusPoints": 0,
+        "matchdayWinner": 0,
+        "totalPoints": 184,
+        "matchdayWins": 0.16,
+        "matchdayRank": 20,
+        "detailStatus": "folgt-nach-spieltagsabschluss",
+        "exactHits": 0,
+        "differenceHits": 0,
+        "tendencyHits": 2
+      },
+      {
+        "rank": 20,
         "participantId": "sam2004",
         "name": "Sam2004",
         "points": 4,
@@ -1473,14 +1473,14 @@
         "matchdayWinner": 0,
         "totalPoints": 176,
         "matchdayWins": 0.23,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "ximmox",
         "name": "xIMMOx",
         "points": 4,
@@ -1488,14 +1488,14 @@
         "matchdayWinner": 0,
         "totalPoints": 143,
         "matchdayWins": 0.25,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
-        "rank": 38,
+        "rank": 20,
         "participantId": "max",
         "name": "Max",
         "points": 4,
@@ -1503,11 +1503,11 @@
         "matchdayWinner": 0,
         "totalPoints": 50,
         "matchdayWins": 0.02,
-        "matchdayRank": 38,
+        "matchdayRank": 20,
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       {
         "rank": 57,
@@ -1567,7 +1567,7 @@
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 0
+        "tendencyHits": 1
       },
       {
         "rank": 57,
@@ -1582,7 +1582,7 @@
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 0
+        "tendencyHits": 1
       },
       {
         "rank": 57,
@@ -1597,7 +1597,7 @@
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 0
+        "tendencyHits": 1
       },
       {
         "rank": 57,
@@ -1612,7 +1612,7 @@
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 0
+        "tendencyHits": 1
       },
       {
         "rank": 57,
@@ -1627,7 +1627,7 @@
         "detailStatus": "folgt-nach-spieltagsabschluss",
         "exactHits": 0,
         "differenceHits": 0,
-        "tendencyHits": 0
+        "tendencyHits": 1
       },
       {
         "rank": 65,
@@ -1906,7 +1906,7 @@
         "participantId": "olympiakos",
         "name": "Olympiakos",
         "bonusPoints": 0,
-        "totalPoints": 346,
+        "totalPoints": 348,
         "matchdayWins": 1.22
       },
       {
@@ -1914,7 +1914,7 @@
         "participantId": "dani1893",
         "name": "Dani1893",
         "bonusPoints": 0,
-        "totalPoints": 338,
+        "totalPoints": 340,
         "matchdayWins": 1.32
       },
       {
@@ -1922,7 +1922,7 @@
         "participantId": "opipeter",
         "name": "Opipeter",
         "bonusPoints": 0,
-        "totalPoints": 333,
+        "totalPoints": 335,
         "matchdayWins": 1.25
       },
       {
@@ -1930,31 +1930,31 @@
         "participantId": "pochzerjung",
         "name": "PochzerJung",
         "bonusPoints": 5,
-        "totalPoints": 327,
+        "totalPoints": 329,
         "matchdayWins": 1.94
       },
       {
         "rank": 5,
-        "participantId": "rk69",
-        "name": "RK69",
-        "bonusPoints": 0,
-        "totalPoints": 319,
-        "matchdayWins": 0.23
-      },
-      {
-        "rank": 6,
         "participantId": "g-threepwood",
         "name": "G.Threepwood",
         "bonusPoints": 5,
-        "totalPoints": 317,
-        "matchdayWins": 0.82
+        "totalPoints": 324,
+        "matchdayWins": 1.32
+      },
+      {
+        "rank": 6,
+        "participantId": "rk69",
+        "name": "RK69",
+        "bonusPoints": 0,
+        "totalPoints": 321,
+        "matchdayWins": 0.23
       },
       {
         "rank": 7,
         "participantId": "mariusv",
         "name": "mariusv",
         "bonusPoints": 0,
-        "totalPoints": 317,
+        "totalPoints": 319,
         "matchdayWins": 0.11
       },
       {
@@ -1962,7 +1962,7 @@
         "participantId": "11le",
         "name": "11LE",
         "bonusPoints": 0,
-        "totalPoints": 316,
+        "totalPoints": 318,
         "matchdayWins": 0.43
       },
       {
@@ -1970,7 +1970,7 @@
         "participantId": "finch",
         "name": "Finch",
         "bonusPoints": 0,
-        "totalPoints": 316,
+        "totalPoints": 318,
         "matchdayWins": 0.26
       },
       {
@@ -1978,7 +1978,7 @@
         "participantId": "pauli",
         "name": "Pauli",
         "bonusPoints": 5,
-        "totalPoints": 315,
+        "totalPoints": 317,
         "matchdayWins": 0.27
       },
       {
@@ -1986,7 +1986,7 @@
         "participantId": "xib0o",
         "name": "Xib0o",
         "bonusPoints": 0,
-        "totalPoints": 314,
+        "totalPoints": 316,
         "matchdayWins": 1.64
       },
       {
@@ -1994,7 +1994,7 @@
         "participantId": "marius",
         "name": "Marius",
         "bonusPoints": 0,
-        "totalPoints": 314,
+        "totalPoints": 316,
         "matchdayWins": 0.48
       },
       {
@@ -2002,7 +2002,7 @@
         "participantId": "bigdog",
         "name": "Bigdog",
         "bonusPoints": 0,
-        "totalPoints": 306,
+        "totalPoints": 308,
         "matchdayWins": 0.29
       },
       {
@@ -2010,15 +2010,15 @@
         "participantId": "tribuna33",
         "name": "TRIBUNA33",
         "bonusPoints": 0,
-        "totalPoints": 305,
-        "matchdayWins": 0.69
+        "totalPoints": 307,
+        "matchdayWins": 0.19
       },
       {
         "rank": 15,
         "participantId": "mythos",
         "name": "Mythos",
         "bonusPoints": 0,
-        "totalPoints": 304,
+        "totalPoints": 306,
         "matchdayWins": 1.59
       },
       {
@@ -2026,7 +2026,7 @@
         "participantId": "cobra75",
         "name": "Cobra75",
         "bonusPoints": 0,
-        "totalPoints": 304,
+        "totalPoints": 306,
         "matchdayWins": 0.69
       },
       {
@@ -2034,7 +2034,7 @@
         "participantId": "handgottes",
         "name": "HandGottes",
         "bonusPoints": 0,
-        "totalPoints": 304,
+        "totalPoints": 306,
         "matchdayWins": 0.15
       },
       {
@@ -2042,7 +2042,7 @@
         "participantId": "sgbw",
         "name": "sgbw",
         "bonusPoints": 5,
-        "totalPoints": 302,
+        "totalPoints": 304,
         "matchdayWins": 0.24
       },
       {
@@ -2050,11 +2050,27 @@
         "participantId": "gerrit1887",
         "name": "Gerrit1887",
         "bonusPoints": 0,
-        "totalPoints": 302,
+        "totalPoints": 304,
         "matchdayWins": 0.17
       },
       {
         "rank": 20,
+        "participantId": "cobra",
+        "name": "cobra",
+        "bonusPoints": 0,
+        "totalPoints": 303,
+        "matchdayWins": 0.07
+      },
+      {
+        "rank": 21,
+        "participantId": "luki1887",
+        "name": "Luki1887",
+        "bonusPoints": 0,
+        "totalPoints": 302,
+        "matchdayWins": 1.31
+      },
+      {
+        "rank": 22,
         "participantId": "best10",
         "name": "Best10",
         "bonusPoints": 0,
@@ -2062,7 +2078,15 @@
         "matchdayWins": 0.07
       },
       {
-        "rank": 21,
+        "rank": 23,
+        "participantId": "wildemoni",
+        "name": "WildeMoni",
+        "bonusPoints": 0,
+        "totalPoints": 301,
+        "matchdayWins": 1.39
+      },
+      {
+        "rank": 24,
         "participantId": "eckes2359",
         "name": "Eckes2359",
         "bonusPoints": 0,
@@ -2070,39 +2094,31 @@
         "matchdayWins": 0.74
       },
       {
-        "rank": 22,
-        "participantId": "cobra",
-        "name": "cobra",
-        "bonusPoints": 0,
-        "totalPoints": 301,
-        "matchdayWins": 0.07
-      },
-      {
-        "rank": 23,
-        "participantId": "luki1887",
-        "name": "Luki1887",
-        "bonusPoints": 0,
-        "totalPoints": 300,
-        "matchdayWins": 1.31
-      },
-      {
-        "rank": 24,
-        "participantId": "wildemoni",
-        "name": "WildeMoni",
-        "bonusPoints": 0,
-        "totalPoints": 299,
-        "matchdayWins": 1.39
-      },
-      {
         "rank": 25,
         "participantId": "bvb09-opam",
         "name": "BvB09-OpaM",
         "bonusPoints": 0,
-        "totalPoints": 298,
+        "totalPoints": 300,
         "matchdayWins": 0.16
       },
       {
         "rank": 26,
+        "participantId": "baslermario",
+        "name": "baslermario",
+        "bonusPoints": 0,
+        "totalPoints": 299,
+        "matchdayWins": 0.37
+      },
+      {
+        "rank": 27,
+        "participantId": "waltersen",
+        "name": "Waltersen",
+        "bonusPoints": 0,
+        "totalPoints": 298,
+        "matchdayWins": 0.19
+      },
+      {
+        "rank": 28,
         "participantId": "hardy17",
         "name": "Hardy17",
         "bonusPoints": 5,
@@ -2110,27 +2126,11 @@
         "matchdayWins": 0.56
       },
       {
-        "rank": 27,
-        "participantId": "baslermario",
-        "name": "baslermario",
-        "bonusPoints": 0,
-        "totalPoints": 297,
-        "matchdayWins": 0.37
-      },
-      {
-        "rank": 28,
-        "participantId": "waltersen",
-        "name": "Waltersen",
-        "bonusPoints": 0,
-        "totalPoints": 296,
-        "matchdayWins": 0.19
-      },
-      {
         "rank": 29,
         "participantId": "maikiliii",
         "name": "Maikiliii",
         "bonusPoints": 0,
-        "totalPoints": 294,
+        "totalPoints": 296,
         "matchdayWins": 0.19
       },
       {
@@ -2138,7 +2138,7 @@
         "participantId": "dominik1966",
         "name": "dominik1966",
         "bonusPoints": 0,
-        "totalPoints": 289,
+        "totalPoints": 291,
         "matchdayWins": 0.23
       },
       {
@@ -2146,7 +2146,7 @@
         "participantId": "andy1304",
         "name": "Andy1304",
         "bonusPoints": 0,
-        "totalPoints": 286,
+        "totalPoints": 288,
         "matchdayWins": 0.74
       },
       {
@@ -2154,11 +2154,27 @@
         "participantId": "zweikampfgott",
         "name": "ZweikampfGott",
         "bonusPoints": 0,
-        "totalPoints": 285,
+        "totalPoints": 287,
         "matchdayWins": 0.13
       },
       {
         "rank": 33,
+        "participantId": "playboymarc88",
+        "name": "PlayBoyMarc88",
+        "bonusPoints": 0,
+        "totalPoints": 285,
+        "matchdayWins": 0.21
+      },
+      {
+        "rank": 34,
+        "participantId": "souvard",
+        "name": "Souvard",
+        "bonusPoints": 0,
+        "totalPoints": 285,
+        "matchdayWins": 0.1
+      },
+      {
+        "rank": 35,
         "participantId": "sam-entspender",
         "name": "SAM_ENTSPENDER",
         "bonusPoints": 0,
@@ -2166,59 +2182,43 @@
         "matchdayWins": 0.3
       },
       {
-        "rank": 34,
-        "participantId": "playboymarc88",
-        "name": "PlayBoyMarc88",
-        "bonusPoints": 0,
-        "totalPoints": 283,
-        "matchdayWins": 0.21
-      },
-      {
-        "rank": 35,
-        "participantId": "souvard",
-        "name": "Souvard",
-        "bonusPoints": 0,
-        "totalPoints": 283,
-        "matchdayWins": 0.1
-      },
-      {
         "rank": 36,
         "participantId": "realzaragoza",
         "name": "Realzaragoza",
         "bonusPoints": 0,
-        "totalPoints": 280,
+        "totalPoints": 282,
         "matchdayWins": 0.23
       },
       {
         "rank": 37,
-        "participantId": "manuel",
-        "name": "Manuel",
+        "participantId": "18amfg99",
+        "name": "18AMFG99",
         "bonusPoints": 0,
-        "totalPoints": 279,
-        "matchdayWins": 0.18
+        "totalPoints": 281,
+        "matchdayWins": 0.25
       },
       {
         "rank": 38,
-        "participantId": "tortugasge",
-        "name": "TortugaSGE",
+        "participantId": "manuel",
+        "name": "Manuel",
         "bonusPoints": 0,
-        "totalPoints": 277,
+        "totalPoints": 281,
         "matchdayWins": 0.18
       },
       {
         "rank": 39,
-        "participantId": "18amfg99",
-        "name": "18AMFG99",
+        "participantId": "tortugasge",
+        "name": "TortugaSGE",
         "bonusPoints": 0,
-        "totalPoints": 276,
-        "matchdayWins": 0.25
+        "totalPoints": 279,
+        "matchdayWins": 0.18
       },
       {
         "rank": 40,
         "participantId": "sven-huhn",
         "name": "Sven_Huhn",
         "bonusPoints": 0,
-        "totalPoints": 276,
+        "totalPoints": 278,
         "matchdayWins": 0.24
       },
       {
@@ -2226,7 +2226,7 @@
         "participantId": "kleinersachse",
         "name": "kleinersachse",
         "bonusPoints": 0,
-        "totalPoints": 273,
+        "totalPoints": 275,
         "matchdayWins": 0.31
       },
       {
@@ -2234,7 +2234,7 @@
         "participantId": "flying-dutchman",
         "name": "Flying-Dutchman",
         "bonusPoints": 0,
-        "totalPoints": 270,
+        "totalPoints": 275,
         "matchdayWins": 0.11
       },
       {
@@ -2242,11 +2242,35 @@
         "participantId": "flokicker94",
         "name": "FloKicker94",
         "bonusPoints": 0,
-        "totalPoints": 268,
+        "totalPoints": 270,
         "matchdayWins": 0.18
       },
       {
         "rank": 44,
+        "participantId": "kevin",
+        "name": "Kevin",
+        "bonusPoints": 0,
+        "totalPoints": 269,
+        "matchdayWins": 0.11
+      },
+      {
+        "rank": 45,
+        "participantId": "oifinger",
+        "name": "Oifinger",
+        "bonusPoints": 5,
+        "totalPoints": 268,
+        "matchdayWins": 0.72
+      },
+      {
+        "rank": 46,
+        "participantId": "mikoog",
+        "name": "MiKoog",
+        "bonusPoints": 0,
+        "totalPoints": 267,
+        "matchdayWins": 0.47
+      },
+      {
+        "rank": 47,
         "participantId": "jwfussball",
         "name": "JWFUSSBALL",
         "bonusPoints": 0,
@@ -2254,51 +2278,27 @@
         "matchdayWins": 0.25
       },
       {
-        "rank": 45,
-        "participantId": "kevin",
-        "name": "Kevin",
-        "bonusPoints": 0,
-        "totalPoints": 267,
-        "matchdayWins": 0.11
-      },
-      {
-        "rank": 46,
-        "participantId": "mikoog",
-        "name": "MiKoog",
-        "bonusPoints": 0,
-        "totalPoints": 265,
-        "matchdayWins": 0.47
-      },
-      {
-        "rank": 47,
+        "rank": 48,
         "participantId": "glatze583",
         "name": "Glatze583",
         "bonusPoints": 5,
-        "totalPoints": 265,
+        "totalPoints": 267,
         "matchdayWins": 0.14
       },
       {
-        "rank": 48,
+        "rank": 49,
         "participantId": "lattenkracher",
         "name": "Lattenkracher",
         "bonusPoints": 5,
-        "totalPoints": 264,
+        "totalPoints": 266,
         "matchdayWins": 0.27
-      },
-      {
-        "rank": 49,
-        "participantId": "oifinger",
-        "name": "Oifinger",
-        "bonusPoints": 5,
-        "totalPoints": 263,
-        "matchdayWins": 0.72
       },
       {
         "rank": 50,
         "participantId": "adamj",
         "name": "AdamJ",
         "bonusPoints": 0,
-        "totalPoints": 263,
+        "totalPoints": 265,
         "matchdayWins": 0.2
       },
       {
@@ -2306,11 +2306,19 @@
         "participantId": "stevie26",
         "name": "Stevie26",
         "bonusPoints": 0,
-        "totalPoints": 261,
+        "totalPoints": 263,
         "matchdayWins": 1.23
       },
       {
         "rank": 52,
+        "participantId": "vebfriwiwerk",
+        "name": "VebFriwiwerk",
+        "bonusPoints": 0,
+        "totalPoints": 256,
+        "matchdayWins": 0.54
+      },
+      {
+        "rank": 53,
         "participantId": "juri",
         "name": "JuRi",
         "bonusPoints": 0,
@@ -2318,7 +2326,7 @@
         "matchdayWins": 2.04
       },
       {
-        "rank": 53,
+        "rank": 54,
         "participantId": "gruber",
         "name": "gRuBer",
         "bonusPoints": 0,
@@ -2326,7 +2334,15 @@
         "matchdayWins": 0.68
       },
       {
-        "rank": 54,
+        "rank": 55,
+        "participantId": "kevinhick",
+        "name": "Kevinhick",
+        "bonusPoints": 0,
+        "totalPoints": 252,
+        "matchdayWins": 0.03
+      },
+      {
+        "rank": 56,
         "participantId": "steff77",
         "name": "Steff77",
         "bonusPoints": 0,
@@ -2334,23 +2350,15 @@
         "matchdayWins": 1.15
       },
       {
-        "rank": 55,
-        "participantId": "kevinhick",
-        "name": "Kevinhick",
-        "bonusPoints": 0,
-        "totalPoints": 250,
-        "matchdayWins": 0.03
-      },
-      {
-        "rank": 56,
-        "participantId": "vebfriwiwerk",
-        "name": "VebFriwiwerk",
-        "bonusPoints": 0,
-        "totalPoints": 249,
-        "matchdayWins": 0.54
-      },
-      {
         "rank": 57,
+        "participantId": "kev1999",
+        "name": "Kev1999",
+        "bonusPoints": 0,
+        "totalPoints": 248,
+        "matchdayWins": 0.3
+      },
+      {
+        "rank": 58,
         "participantId": "quick",
         "name": "Quick",
         "bonusPoints": 0,
@@ -2358,19 +2366,11 @@
         "matchdayWins": 0.04
       },
       {
-        "rank": 58,
-        "participantId": "kev1999",
-        "name": "Kev1999",
-        "bonusPoints": 0,
-        "totalPoints": 243,
-        "matchdayWins": 0.3
-      },
-      {
         "rank": 59,
         "participantId": "salas1904",
         "name": "Salas1904",
         "bonusPoints": 0,
-        "totalPoints": 242,
+        "totalPoints": 244,
         "matchdayWins": 0.16
       },
       {
@@ -2386,7 +2386,7 @@
         "participantId": "mrjensationell",
         "name": "MrJensationell",
         "bonusPoints": 5,
-        "totalPoints": 236,
+        "totalPoints": 238,
         "matchdayWins": 0.17
       },
       {
@@ -2394,7 +2394,7 @@
         "participantId": "mary-grace",
         "name": "Mary-Grace",
         "bonusPoints": 0,
-        "totalPoints": 205,
+        "totalPoints": 207,
         "matchdayWins": 0.4
       },
       {
@@ -2402,7 +2402,7 @@
         "participantId": "seboso",
         "name": "Seboso",
         "bonusPoints": 0,
-        "totalPoints": 203,
+        "totalPoints": 205,
         "matchdayWins": 0.65
       },
       {
@@ -2410,7 +2410,7 @@
         "participantId": "nurderscf",
         "name": "NurDerSCF",
         "bonusPoints": 0,
-        "totalPoints": 182,
+        "totalPoints": 184,
         "matchdayWins": 0.16
       },
       {
@@ -2418,7 +2418,7 @@
         "participantId": "sam2004",
         "name": "Sam2004",
         "bonusPoints": 0,
-        "totalPoints": 174,
+        "totalPoints": 176,
         "matchdayWins": 0.23
       },
       {
@@ -2442,7 +2442,7 @@
         "participantId": "ximmox",
         "name": "xIMMOx",
         "bonusPoints": 5,
-        "totalPoints": 141,
+        "totalPoints": 143,
         "matchdayWins": 0.25
       },
       {
@@ -2514,7 +2514,7 @@
         "participantId": "heini1860",
         "name": "Heini1860",
         "bonusPoints": 0,
-        "totalPoints": 55,
+        "totalPoints": 57,
         "matchdayWins": 0.5
       },
       {
@@ -2522,7 +2522,7 @@
         "participantId": "max",
         "name": "Max",
         "bonusPoints": 0,
-        "totalPoints": 48,
+        "totalPoints": 50,
         "matchdayWins": 0.02
       },
       {
@@ -2554,7 +2554,7 @@
         "participantId": "majus",
         "name": "Majus",
         "bonusPoints": 0,
-        "totalPoints": 0,
+        "totalPoints": 2,
         "matchdayWins": 0
       }
     ]
@@ -2565,11 +2565,11 @@
         "rank": 1,
         "name": "Old Smugglers Team",
         "memberCount": 18,
-        "pointsSum": 4356,
-        "totalPoints": 242,
-        "averagePoints": 242,
-        "calculatedAveragePoints": 242,
-        "kicktippControlValue": 242,
+        "pointsSum": 4397,
+        "totalPoints": 244.28,
+        "averagePoints": 244.28,
+        "calculatedAveragePoints": 244.28,
+        "kicktippControlValue": 244.28,
         "validated": true,
         "source": "Kicktipp-Gesamtübersicht"
       },
@@ -2577,11 +2577,11 @@
         "rank": 2,
         "name": "New Smugglers Team",
         "memberCount": 64,
-        "pointsSum": 15200,
-        "totalPoints": 237.5,
-        "averagePoints": 237.5,
-        "calculatedAveragePoints": 237.5,
-        "kicktippControlValue": 237.5,
+        "pointsSum": 15299,
+        "totalPoints": 239.05,
+        "averagePoints": 239.05,
+        "calculatedAveragePoints": 239.05,
+        "kicktippControlValue": 239.05,
         "validated": true,
         "source": "Kicktipp-Gesamtübersicht"
       }
@@ -2591,11 +2591,11 @@
         "rank": 1,
         "name": "Old Smugglers Team",
         "memberCount": 18,
-        "pointsSum": 95,
-        "points": 5.28,
-        "totalPoints": 5.28,
-        "averagePoints": 5.28,
-        "kicktippControlValue": 5.28,
+        "pointsSum": 79,
+        "points": 4.39,
+        "totalPoints": 4.39,
+        "averagePoints": 4.39,
+        "kicktippControlValue": 4.39,
         "validated": true,
         "source": "Kicktipp-kontrollierter Mitglieder-Durchschnitt"
       },
@@ -2603,11 +2603,11 @@
         "rank": 2,
         "name": "New Smugglers Team",
         "memberCount": 64,
-        "pointsSum": 254,
-        "points": 3.97,
-        "totalPoints": 3.97,
-        "averagePoints": 3.97,
-        "kicktippControlValue": 3.97,
+        "pointsSum": 216,
+        "points": 3.38,
+        "totalPoints": 3.38,
+        "averagePoints": 3.38,
+        "kicktippControlValue": 3.38,
         "validated": true,
         "source": "Kicktipp-kontrollierter Mitglieder-Durchschnitt"
       }
@@ -2616,17 +2616,17 @@
       "label": "Teamvergleich",
       "leftTeam": "Old Smugglers Team",
       "rightTeam": "New Smugglers Team",
-      "left": 242,
-      "right": 237.5,
-      "display": "242,0 : 237,5 Punkte"
+      "left": 244.28,
+      "right": 239.05,
+      "display": "244,28 : 239,05 Punkte"
     },
     "matchdayDuel": {
       "label": "Teamvergleich",
       "leftTeam": "Old Smugglers Team",
       "rightTeam": "New Smugglers Team",
-      "left": 5.28,
-      "right": 3.97,
-      "display": "5,28 : 3,97 Punkte"
+      "left": 4.39,
+      "right": 3.38,
+      "display": "4,39 : 3,38 Punkte"
     }
   },
   "records": {
@@ -2643,7 +2643,7 @@
         "name": "Olympiakos",
         "bonusPoints": 0,
         "matchdayWins": 1.22,
-        "totalPoints": 346
+        "totalPoints": 348
       },
       {
         "rank": 2,
@@ -2651,7 +2651,7 @@
         "name": "Dani1893",
         "bonusPoints": 0,
         "matchdayWins": 1.32,
-        "totalPoints": 338
+        "totalPoints": 340
       },
       {
         "rank": 3,
@@ -2659,7 +2659,7 @@
         "name": "Opipeter",
         "bonusPoints": 0,
         "matchdayWins": 1.25,
-        "totalPoints": 333
+        "totalPoints": 335
       },
       {
         "rank": 4,
@@ -2667,23 +2667,23 @@
         "name": "PochzerJung",
         "bonusPoints": 5,
         "matchdayWins": 1.94,
-        "totalPoints": 327
+        "totalPoints": 329
       },
       {
         "rank": 5,
+        "participantId": "g-threepwood",
+        "name": "G.Threepwood",
+        "bonusPoints": 5,
+        "matchdayWins": 1.32,
+        "totalPoints": 324
+      },
+      {
+        "rank": 6,
         "participantId": "rk69",
         "name": "RK69",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 319
-      },
-      {
-        "rank": 6,
-        "participantId": "g-threepwood",
-        "name": "G.Threepwood",
-        "bonusPoints": 5,
-        "matchdayWins": 0.82,
-        "totalPoints": 317
+        "totalPoints": 321
       },
       {
         "rank": 7,
@@ -2691,7 +2691,7 @@
         "name": "mariusv",
         "bonusPoints": 0,
         "matchdayWins": 0.11,
-        "totalPoints": 317
+        "totalPoints": 319
       },
       {
         "rank": 8,
@@ -2699,7 +2699,7 @@
         "name": "11LE",
         "bonusPoints": 0,
         "matchdayWins": 0.43,
-        "totalPoints": 316
+        "totalPoints": 318
       },
       {
         "rank": 9,
@@ -2707,7 +2707,7 @@
         "name": "Finch",
         "bonusPoints": 0,
         "matchdayWins": 0.26,
-        "totalPoints": 316
+        "totalPoints": 318
       },
       {
         "rank": 10,
@@ -2715,7 +2715,7 @@
         "name": "Pauli",
         "bonusPoints": 5,
         "matchdayWins": 0.27,
-        "totalPoints": 315
+        "totalPoints": 317
       },
       {
         "rank": 11,
@@ -2723,7 +2723,7 @@
         "name": "Xib0o",
         "bonusPoints": 0,
         "matchdayWins": 1.64,
-        "totalPoints": 314
+        "totalPoints": 316
       },
       {
         "rank": 12,
@@ -2731,7 +2731,7 @@
         "name": "Marius",
         "bonusPoints": 0,
         "matchdayWins": 0.48,
-        "totalPoints": 314
+        "totalPoints": 316
       },
       {
         "rank": 13,
@@ -2739,15 +2739,15 @@
         "name": "Bigdog",
         "bonusPoints": 0,
         "matchdayWins": 0.29,
-        "totalPoints": 306
+        "totalPoints": 308
       },
       {
         "rank": 14,
         "participantId": "tribuna33",
         "name": "TRIBUNA33",
         "bonusPoints": 0,
-        "matchdayWins": 0.69,
-        "totalPoints": 305
+        "matchdayWins": 0.19,
+        "totalPoints": 307
       },
       {
         "rank": 15,
@@ -2755,7 +2755,7 @@
         "name": "Mythos",
         "bonusPoints": 0,
         "matchdayWins": 1.59,
-        "totalPoints": 304
+        "totalPoints": 306
       },
       {
         "rank": 16,
@@ -2763,7 +2763,7 @@
         "name": "Cobra75",
         "bonusPoints": 0,
         "matchdayWins": 0.69,
-        "totalPoints": 304
+        "totalPoints": 306
       },
       {
         "rank": 17,
@@ -2771,7 +2771,7 @@
         "name": "HandGottes",
         "bonusPoints": 0,
         "matchdayWins": 0.15,
-        "totalPoints": 304
+        "totalPoints": 306
       },
       {
         "rank": 18,
@@ -2779,7 +2779,7 @@
         "name": "sgbw",
         "bonusPoints": 5,
         "matchdayWins": 0.24,
-        "totalPoints": 302
+        "totalPoints": 304
       },
       {
         "rank": 19,
@@ -2787,10 +2787,26 @@
         "name": "Gerrit1887",
         "bonusPoints": 0,
         "matchdayWins": 0.17,
-        "totalPoints": 302
+        "totalPoints": 304
       },
       {
         "rank": 20,
+        "participantId": "cobra",
+        "name": "cobra",
+        "bonusPoints": 0,
+        "matchdayWins": 0.07,
+        "totalPoints": 303
+      },
+      {
+        "rank": 21,
+        "participantId": "luki1887",
+        "name": "Luki1887",
+        "bonusPoints": 0,
+        "matchdayWins": 1.31,
+        "totalPoints": 302
+      },
+      {
+        "rank": 22,
         "participantId": "best10",
         "name": "Best10",
         "bonusPoints": 0,
@@ -2798,7 +2814,15 @@
         "totalPoints": 302
       },
       {
-        "rank": 21,
+        "rank": 23,
+        "participantId": "wildemoni",
+        "name": "WildeMoni",
+        "bonusPoints": 0,
+        "matchdayWins": 1.39,
+        "totalPoints": 301
+      },
+      {
+        "rank": 24,
         "participantId": "eckes2359",
         "name": "Eckes2359",
         "bonusPoints": 0,
@@ -2806,39 +2830,31 @@
         "totalPoints": 301
       },
       {
-        "rank": 22,
-        "participantId": "cobra",
-        "name": "cobra",
-        "bonusPoints": 0,
-        "matchdayWins": 0.07,
-        "totalPoints": 301
-      },
-      {
-        "rank": 23,
-        "participantId": "luki1887",
-        "name": "Luki1887",
-        "bonusPoints": 0,
-        "matchdayWins": 1.31,
-        "totalPoints": 300
-      },
-      {
-        "rank": 24,
-        "participantId": "wildemoni",
-        "name": "WildeMoni",
-        "bonusPoints": 0,
-        "matchdayWins": 1.39,
-        "totalPoints": 299
-      },
-      {
         "rank": 25,
         "participantId": "bvb09-opam",
         "name": "BvB09-OpaM",
         "bonusPoints": 0,
         "matchdayWins": 0.16,
-        "totalPoints": 298
+        "totalPoints": 300
       },
       {
         "rank": 26,
+        "participantId": "baslermario",
+        "name": "baslermario",
+        "bonusPoints": 0,
+        "matchdayWins": 0.37,
+        "totalPoints": 299
+      },
+      {
+        "rank": 27,
+        "participantId": "waltersen",
+        "name": "Waltersen",
+        "bonusPoints": 0,
+        "matchdayWins": 0.19,
+        "totalPoints": 298
+      },
+      {
+        "rank": 28,
         "participantId": "hardy17",
         "name": "Hardy17",
         "bonusPoints": 5,
@@ -2846,28 +2862,12 @@
         "totalPoints": 297
       },
       {
-        "rank": 27,
-        "participantId": "baslermario",
-        "name": "baslermario",
-        "bonusPoints": 0,
-        "matchdayWins": 0.37,
-        "totalPoints": 297
-      },
-      {
-        "rank": 28,
-        "participantId": "waltersen",
-        "name": "Waltersen",
-        "bonusPoints": 0,
-        "matchdayWins": 0.19,
-        "totalPoints": 296
-      },
-      {
         "rank": 29,
         "participantId": "maikiliii",
         "name": "Maikiliii",
         "bonusPoints": 0,
         "matchdayWins": 0.19,
-        "totalPoints": 294
+        "totalPoints": 296
       },
       {
         "rank": 30,
@@ -2875,7 +2875,7 @@
         "name": "dominik1966",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 289
+        "totalPoints": 291
       },
       {
         "rank": 31,
@@ -2883,7 +2883,7 @@
         "name": "Andy1304",
         "bonusPoints": 0,
         "matchdayWins": 0.74,
-        "totalPoints": 286
+        "totalPoints": 288
       },
       {
         "rank": 32,
@@ -2891,30 +2891,30 @@
         "name": "ZweikampfGott",
         "bonusPoints": 0,
         "matchdayWins": 0.13,
-        "totalPoints": 285
+        "totalPoints": 287
       },
       {
         "rank": 33,
-        "participantId": "sam-entspender",
-        "name": "SAM_ENTSPENDER",
-        "bonusPoints": 0,
-        "matchdayWins": 0.3,
-        "totalPoints": 283
-      },
-      {
-        "rank": 34,
         "participantId": "playboymarc88",
         "name": "PlayBoyMarc88",
         "bonusPoints": 0,
         "matchdayWins": 0.21,
-        "totalPoints": 283
+        "totalPoints": 285
       },
       {
-        "rank": 35,
+        "rank": 34,
         "participantId": "souvard",
         "name": "Souvard",
         "bonusPoints": 0,
         "matchdayWins": 0.1,
+        "totalPoints": 285
+      },
+      {
+        "rank": 35,
+        "participantId": "sam-entspender",
+        "name": "SAM_ENTSPENDER",
+        "bonusPoints": 0,
+        "matchdayWins": 0.3,
         "totalPoints": 283
       },
       {
@@ -2923,31 +2923,31 @@
         "name": "Realzaragoza",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 280
+        "totalPoints": 282
       },
       {
         "rank": 37,
-        "participantId": "manuel",
-        "name": "Manuel",
-        "bonusPoints": 0,
-        "matchdayWins": 0.18,
-        "totalPoints": 279
-      },
-      {
-        "rank": 38,
-        "participantId": "tortugasge",
-        "name": "TortugaSGE",
-        "bonusPoints": 0,
-        "matchdayWins": 0.18,
-        "totalPoints": 277
-      },
-      {
-        "rank": 39,
         "participantId": "18amfg99",
         "name": "18AMFG99",
         "bonusPoints": 0,
         "matchdayWins": 0.25,
-        "totalPoints": 276
+        "totalPoints": 281
+      },
+      {
+        "rank": 38,
+        "participantId": "manuel",
+        "name": "Manuel",
+        "bonusPoints": 0,
+        "matchdayWins": 0.18,
+        "totalPoints": 281
+      },
+      {
+        "rank": 39,
+        "participantId": "tortugasge",
+        "name": "TortugaSGE",
+        "bonusPoints": 0,
+        "matchdayWins": 0.18,
+        "totalPoints": 279
       },
       {
         "rank": 40,
@@ -2955,7 +2955,7 @@
         "name": "Sven_Huhn",
         "bonusPoints": 0,
         "matchdayWins": 0.24,
-        "totalPoints": 276
+        "totalPoints": 278
       },
       {
         "rank": 41,
@@ -2963,7 +2963,7 @@
         "name": "kleinersachse",
         "bonusPoints": 0,
         "matchdayWins": 0.31,
-        "totalPoints": 273
+        "totalPoints": 275
       },
       {
         "rank": 42,
@@ -2971,7 +2971,7 @@
         "name": "Flying-Dutchman",
         "bonusPoints": 0,
         "matchdayWins": 0.11,
-        "totalPoints": 270
+        "totalPoints": 275
       },
       {
         "rank": 43,
@@ -2979,23 +2979,23 @@
         "name": "FloKicker94",
         "bonusPoints": 0,
         "matchdayWins": 0.18,
-        "totalPoints": 268
+        "totalPoints": 270
       },
       {
         "rank": 44,
-        "participantId": "jwfussball",
-        "name": "JWFUSSBALL",
-        "bonusPoints": 0,
-        "matchdayWins": 0.25,
-        "totalPoints": 267
-      },
-      {
-        "rank": 45,
         "participantId": "kevin",
         "name": "Kevin",
         "bonusPoints": 0,
         "matchdayWins": 0.11,
-        "totalPoints": 267
+        "totalPoints": 269
+      },
+      {
+        "rank": 45,
+        "participantId": "oifinger",
+        "name": "Oifinger",
+        "bonusPoints": 5,
+        "matchdayWins": 0.72,
+        "totalPoints": 268
       },
       {
         "rank": 46,
@@ -3003,31 +3003,31 @@
         "name": "MiKoog",
         "bonusPoints": 0,
         "matchdayWins": 0.47,
-        "totalPoints": 265
+        "totalPoints": 267
       },
       {
         "rank": 47,
+        "participantId": "jwfussball",
+        "name": "JWFUSSBALL",
+        "bonusPoints": 0,
+        "matchdayWins": 0.25,
+        "totalPoints": 267
+      },
+      {
+        "rank": 48,
         "participantId": "glatze583",
         "name": "Glatze583",
         "bonusPoints": 5,
         "matchdayWins": 0.14,
-        "totalPoints": 265
+        "totalPoints": 267
       },
       {
-        "rank": 48,
+        "rank": 49,
         "participantId": "lattenkracher",
         "name": "Lattenkracher",
         "bonusPoints": 5,
         "matchdayWins": 0.27,
-        "totalPoints": 264
-      },
-      {
-        "rank": 49,
-        "participantId": "oifinger",
-        "name": "Oifinger",
-        "bonusPoints": 5,
-        "matchdayWins": 0.72,
-        "totalPoints": 263
+        "totalPoints": 266
       },
       {
         "rank": 50,
@@ -3035,7 +3035,7 @@
         "name": "AdamJ",
         "bonusPoints": 0,
         "matchdayWins": 0.2,
-        "totalPoints": 263
+        "totalPoints": 265
       },
       {
         "rank": 51,
@@ -3043,10 +3043,18 @@
         "name": "Stevie26",
         "bonusPoints": 0,
         "matchdayWins": 1.23,
-        "totalPoints": 261
+        "totalPoints": 263
       },
       {
         "rank": 52,
+        "participantId": "vebfriwiwerk",
+        "name": "VebFriwiwerk",
+        "bonusPoints": 0,
+        "matchdayWins": 0.54,
+        "totalPoints": 256
+      },
+      {
+        "rank": 53,
         "participantId": "juri",
         "name": "JuRi",
         "bonusPoints": 0,
@@ -3054,7 +3062,7 @@
         "totalPoints": 253
       },
       {
-        "rank": 53,
+        "rank": 54,
         "participantId": "gruber",
         "name": "gRuBer",
         "bonusPoints": 0,
@@ -3062,7 +3070,15 @@
         "totalPoints": 252
       },
       {
-        "rank": 54,
+        "rank": 55,
+        "participantId": "kevinhick",
+        "name": "Kevinhick",
+        "bonusPoints": 0,
+        "matchdayWins": 0.03,
+        "totalPoints": 252
+      },
+      {
+        "rank": 56,
         "participantId": "steff77",
         "name": "Steff77",
         "bonusPoints": 0,
@@ -3070,23 +3086,15 @@
         "totalPoints": 251
       },
       {
-        "rank": 55,
-        "participantId": "kevinhick",
-        "name": "Kevinhick",
-        "bonusPoints": 0,
-        "matchdayWins": 0.03,
-        "totalPoints": 250
-      },
-      {
-        "rank": 56,
-        "participantId": "vebfriwiwerk",
-        "name": "VebFriwiwerk",
-        "bonusPoints": 0,
-        "matchdayWins": 0.54,
-        "totalPoints": 249
-      },
-      {
         "rank": 57,
+        "participantId": "kev1999",
+        "name": "Kev1999",
+        "bonusPoints": 0,
+        "matchdayWins": 0.3,
+        "totalPoints": 248
+      },
+      {
+        "rank": 58,
         "participantId": "quick",
         "name": "Quick",
         "bonusPoints": 0,
@@ -3094,20 +3102,12 @@
         "totalPoints": 246
       },
       {
-        "rank": 58,
-        "participantId": "kev1999",
-        "name": "Kev1999",
-        "bonusPoints": 0,
-        "matchdayWins": 0.3,
-        "totalPoints": 243
-      },
-      {
         "rank": 59,
         "participantId": "salas1904",
         "name": "Salas1904",
         "bonusPoints": 0,
         "matchdayWins": 0.16,
-        "totalPoints": 242
+        "totalPoints": 244
       },
       {
         "rank": 60,
@@ -3123,7 +3123,7 @@
         "name": "MrJensationell",
         "bonusPoints": 5,
         "matchdayWins": 0.17,
-        "totalPoints": 236
+        "totalPoints": 238
       },
       {
         "rank": 62,
@@ -3131,7 +3131,7 @@
         "name": "Mary-Grace",
         "bonusPoints": 0,
         "matchdayWins": 0.4,
-        "totalPoints": 205
+        "totalPoints": 207
       },
       {
         "rank": 63,
@@ -3139,7 +3139,7 @@
         "name": "Seboso",
         "bonusPoints": 0,
         "matchdayWins": 0.65,
-        "totalPoints": 203
+        "totalPoints": 205
       },
       {
         "rank": 64,
@@ -3147,7 +3147,7 @@
         "name": "NurDerSCF",
         "bonusPoints": 0,
         "matchdayWins": 0.16,
-        "totalPoints": 182
+        "totalPoints": 184
       },
       {
         "rank": 65,
@@ -3155,7 +3155,7 @@
         "name": "Sam2004",
         "bonusPoints": 0,
         "matchdayWins": 0.23,
-        "totalPoints": 174
+        "totalPoints": 176
       },
       {
         "rank": 66,
@@ -3179,7 +3179,7 @@
         "name": "xIMMOx",
         "bonusPoints": 5,
         "matchdayWins": 0.25,
-        "totalPoints": 141
+        "totalPoints": 143
       },
       {
         "rank": 69,
@@ -3251,7 +3251,7 @@
         "name": "Heini1860",
         "bonusPoints": 0,
         "matchdayWins": 0.5,
-        "totalPoints": 55
+        "totalPoints": 57
       },
       {
         "rank": 78,
@@ -3259,7 +3259,7 @@
         "name": "Max",
         "bonusPoints": 0,
         "matchdayWins": 0.02,
-        "totalPoints": 48
+        "totalPoints": 50
       },
       {
         "rank": 79,
@@ -3291,7 +3291,7 @@
         "name": "Majus",
         "bonusPoints": 0,
         "matchdayWins": 0,
-        "totalPoints": 0
+        "totalPoints": 2
       }
     ],
     "team": [
@@ -3299,11 +3299,11 @@
         "rank": 1,
         "name": "Old Smugglers Team",
         "memberCount": 18,
-        "pointsSum": 4356,
-        "totalPoints": 242,
-        "averagePoints": 242,
-        "calculatedAveragePoints": 242,
-        "kicktippControlValue": 242,
+        "pointsSum": 4397,
+        "totalPoints": 244.28,
+        "averagePoints": 244.28,
+        "calculatedAveragePoints": 244.28,
+        "kicktippControlValue": 244.28,
         "validated": true,
         "source": "Kicktipp-Gesamtübersicht"
       },
@@ -3311,11 +3311,11 @@
         "rank": 2,
         "name": "New Smugglers Team",
         "memberCount": 64,
-        "pointsSum": 15200,
-        "totalPoints": 237.5,
-        "averagePoints": 237.5,
-        "calculatedAveragePoints": 237.5,
-        "kicktippControlValue": 237.5,
+        "pointsSum": 15299,
+        "totalPoints": 239.05,
+        "averagePoints": 239.05,
+        "calculatedAveragePoints": 239.05,
+        "kicktippControlValue": 239.05,
         "validated": true,
         "source": "Kicktipp-Gesamtübersicht"
       }
@@ -3326,7 +3326,7 @@
         "participantId": "olympiakos",
         "name": "Olympiakos",
         "bonusPoints": 0,
-        "totalPoints": 346,
+        "totalPoints": 348,
         "matchdayWins": 1.22
       },
       {
@@ -3334,7 +3334,7 @@
         "participantId": "dani1893",
         "name": "Dani1893",
         "bonusPoints": 0,
-        "totalPoints": 338,
+        "totalPoints": 340,
         "matchdayWins": 1.32
       },
       {
@@ -3342,7 +3342,7 @@
         "participantId": "opipeter",
         "name": "Opipeter",
         "bonusPoints": 0,
-        "totalPoints": 333,
+        "totalPoints": 335,
         "matchdayWins": 1.25
       },
       {
@@ -3350,31 +3350,31 @@
         "participantId": "pochzerjung",
         "name": "PochzerJung",
         "bonusPoints": 5,
-        "totalPoints": 327,
+        "totalPoints": 329,
         "matchdayWins": 1.94
       },
       {
         "rank": 5,
-        "participantId": "rk69",
-        "name": "RK69",
-        "bonusPoints": 0,
-        "totalPoints": 319,
-        "matchdayWins": 0.23
-      },
-      {
-        "rank": 6,
         "participantId": "g-threepwood",
         "name": "G.Threepwood",
         "bonusPoints": 5,
-        "totalPoints": 317,
-        "matchdayWins": 0.82
+        "totalPoints": 324,
+        "matchdayWins": 1.32
+      },
+      {
+        "rank": 6,
+        "participantId": "rk69",
+        "name": "RK69",
+        "bonusPoints": 0,
+        "totalPoints": 321,
+        "matchdayWins": 0.23
       },
       {
         "rank": 7,
         "participantId": "mariusv",
         "name": "mariusv",
         "bonusPoints": 0,
-        "totalPoints": 317,
+        "totalPoints": 319,
         "matchdayWins": 0.11
       },
       {
@@ -3382,7 +3382,7 @@
         "participantId": "11le",
         "name": "11LE",
         "bonusPoints": 0,
-        "totalPoints": 316,
+        "totalPoints": 318,
         "matchdayWins": 0.43
       },
       {
@@ -3390,7 +3390,7 @@
         "participantId": "finch",
         "name": "Finch",
         "bonusPoints": 0,
-        "totalPoints": 316,
+        "totalPoints": 318,
         "matchdayWins": 0.26
       },
       {
@@ -3398,7 +3398,7 @@
         "participantId": "pauli",
         "name": "Pauli",
         "bonusPoints": 5,
-        "totalPoints": 315,
+        "totalPoints": 317,
         "matchdayWins": 0.27
       },
       {
@@ -3406,7 +3406,7 @@
         "participantId": "xib0o",
         "name": "Xib0o",
         "bonusPoints": 0,
-        "totalPoints": 314,
+        "totalPoints": 316,
         "matchdayWins": 1.64
       },
       {
@@ -3414,7 +3414,7 @@
         "participantId": "marius",
         "name": "Marius",
         "bonusPoints": 0,
-        "totalPoints": 314,
+        "totalPoints": 316,
         "matchdayWins": 0.48
       },
       {
@@ -3422,7 +3422,7 @@
         "participantId": "bigdog",
         "name": "Bigdog",
         "bonusPoints": 0,
-        "totalPoints": 306,
+        "totalPoints": 308,
         "matchdayWins": 0.29
       },
       {
@@ -3430,15 +3430,15 @@
         "participantId": "tribuna33",
         "name": "TRIBUNA33",
         "bonusPoints": 0,
-        "totalPoints": 305,
-        "matchdayWins": 0.69
+        "totalPoints": 307,
+        "matchdayWins": 0.19
       },
       {
         "rank": 15,
         "participantId": "mythos",
         "name": "Mythos",
         "bonusPoints": 0,
-        "totalPoints": 304,
+        "totalPoints": 306,
         "matchdayWins": 1.59
       },
       {
@@ -3446,7 +3446,7 @@
         "participantId": "cobra75",
         "name": "Cobra75",
         "bonusPoints": 0,
-        "totalPoints": 304,
+        "totalPoints": 306,
         "matchdayWins": 0.69
       },
       {
@@ -3454,7 +3454,7 @@
         "participantId": "handgottes",
         "name": "HandGottes",
         "bonusPoints": 0,
-        "totalPoints": 304,
+        "totalPoints": 306,
         "matchdayWins": 0.15
       },
       {
@@ -3462,7 +3462,7 @@
         "participantId": "sgbw",
         "name": "sgbw",
         "bonusPoints": 5,
-        "totalPoints": 302,
+        "totalPoints": 304,
         "matchdayWins": 0.24
       },
       {
@@ -3470,11 +3470,27 @@
         "participantId": "gerrit1887",
         "name": "Gerrit1887",
         "bonusPoints": 0,
-        "totalPoints": 302,
+        "totalPoints": 304,
         "matchdayWins": 0.17
       },
       {
         "rank": 20,
+        "participantId": "cobra",
+        "name": "cobra",
+        "bonusPoints": 0,
+        "totalPoints": 303,
+        "matchdayWins": 0.07
+      },
+      {
+        "rank": 21,
+        "participantId": "luki1887",
+        "name": "Luki1887",
+        "bonusPoints": 0,
+        "totalPoints": 302,
+        "matchdayWins": 1.31
+      },
+      {
+        "rank": 22,
         "participantId": "best10",
         "name": "Best10",
         "bonusPoints": 0,
@@ -3482,7 +3498,15 @@
         "matchdayWins": 0.07
       },
       {
-        "rank": 21,
+        "rank": 23,
+        "participantId": "wildemoni",
+        "name": "WildeMoni",
+        "bonusPoints": 0,
+        "totalPoints": 301,
+        "matchdayWins": 1.39
+      },
+      {
+        "rank": 24,
         "participantId": "eckes2359",
         "name": "Eckes2359",
         "bonusPoints": 0,
@@ -3490,39 +3514,31 @@
         "matchdayWins": 0.74
       },
       {
-        "rank": 22,
-        "participantId": "cobra",
-        "name": "cobra",
-        "bonusPoints": 0,
-        "totalPoints": 301,
-        "matchdayWins": 0.07
-      },
-      {
-        "rank": 23,
-        "participantId": "luki1887",
-        "name": "Luki1887",
-        "bonusPoints": 0,
-        "totalPoints": 300,
-        "matchdayWins": 1.31
-      },
-      {
-        "rank": 24,
-        "participantId": "wildemoni",
-        "name": "WildeMoni",
-        "bonusPoints": 0,
-        "totalPoints": 299,
-        "matchdayWins": 1.39
-      },
-      {
         "rank": 25,
         "participantId": "bvb09-opam",
         "name": "BvB09-OpaM",
         "bonusPoints": 0,
-        "totalPoints": 298,
+        "totalPoints": 300,
         "matchdayWins": 0.16
       },
       {
         "rank": 26,
+        "participantId": "baslermario",
+        "name": "baslermario",
+        "bonusPoints": 0,
+        "totalPoints": 299,
+        "matchdayWins": 0.37
+      },
+      {
+        "rank": 27,
+        "participantId": "waltersen",
+        "name": "Waltersen",
+        "bonusPoints": 0,
+        "totalPoints": 298,
+        "matchdayWins": 0.19
+      },
+      {
+        "rank": 28,
         "participantId": "hardy17",
         "name": "Hardy17",
         "bonusPoints": 5,
@@ -3530,27 +3546,11 @@
         "matchdayWins": 0.56
       },
       {
-        "rank": 27,
-        "participantId": "baslermario",
-        "name": "baslermario",
-        "bonusPoints": 0,
-        "totalPoints": 297,
-        "matchdayWins": 0.37
-      },
-      {
-        "rank": 28,
-        "participantId": "waltersen",
-        "name": "Waltersen",
-        "bonusPoints": 0,
-        "totalPoints": 296,
-        "matchdayWins": 0.19
-      },
-      {
         "rank": 29,
         "participantId": "maikiliii",
         "name": "Maikiliii",
         "bonusPoints": 0,
-        "totalPoints": 294,
+        "totalPoints": 296,
         "matchdayWins": 0.19
       },
       {
@@ -3558,7 +3558,7 @@
         "participantId": "dominik1966",
         "name": "dominik1966",
         "bonusPoints": 0,
-        "totalPoints": 289,
+        "totalPoints": 291,
         "matchdayWins": 0.23
       },
       {
@@ -3566,7 +3566,7 @@
         "participantId": "andy1304",
         "name": "Andy1304",
         "bonusPoints": 0,
-        "totalPoints": 286,
+        "totalPoints": 288,
         "matchdayWins": 0.74
       },
       {
@@ -3574,11 +3574,27 @@
         "participantId": "zweikampfgott",
         "name": "ZweikampfGott",
         "bonusPoints": 0,
-        "totalPoints": 285,
+        "totalPoints": 287,
         "matchdayWins": 0.13
       },
       {
         "rank": 33,
+        "participantId": "playboymarc88",
+        "name": "PlayBoyMarc88",
+        "bonusPoints": 0,
+        "totalPoints": 285,
+        "matchdayWins": 0.21
+      },
+      {
+        "rank": 34,
+        "participantId": "souvard",
+        "name": "Souvard",
+        "bonusPoints": 0,
+        "totalPoints": 285,
+        "matchdayWins": 0.1
+      },
+      {
+        "rank": 35,
         "participantId": "sam-entspender",
         "name": "SAM_ENTSPENDER",
         "bonusPoints": 0,
@@ -3586,59 +3602,43 @@
         "matchdayWins": 0.3
       },
       {
-        "rank": 34,
-        "participantId": "playboymarc88",
-        "name": "PlayBoyMarc88",
-        "bonusPoints": 0,
-        "totalPoints": 283,
-        "matchdayWins": 0.21
-      },
-      {
-        "rank": 35,
-        "participantId": "souvard",
-        "name": "Souvard",
-        "bonusPoints": 0,
-        "totalPoints": 283,
-        "matchdayWins": 0.1
-      },
-      {
         "rank": 36,
         "participantId": "realzaragoza",
         "name": "Realzaragoza",
         "bonusPoints": 0,
-        "totalPoints": 280,
+        "totalPoints": 282,
         "matchdayWins": 0.23
       },
       {
         "rank": 37,
-        "participantId": "manuel",
-        "name": "Manuel",
+        "participantId": "18amfg99",
+        "name": "18AMFG99",
         "bonusPoints": 0,
-        "totalPoints": 279,
-        "matchdayWins": 0.18
+        "totalPoints": 281,
+        "matchdayWins": 0.25
       },
       {
         "rank": 38,
-        "participantId": "tortugasge",
-        "name": "TortugaSGE",
+        "participantId": "manuel",
+        "name": "Manuel",
         "bonusPoints": 0,
-        "totalPoints": 277,
+        "totalPoints": 281,
         "matchdayWins": 0.18
       },
       {
         "rank": 39,
-        "participantId": "18amfg99",
-        "name": "18AMFG99",
+        "participantId": "tortugasge",
+        "name": "TortugaSGE",
         "bonusPoints": 0,
-        "totalPoints": 276,
-        "matchdayWins": 0.25
+        "totalPoints": 279,
+        "matchdayWins": 0.18
       },
       {
         "rank": 40,
         "participantId": "sven-huhn",
         "name": "Sven_Huhn",
         "bonusPoints": 0,
-        "totalPoints": 276,
+        "totalPoints": 278,
         "matchdayWins": 0.24
       },
       {
@@ -3646,7 +3646,7 @@
         "participantId": "kleinersachse",
         "name": "kleinersachse",
         "bonusPoints": 0,
-        "totalPoints": 273,
+        "totalPoints": 275,
         "matchdayWins": 0.31
       },
       {
@@ -3654,7 +3654,7 @@
         "participantId": "flying-dutchman",
         "name": "Flying-Dutchman",
         "bonusPoints": 0,
-        "totalPoints": 270,
+        "totalPoints": 275,
         "matchdayWins": 0.11
       },
       {
@@ -3662,11 +3662,35 @@
         "participantId": "flokicker94",
         "name": "FloKicker94",
         "bonusPoints": 0,
-        "totalPoints": 268,
+        "totalPoints": 270,
         "matchdayWins": 0.18
       },
       {
         "rank": 44,
+        "participantId": "kevin",
+        "name": "Kevin",
+        "bonusPoints": 0,
+        "totalPoints": 269,
+        "matchdayWins": 0.11
+      },
+      {
+        "rank": 45,
+        "participantId": "oifinger",
+        "name": "Oifinger",
+        "bonusPoints": 5,
+        "totalPoints": 268,
+        "matchdayWins": 0.72
+      },
+      {
+        "rank": 46,
+        "participantId": "mikoog",
+        "name": "MiKoog",
+        "bonusPoints": 0,
+        "totalPoints": 267,
+        "matchdayWins": 0.47
+      },
+      {
+        "rank": 47,
         "participantId": "jwfussball",
         "name": "JWFUSSBALL",
         "bonusPoints": 0,
@@ -3674,51 +3698,27 @@
         "matchdayWins": 0.25
       },
       {
-        "rank": 45,
-        "participantId": "kevin",
-        "name": "Kevin",
-        "bonusPoints": 0,
-        "totalPoints": 267,
-        "matchdayWins": 0.11
-      },
-      {
-        "rank": 46,
-        "participantId": "mikoog",
-        "name": "MiKoog",
-        "bonusPoints": 0,
-        "totalPoints": 265,
-        "matchdayWins": 0.47
-      },
-      {
-        "rank": 47,
+        "rank": 48,
         "participantId": "glatze583",
         "name": "Glatze583",
         "bonusPoints": 5,
-        "totalPoints": 265,
+        "totalPoints": 267,
         "matchdayWins": 0.14
       },
       {
-        "rank": 48,
+        "rank": 49,
         "participantId": "lattenkracher",
         "name": "Lattenkracher",
         "bonusPoints": 5,
-        "totalPoints": 264,
+        "totalPoints": 266,
         "matchdayWins": 0.27
-      },
-      {
-        "rank": 49,
-        "participantId": "oifinger",
-        "name": "Oifinger",
-        "bonusPoints": 5,
-        "totalPoints": 263,
-        "matchdayWins": 0.72
       },
       {
         "rank": 50,
         "participantId": "adamj",
         "name": "AdamJ",
         "bonusPoints": 0,
-        "totalPoints": 263,
+        "totalPoints": 265,
         "matchdayWins": 0.2
       },
       {
@@ -3726,11 +3726,19 @@
         "participantId": "stevie26",
         "name": "Stevie26",
         "bonusPoints": 0,
-        "totalPoints": 261,
+        "totalPoints": 263,
         "matchdayWins": 1.23
       },
       {
         "rank": 52,
+        "participantId": "vebfriwiwerk",
+        "name": "VebFriwiwerk",
+        "bonusPoints": 0,
+        "totalPoints": 256,
+        "matchdayWins": 0.54
+      },
+      {
+        "rank": 53,
         "participantId": "juri",
         "name": "JuRi",
         "bonusPoints": 0,
@@ -3738,7 +3746,7 @@
         "matchdayWins": 2.04
       },
       {
-        "rank": 53,
+        "rank": 54,
         "participantId": "gruber",
         "name": "gRuBer",
         "bonusPoints": 0,
@@ -3746,7 +3754,15 @@
         "matchdayWins": 0.68
       },
       {
-        "rank": 54,
+        "rank": 55,
+        "participantId": "kevinhick",
+        "name": "Kevinhick",
+        "bonusPoints": 0,
+        "totalPoints": 252,
+        "matchdayWins": 0.03
+      },
+      {
+        "rank": 56,
         "participantId": "steff77",
         "name": "Steff77",
         "bonusPoints": 0,
@@ -3754,23 +3770,15 @@
         "matchdayWins": 1.15
       },
       {
-        "rank": 55,
-        "participantId": "kevinhick",
-        "name": "Kevinhick",
-        "bonusPoints": 0,
-        "totalPoints": 250,
-        "matchdayWins": 0.03
-      },
-      {
-        "rank": 56,
-        "participantId": "vebfriwiwerk",
-        "name": "VebFriwiwerk",
-        "bonusPoints": 0,
-        "totalPoints": 249,
-        "matchdayWins": 0.54
-      },
-      {
         "rank": 57,
+        "participantId": "kev1999",
+        "name": "Kev1999",
+        "bonusPoints": 0,
+        "totalPoints": 248,
+        "matchdayWins": 0.3
+      },
+      {
+        "rank": 58,
         "participantId": "quick",
         "name": "Quick",
         "bonusPoints": 0,
@@ -3778,19 +3786,11 @@
         "matchdayWins": 0.04
       },
       {
-        "rank": 58,
-        "participantId": "kev1999",
-        "name": "Kev1999",
-        "bonusPoints": 0,
-        "totalPoints": 243,
-        "matchdayWins": 0.3
-      },
-      {
         "rank": 59,
         "participantId": "salas1904",
         "name": "Salas1904",
         "bonusPoints": 0,
-        "totalPoints": 242,
+        "totalPoints": 244,
         "matchdayWins": 0.16
       },
       {
@@ -3806,7 +3806,7 @@
         "participantId": "mrjensationell",
         "name": "MrJensationell",
         "bonusPoints": 5,
-        "totalPoints": 236,
+        "totalPoints": 238,
         "matchdayWins": 0.17
       },
       {
@@ -3814,7 +3814,7 @@
         "participantId": "mary-grace",
         "name": "Mary-Grace",
         "bonusPoints": 0,
-        "totalPoints": 205,
+        "totalPoints": 207,
         "matchdayWins": 0.4
       },
       {
@@ -3822,7 +3822,7 @@
         "participantId": "seboso",
         "name": "Seboso",
         "bonusPoints": 0,
-        "totalPoints": 203,
+        "totalPoints": 205,
         "matchdayWins": 0.65
       },
       {
@@ -3830,7 +3830,7 @@
         "participantId": "nurderscf",
         "name": "NurDerSCF",
         "bonusPoints": 0,
-        "totalPoints": 182,
+        "totalPoints": 184,
         "matchdayWins": 0.16
       },
       {
@@ -3838,7 +3838,7 @@
         "participantId": "sam2004",
         "name": "Sam2004",
         "bonusPoints": 0,
-        "totalPoints": 174,
+        "totalPoints": 176,
         "matchdayWins": 0.23
       },
       {
@@ -3862,7 +3862,7 @@
         "participantId": "ximmox",
         "name": "xIMMOx",
         "bonusPoints": 5,
-        "totalPoints": 141,
+        "totalPoints": 143,
         "matchdayWins": 0.25
       },
       {
@@ -3934,7 +3934,7 @@
         "participantId": "heini1860",
         "name": "Heini1860",
         "bonusPoints": 0,
-        "totalPoints": 55,
+        "totalPoints": 57,
         "matchdayWins": 0.5
       },
       {
@@ -3942,7 +3942,7 @@
         "participantId": "max",
         "name": "Max",
         "bonusPoints": 0,
-        "totalPoints": 48,
+        "totalPoints": 50,
         "matchdayWins": 0.02
       },
       {
@@ -3974,7 +3974,7 @@
         "participantId": "majus",
         "name": "Majus",
         "bonusPoints": 0,
-        "totalPoints": 0,
+        "totalPoints": 2,
         "matchdayWins": 0
       }
     ]
@@ -8469,49 +8469,19 @@
           "rank": 1,
           "participantId": "g-threepwood",
           "name": "G.Threepwood",
-          "points": 12,
+          "points": 14,
           "bonusPoints": 5,
           "matchdayWinner": 0,
-          "totalPoints": 322,
+          "totalPoints": 324,
           "matchdayWins": 1.32,
           "matchdayRank": 1,
           "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 1,
+          "exactHits": 2,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
           "rank": 2,
-          "participantId": "cobra75",
-          "name": "Cobra75",
-          "points": 10,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 309,
-          "matchdayWins": 0.69,
-          "matchdayRank": 2,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 1,
-          "differenceHits": 0,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 2,
-          "participantId": "18amfg99",
-          "name": "18AMFG99",
-          "points": 10,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 284,
-          "matchdayWins": 0.25,
-          "matchdayRank": 2,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 4,
           "participantId": "tribuna33",
           "name": "TRIBUNA33",
           "points": 9,
@@ -8519,14 +8489,14 @@
           "matchdayWinner": 0,
           "totalPoints": 307,
           "matchdayWins": 0.19,
-          "matchdayRank": 4,
+          "matchdayRank": 2,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 5,
+          "rank": 3,
           "participantId": "flying-dutchman",
           "name": "Flying-Dutchman",
           "points": 8,
@@ -8534,14 +8504,14 @@
           "matchdayWinner": 0,
           "totalPoints": 275,
           "matchdayWins": 0.11,
-          "matchdayRank": 5,
+          "matchdayRank": 3,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
-          "differenceHits": 1,
-          "tendencyHits": 0
+          "differenceHits": 2,
+          "tendencyHits": 1
         },
         {
-          "rank": 6,
+          "rank": 4,
           "participantId": "opipeter",
           "name": "Opipeter",
           "points": 7,
@@ -8549,14 +8519,14 @@
           "matchdayWinner": 0,
           "totalPoints": 335,
           "matchdayWins": 1.25,
-          "matchdayRank": 6,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0
+          "tendencyHits": 1
         },
         {
-          "rank": 6,
+          "rank": 4,
           "participantId": "pochzerjung",
           "name": "PochzerJung",
           "points": 7,
@@ -8564,59 +8534,14 @@
           "matchdayWinner": 0,
           "totalPoints": 329,
           "matchdayWins": 1.94,
-          "matchdayRank": 6,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 6,
-          "participantId": "mariusv",
-          "name": "mariusv",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 322,
-          "matchdayWins": 0.11,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 6,
-          "participantId": "finch",
-          "name": "Finch",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 321,
-          "matchdayWins": 0.26,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
-          "participantId": "xib0o",
-          "name": "Xib0o",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 319,
-          "matchdayWins": 1.64,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "participantId": "11le",
           "name": "11LE",
           "points": 7,
@@ -8624,134 +8549,29 @@
           "matchdayWinner": 0,
           "totalPoints": 318,
           "matchdayWins": 0.43,
-          "matchdayRank": 6,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
-          "differenceHits": 0,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 6,
-          "participantId": "marius",
-          "name": "Marius",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 317,
-          "matchdayWins": 0.48,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 2
-        },
-        {
-          "rank": 6,
-          "participantId": "handgottes",
-          "name": "HandGottes",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 309,
-          "matchdayWins": 0.15,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
           "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 6,
-          "participantId": "cobra",
-          "name": "cobra",
+          "rank": 4,
+          "participantId": "cobra75",
+          "name": "Cobra75",
           "points": 7,
           "bonusPoints": 0,
           "matchdayWinner": 0,
           "totalPoints": 306,
-          "matchdayWins": 0.07,
-          "matchdayRank": 6,
+          "matchdayWins": 0.69,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
+          "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 6,
-          "participantId": "luki1887",
-          "name": "Luki1887",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 305,
-          "matchdayWins": 1.31,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
-          "participantId": "wildemoni",
-          "name": "WildeMoni",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 304,
-          "matchdayWins": 1.39,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
-          "participantId": "bvb09-opam",
-          "name": "BvB09-OpaM",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 303,
-          "matchdayWins": 0.16,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
-          "participantId": "waltersen",
-          "name": "Waltersen",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 301,
-          "matchdayWins": 0.19,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
-          "participantId": "maikiliii",
-          "name": "Maikiliii",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 299,
-          "matchdayWins": 0.19,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "participantId": "zweikampfgott",
           "name": "ZweikampfGott",
           "points": 7,
@@ -8759,29 +8579,14 @@
           "matchdayWinner": 0,
           "totalPoints": 287,
           "matchdayWins": 0.13,
-          "matchdayRank": 6,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
-          "differenceHits": 0,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 6,
-          "participantId": "realzaragoza",
-          "name": "Realzaragoza",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 285,
-          "matchdayWins": 0.23,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
           "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 6,
+          "rank": 4,
           "participantId": "souvard",
           "name": "Souvard",
           "points": 7,
@@ -8789,104 +8594,74 @@
           "matchdayWinner": 0,
           "totalPoints": 285,
           "matchdayWins": 0.1,
-          "matchdayRank": 6,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 6,
-          "participantId": "manuel",
-          "name": "Manuel",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 284,
-          "matchdayWins": 0.18,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 6,
-          "participantId": "kevin",
-          "name": "Kevin",
+          "rank": 4,
+          "participantId": "18amfg99",
+          "name": "18AMFG99",
           "points": 7,
           "bonusPoints": 0,
           "matchdayWinner": 0,
-          "totalPoints": 272,
-          "matchdayWins": 0.11,
-          "matchdayRank": 6,
+          "totalPoints": 281,
+          "matchdayWins": 0.25,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
+          "differenceHits": 1,
+          "tendencyHits": 2
         },
         {
-          "rank": 6,
-          "participantId": "mikoog",
-          "name": "MiKoog",
+          "rank": 4,
+          "participantId": "oifinger",
+          "name": "Oifinger",
           "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 270,
-          "matchdayWins": 0.47,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 6,
-          "participantId": "adamj",
-          "name": "AdamJ",
-          "points": 7,
-          "bonusPoints": 0,
+          "bonusPoints": 5,
           "matchdayWinner": 0,
           "totalPoints": 268,
-          "matchdayWins": 0.2,
-          "matchdayRank": 6,
+          "matchdayWins": 0.72,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
+          "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 6,
-          "participantId": "kev1999",
-          "name": "Kev1999",
+          "rank": 4,
+          "participantId": "vebfriwiwerk",
+          "name": "VebFriwiwerk",
           "points": 7,
           "bonusPoints": 0,
           "matchdayWinner": 0,
-          "totalPoints": 250,
-          "matchdayWins": 0.3,
-          "matchdayRank": 6,
+          "totalPoints": 256,
+          "matchdayWins": 0.54,
+          "matchdayRank": 4,
           "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 6,
-          "participantId": "mary-grace",
-          "name": "Mary-Grace",
-          "points": 7,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 210,
-          "matchdayWins": 0.4,
-          "matchdayRank": 6,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
+          "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 29,
+          "rank": 13,
+          "participantId": "marius",
+          "name": "Marius",
+          "points": 6,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 316,
+          "matchdayWins": 0.48,
+          "matchdayRank": 13,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 3
+        },
+        {
+          "rank": 13,
           "participantId": "andy1304",
           "name": "Andy1304",
           "points": 6,
@@ -8894,29 +8669,14 @@
           "matchdayWinner": 0,
           "totalPoints": 288,
           "matchdayWins": 0.74,
-          "matchdayRank": 29,
+          "matchdayRank": 13,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 2
+          "tendencyHits": 3
         },
         {
-          "rank": 29,
-          "participantId": "tortugasge",
-          "name": "TortugaSGE",
-          "points": 6,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 280,
-          "matchdayWins": 0.18,
-          "matchdayRank": 29,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 1,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 31,
+          "rank": 15,
           "participantId": "eckes2359",
           "name": "Eckes2359",
           "points": 5,
@@ -8924,59 +8684,29 @@
           "matchdayWinner": 0,
           "totalPoints": 301,
           "matchdayWins": 0.74,
-          "matchdayRank": 31,
+          "matchdayRank": 15,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 0
         },
         {
-          "rank": 31,
-          "participantId": "baslermario",
-          "name": "baslermario",
+          "rank": 15,
+          "participantId": "tortugasge",
+          "name": "TortugaSGE",
           "points": 5,
           "bonusPoints": 0,
           "matchdayWinner": 0,
-          "totalPoints": 300,
-          "matchdayWins": 0.37,
-          "matchdayRank": 31,
+          "totalPoints": 279,
+          "matchdayWins": 0.18,
+          "matchdayRank": 15,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
-          "differenceHits": 0,
+          "differenceHits": 1,
           "tendencyHits": 1
         },
         {
-          "rank": 31,
-          "participantId": "oifinger",
-          "name": "Oifinger",
-          "points": 5,
-          "bonusPoints": 5,
-          "matchdayWinner": 0,
-          "totalPoints": 266,
-          "matchdayWins": 0.72,
-          "matchdayRank": 31,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1
-        },
-        {
-          "rank": 31,
-          "participantId": "vebfriwiwerk",
-          "name": "VebFriwiwerk",
-          "points": 5,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 254,
-          "matchdayWins": 0.54,
-          "matchdayRank": 31,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 31,
+          "rank": 15,
           "participantId": "gruber",
           "name": "gRuBer",
           "points": 5,
@@ -8984,14 +8714,14 @@
           "matchdayWinner": 0,
           "totalPoints": 252,
           "matchdayWins": 0.68,
-          "matchdayRank": 31,
+          "matchdayRank": 15,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 0
         },
         {
-          "rank": 31,
+          "rank": 15,
           "participantId": "kevinhick",
           "name": "Kevinhick",
           "points": 5,
@@ -8999,29 +8729,29 @@
           "matchdayWinner": 0,
           "totalPoints": 252,
           "matchdayWins": 0.03,
-          "matchdayRank": 31,
+          "matchdayRank": 15,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 1,
-          "tendencyHits": 0
-        },
-        {
-          "rank": 31,
-          "participantId": "nurderscf",
-          "name": "NurDerSCF",
-          "points": 5,
-          "bonusPoints": 0,
-          "matchdayWinner": 0,
-          "totalPoints": 185,
-          "matchdayWins": 0.16,
-          "matchdayRank": 31,
-          "detailStatus": "folgt-nach-spieltagsabschluss",
-          "exactHits": 0,
-          "differenceHits": 0,
           "tendencyHits": 1
         },
         {
-          "rank": 38,
+          "rank": 15,
+          "participantId": "kev1999",
+          "name": "Kev1999",
+          "points": 5,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 248,
+          "matchdayWins": 0.3,
+          "matchdayRank": 15,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 1,
+          "tendencyHits": 1
+        },
+        {
+          "rank": 20,
           "participantId": "olympiakos",
           "name": "Olympiakos",
           "points": 4,
@@ -9029,14 +8759,14 @@
           "matchdayWinner": 0,
           "totalPoints": 348,
           "matchdayWins": 1.22,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "dani1893",
           "name": "Dani1893",
           "points": 4,
@@ -9044,14 +8774,14 @@
           "matchdayWinner": 0,
           "totalPoints": 340,
           "matchdayWins": 1.32,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "rk69",
           "name": "RK69",
           "points": 4,
@@ -9059,14 +8789,44 @@
           "matchdayWinner": 0,
           "totalPoints": 321,
           "matchdayWins": 0.23,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "mariusv",
+          "name": "mariusv",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 319,
+          "matchdayWins": 0.11,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "finch",
+          "name": "Finch",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 318,
+          "matchdayWins": 0.26,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "pauli",
           "name": "Pauli",
           "points": 4,
@@ -9074,14 +8834,29 @@
           "matchdayWinner": 0,
           "totalPoints": 317,
           "matchdayWins": 0.27,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "xib0o",
+          "name": "Xib0o",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 316,
+          "matchdayWins": 1.64,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "bigdog",
           "name": "Bigdog",
           "points": 4,
@@ -9089,14 +8864,14 @@
           "matchdayWinner": 0,
           "totalPoints": 308,
           "matchdayWins": 0.29,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "mythos",
           "name": "Mythos",
           "points": 4,
@@ -9104,14 +8879,29 @@
           "matchdayWinner": 0,
           "totalPoints": 306,
           "matchdayWins": 1.59,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "handgottes",
+          "name": "HandGottes",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 306,
+          "matchdayWins": 0.15,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "sgbw",
           "name": "sgbw",
           "points": 4,
@@ -9119,14 +8909,14 @@
           "matchdayWinner": 0,
           "totalPoints": 304,
           "matchdayWins": 0.24,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "gerrit1887",
           "name": "Gerrit1887",
           "points": 4,
@@ -9134,14 +8924,119 @@
           "matchdayWinner": 0,
           "totalPoints": 304,
           "matchdayWins": 0.17,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "cobra",
+          "name": "cobra",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 303,
+          "matchdayWins": 0.07,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "luki1887",
+          "name": "Luki1887",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 302,
+          "matchdayWins": 1.31,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "wildemoni",
+          "name": "WildeMoni",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 301,
+          "matchdayWins": 1.39,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "bvb09-opam",
+          "name": "BvB09-OpaM",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 300,
+          "matchdayWins": 0.16,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "baslermario",
+          "name": "baslermario",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 299,
+          "matchdayWins": 0.37,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "waltersen",
+          "name": "Waltersen",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 298,
+          "matchdayWins": 0.19,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "maikiliii",
+          "name": "Maikiliii",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 296,
+          "matchdayWins": 0.19,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "dominik1966",
           "name": "dominik1966",
           "points": 4,
@@ -9149,14 +9044,14 @@
           "matchdayWinner": 0,
           "totalPoints": 291,
           "matchdayWins": 0.23,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "playboymarc88",
           "name": "PlayBoyMarc88",
           "points": 4,
@@ -9164,14 +9059,44 @@
           "matchdayWinner": 0,
           "totalPoints": 285,
           "matchdayWins": 0.21,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "realzaragoza",
+          "name": "Realzaragoza",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 282,
+          "matchdayWins": 0.23,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "manuel",
+          "name": "Manuel",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 281,
+          "matchdayWins": 0.18,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "kleinersachse",
           "name": "kleinersachse",
           "points": 4,
@@ -9179,14 +9104,44 @@
           "matchdayWinner": 0,
           "totalPoints": 275,
           "matchdayWins": 0.31,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "kevin",
+          "name": "Kevin",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 269,
+          "matchdayWins": 0.11,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
+          "participantId": "mikoog",
+          "name": "MiKoog",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 267,
+          "matchdayWins": 0.47,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "glatze583",
           "name": "Glatze583",
           "points": 4,
@@ -9194,14 +9149,29 @@
           "matchdayWinner": 0,
           "totalPoints": 267,
           "matchdayWins": 0.14,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "adamj",
+          "name": "AdamJ",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 265,
+          "matchdayWins": 0.2,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "stevie26",
           "name": "Stevie26",
           "points": 4,
@@ -9209,14 +9179,14 @@
           "matchdayWinner": 0,
           "totalPoints": 263,
           "matchdayWins": 1.23,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "salas1904",
           "name": "Salas1904",
           "points": 4,
@@ -9224,14 +9194,14 @@
           "matchdayWinner": 0,
           "totalPoints": 244,
           "matchdayWins": 0.16,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "mrjensationell",
           "name": "MrJensationell",
           "points": 4,
@@ -9239,14 +9209,29 @@
           "matchdayWinner": 0,
           "totalPoints": 238,
           "matchdayWins": 0.17,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "mary-grace",
+          "name": "Mary-Grace",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 207,
+          "matchdayWins": 0.4,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "seboso",
           "name": "Seboso",
           "points": 4,
@@ -9254,14 +9239,29 @@
           "matchdayWinner": 0,
           "totalPoints": 205,
           "matchdayWins": 0.65,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
+          "participantId": "nurderscf",
+          "name": "NurDerSCF",
+          "points": 4,
+          "bonusPoints": 0,
+          "matchdayWinner": 0,
+          "totalPoints": 184,
+          "matchdayWins": 0.16,
+          "matchdayRank": 20,
+          "detailStatus": "folgt-nach-spieltagsabschluss",
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2
+        },
+        {
+          "rank": 20,
           "participantId": "sam2004",
           "name": "Sam2004",
           "points": 4,
@@ -9269,14 +9269,14 @@
           "matchdayWinner": 0,
           "totalPoints": 176,
           "matchdayWins": 0.23,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "ximmox",
           "name": "xIMMOx",
           "points": 4,
@@ -9284,14 +9284,14 @@
           "matchdayWinner": 0,
           "totalPoints": 143,
           "matchdayWins": 0.25,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
-          "rank": 38,
+          "rank": 20,
           "participantId": "max",
           "name": "Max",
           "points": 4,
@@ -9299,11 +9299,11 @@
           "matchdayWinner": 0,
           "totalPoints": 50,
           "matchdayWins": 0.02,
-          "matchdayRank": 38,
+          "matchdayRank": 20,
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1
+          "tendencyHits": 2
         },
         {
           "rank": 57,
@@ -9363,7 +9363,7 @@
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0
+          "tendencyHits": 1
         },
         {
           "rank": 57,
@@ -9378,7 +9378,7 @@
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0
+          "tendencyHits": 1
         },
         {
           "rank": 57,
@@ -9393,7 +9393,7 @@
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0
+          "tendencyHits": 1
         },
         {
           "rank": 57,
@@ -9408,7 +9408,7 @@
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0
+          "tendencyHits": 1
         },
         {
           "rank": 57,
@@ -9423,7 +9423,7 @@
           "detailStatus": "folgt-nach-spieltagsabschluss",
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0
+          "tendencyHits": 1
         },
         {
           "rank": 65,
@@ -9700,32 +9700,12 @@
         {
           "participantId": "g-threepwood",
           "name": "G.Threepwood",
-          "totalPoints": 12,
+          "totalPoints": 14,
           "matchdayWins": 0,
-          "exactHits": 1,
+          "exactHits": 2,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 1
-        },
-        {
-          "participantId": "cobra75",
-          "name": "Cobra75",
-          "totalPoints": 10,
-          "matchdayWins": 0,
-          "exactHits": 1,
-          "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 2
-        },
-        {
-          "participantId": "18amfg99",
-          "name": "18AMFG99",
-          "totalPoints": 10,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 3
         },
         {
           "participantId": "tribuna33",
@@ -9734,8 +9714,8 @@
           "matchdayWins": 0,
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 4
+          "tendencyHits": 2,
+          "rank": 2
         },
         {
           "participantId": "flying-dutchman",
@@ -9743,9 +9723,9 @@
           "totalPoints": 8,
           "matchdayWins": 0,
           "exactHits": 0,
-          "differenceHits": 1,
-          "tendencyHits": 0,
-          "rank": 5
+          "differenceHits": 2,
+          "tendencyHits": 1,
+          "rank": 3
         },
         {
           "participantId": "zweikampfgott",
@@ -9754,58 +9734,18 @@
           "matchdayWins": 0,
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 6
+          "tendencyHits": 1,
+          "rank": 4
         },
         {
-          "participantId": "manuel",
-          "name": "Manuel",
+          "participantId": "vebfriwiwerk",
+          "name": "VebFriwiwerk",
           "totalPoints": 7,
           "matchdayWins": 0,
-          "exactHits": 0,
+          "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 1,
-          "rank": 7
-        },
-        {
-          "participantId": "mary-grace",
-          "name": "Mary-Grace",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 8
-        },
-        {
-          "participantId": "kevin",
-          "name": "Kevin",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 9
-        },
-        {
-          "participantId": "handgottes",
-          "name": "HandGottes",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 10
-        },
-        {
-          "participantId": "marius",
-          "name": "Marius",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 2,
-          "rank": 11
+          "rank": 5
         },
         {
           "participantId": "11le",
@@ -9814,58 +9754,8 @@
           "matchdayWins": 0,
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 12
-        },
-        {
-          "participantId": "wildemoni",
-          "name": "WildeMoni",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
           "tendencyHits": 1,
-          "rank": 13
-        },
-        {
-          "participantId": "maikiliii",
-          "name": "Maikiliii",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 14
-        },
-        {
-          "participantId": "kev1999",
-          "name": "Kev1999",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 15
-        },
-        {
-          "participantId": "adamj",
-          "name": "AdamJ",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 16
-        },
-        {
-          "participantId": "mariusv",
-          "name": "mariusv",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 17
+          "rank": 6
         },
         {
           "participantId": "souvard",
@@ -9874,38 +9764,28 @@
           "matchdayWins": 0,
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 18
+          "tendencyHits": 1,
+          "rank": 7
         },
         {
-          "participantId": "cobra",
-          "name": "cobra",
+          "participantId": "oifinger",
+          "name": "Oifinger",
           "totalPoints": 7,
           "matchdayWins": 0,
-          "exactHits": 0,
+          "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 1,
-          "rank": 19
+          "rank": 8
         },
         {
-          "participantId": "realzaragoza",
-          "name": "Realzaragoza",
+          "participantId": "cobra75",
+          "name": "Cobra75",
           "totalPoints": 7,
           "matchdayWins": 0,
-          "exactHits": 0,
+          "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 1,
-          "rank": 20
-        },
-        {
-          "participantId": "luki1887",
-          "name": "Luki1887",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 21
+          "rank": 9
         },
         {
           "participantId": "opipeter",
@@ -9914,28 +9794,8 @@
           "matchdayWins": 0,
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 22
-        },
-        {
-          "participantId": "mikoog",
-          "name": "MiKoog",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
           "tendencyHits": 1,
-          "rank": 23
-        },
-        {
-          "participantId": "bvb09-opam",
-          "name": "BvB09-OpaM",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 24
+          "rank": 10
         },
         {
           "participantId": "pochzerjung",
@@ -9944,38 +9804,28 @@
           "matchdayWins": 0,
           "exactHits": 1,
           "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 25
+          "tendencyHits": 1,
+          "rank": 11
         },
         {
-          "participantId": "waltersen",
-          "name": "Waltersen",
+          "participantId": "18amfg99",
+          "name": "18AMFG99",
           "totalPoints": 7,
           "matchdayWins": 0,
           "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 26
+          "differenceHits": 1,
+          "tendencyHits": 2,
+          "rank": 12
         },
         {
-          "participantId": "finch",
-          "name": "Finch",
-          "totalPoints": 7,
+          "participantId": "marius",
+          "name": "Marius",
+          "totalPoints": 6,
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 27
-        },
-        {
-          "participantId": "xib0o",
-          "name": "Xib0o",
-          "totalPoints": 7,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 28
+          "tendencyHits": 3,
+          "rank": 13
         },
         {
           "participantId": "andy1304",
@@ -9984,38 +9834,18 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 2,
-          "rank": 29
+          "tendencyHits": 3,
+          "rank": 14
         },
         {
-          "participantId": "tortugasge",
-          "name": "TortugaSGE",
-          "totalPoints": 6,
+          "participantId": "kev1999",
+          "name": "Kev1999",
+          "totalPoints": 5,
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 1,
-          "tendencyHits": 0,
-          "rank": 30
-        },
-        {
-          "participantId": "vebfriwiwerk",
-          "name": "VebFriwiwerk",
-          "totalPoints": 5,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 0,
-          "rank": 31
-        },
-        {
-          "participantId": "baslermario",
-          "name": "baslermario",
-          "totalPoints": 5,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
           "tendencyHits": 1,
-          "rank": 32
+          "rank": 15
         },
         {
           "participantId": "gruber",
@@ -10025,27 +9855,17 @@
           "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 0,
-          "rank": 33
+          "rank": 16
         },
         {
-          "participantId": "oifinger",
-          "name": "Oifinger",
+          "participantId": "tortugasge",
+          "name": "TortugaSGE",
           "totalPoints": 5,
           "matchdayWins": 0,
           "exactHits": 0,
-          "differenceHits": 0,
+          "differenceHits": 1,
           "tendencyHits": 1,
-          "rank": 34
-        },
-        {
-          "participantId": "nurderscf",
-          "name": "NurDerSCF",
-          "totalPoints": 5,
-          "matchdayWins": 0,
-          "exactHits": 0,
-          "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 35
+          "rank": 17
         },
         {
           "participantId": "eckes2359",
@@ -10055,7 +9875,7 @@
           "exactHits": 1,
           "differenceHits": 0,
           "tendencyHits": 0,
-          "rank": 36
+          "rank": 18
         },
         {
           "participantId": "kevinhick",
@@ -10064,8 +9884,18 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 1,
-          "tendencyHits": 0,
-          "rank": 37
+          "tendencyHits": 1,
+          "rank": 19
+        },
+        {
+          "participantId": "manuel",
+          "name": "Manuel",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 20
         },
         {
           "participantId": "kleinersachse",
@@ -10074,8 +9904,18 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 38
+          "tendencyHits": 2,
+          "rank": 21
+        },
+        {
+          "participantId": "mary-grace",
+          "name": "Mary-Grace",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 22
         },
         {
           "participantId": "ximmox",
@@ -10084,8 +9924,28 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 39
+          "tendencyHits": 2,
+          "rank": 23
+        },
+        {
+          "participantId": "kevin",
+          "name": "Kevin",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 24
+        },
+        {
+          "participantId": "handgottes",
+          "name": "HandGottes",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 25
         },
         {
           "participantId": "salas1904",
@@ -10094,8 +9954,38 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 40
+          "tendencyHits": 2,
+          "rank": 26
+        },
+        {
+          "participantId": "wildemoni",
+          "name": "WildeMoni",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 27
+        },
+        {
+          "participantId": "baslermario",
+          "name": "baslermario",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 28
+        },
+        {
+          "participantId": "maikiliii",
+          "name": "Maikiliii",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 29
         },
         {
           "participantId": "bigdog",
@@ -10104,8 +9994,8 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 41
+          "tendencyHits": 2,
+          "rank": 30
         },
         {
           "participantId": "rk69",
@@ -10114,8 +10004,28 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 42
+          "tendencyHits": 2,
+          "rank": 31
+        },
+        {
+          "participantId": "adamj",
+          "name": "AdamJ",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 32
+        },
+        {
+          "participantId": "mariusv",
+          "name": "mariusv",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 33
         },
         {
           "participantId": "mythos",
@@ -10124,8 +10034,8 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 43
+          "tendencyHits": 2,
+          "rank": 34
         },
         {
           "participantId": "glatze583",
@@ -10134,8 +10044,38 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 44
+          "tendencyHits": 2,
+          "rank": 35
+        },
+        {
+          "participantId": "cobra",
+          "name": "cobra",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 36
+        },
+        {
+          "participantId": "realzaragoza",
+          "name": "Realzaragoza",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 37
+        },
+        {
+          "participantId": "luki1887",
+          "name": "Luki1887",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 38
         },
         {
           "participantId": "dani1893",
@@ -10144,8 +10084,8 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 45
+          "tendencyHits": 2,
+          "rank": 39
         },
         {
           "participantId": "dominik1966",
@@ -10154,8 +10094,38 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 46
+          "tendencyHits": 2,
+          "rank": 40
+        },
+        {
+          "participantId": "mikoog",
+          "name": "MiKoog",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 41
+        },
+        {
+          "participantId": "bvb09-opam",
+          "name": "BvB09-OpaM",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 42
+        },
+        {
+          "participantId": "nurderscf",
+          "name": "NurDerSCF",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 43
         },
         {
           "participantId": "playboymarc88",
@@ -10164,8 +10134,8 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 47
+          "tendencyHits": 2,
+          "rank": 44
         },
         {
           "participantId": "sam2004",
@@ -10174,8 +10144,18 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
-          "rank": 48
+          "tendencyHits": 2,
+          "rank": 45
+        },
+        {
+          "participantId": "waltersen",
+          "name": "Waltersen",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 46
         },
         {
           "participantId": "gerrit1887",
@@ -10184,7 +10164,27 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
+          "rank": 47
+        },
+        {
+          "participantId": "finch",
+          "name": "Finch",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
+          "rank": 48
+        },
+        {
+          "participantId": "xib0o",
+          "name": "Xib0o",
+          "totalPoints": 4,
+          "matchdayWins": 0,
+          "exactHits": 0,
+          "differenceHits": 0,
+          "tendencyHits": 2,
           "rank": 49
         },
         {
@@ -10194,7 +10194,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 50
         },
         {
@@ -10204,7 +10204,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 51
         },
         {
@@ -10214,7 +10214,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 52
         },
         {
@@ -10224,7 +10224,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 53
         },
         {
@@ -10234,7 +10234,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 54
         },
         {
@@ -10244,7 +10244,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 55
         },
         {
@@ -10254,7 +10254,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 1,
+          "tendencyHits": 2,
           "rank": 56
         },
         {
@@ -10264,7 +10264,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0,
+          "tendencyHits": 1,
           "rank": 57
         },
         {
@@ -10294,7 +10294,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0,
+          "tendencyHits": 1,
           "rank": 60
         },
         {
@@ -10304,7 +10304,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0,
+          "tendencyHits": 1,
           "rank": 61
         },
         {
@@ -10324,7 +10324,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0,
+          "tendencyHits": 1,
           "rank": 63
         },
         {
@@ -10334,7 +10334,7 @@
           "matchdayWins": 0,
           "exactHits": 0,
           "differenceHits": 0,
-          "tendencyHits": 0,
+          "tendencyHits": 1,
           "rank": 64
         },
         {
@@ -10523,11 +10523,11 @@
           "rank": 1,
           "name": "Old Smugglers Team",
           "memberCount": 18,
-          "pointsSum": 95,
-          "points": 5.28,
-          "totalPoints": 5.28,
-          "averagePoints": 5.28,
-          "kicktippControlValue": 5.28,
+          "pointsSum": 79,
+          "points": 4.39,
+          "totalPoints": 4.39,
+          "averagePoints": 4.39,
+          "kicktippControlValue": 4.39,
           "validated": true,
           "source": "Kicktipp-kontrollierter Mitglieder-Durchschnitt"
         },
@@ -10535,11 +10535,11 @@
           "rank": 2,
           "name": "New Smugglers Team",
           "memberCount": 64,
-          "pointsSum": 254,
-          "points": 3.97,
-          "totalPoints": 3.97,
-          "averagePoints": 3.97,
-          "kicktippControlValue": 3.97,
+          "pointsSum": 216,
+          "points": 3.38,
+          "totalPoints": 3.38,
+          "averagePoints": 3.38,
+          "kicktippControlValue": 3.38,
           "validated": true,
           "source": "Kicktipp-kontrollierter Mitglieder-Durchschnitt"
         }
@@ -10547,37 +10547,37 @@
       "overallLeader": {
         "participantId": "g-threepwood",
         "name": "G.Threepwood",
-        "totalPoints": 12,
+        "totalPoints": 14,
         "matchdayWins": 0,
-        "exactHits": 1,
+        "exactHits": 2,
         "differenceHits": 0,
-        "tendencyHits": 1,
+        "tendencyHits": 2,
         "rank": 1
       },
       "matchdayLeader": {
         "rank": 1,
         "participantId": "g-threepwood",
         "name": "G.Threepwood",
-        "points": 12,
+        "points": 14,
         "bonusPoints": 5,
         "matchdayWinner": 0,
-        "totalPoints": 322,
+        "totalPoints": 324,
         "matchdayWins": 1.32,
         "matchdayRank": 1,
         "detailStatus": "folgt-nach-spieltagsabschluss",
-        "exactHits": 1,
+        "exactHits": 2,
         "differenceHits": 0,
-        "tendencyHits": 1
+        "tendencyHits": 2
       },
       "teamWinner": {
         "rank": 1,
         "name": "Old Smugglers Team",
         "memberCount": 18,
-        "pointsSum": 95,
-        "points": 5.28,
-        "totalPoints": 5.28,
-        "averagePoints": 5.28,
-        "kicktippControlValue": 5.28,
+        "pointsSum": 79,
+        "points": 4.39,
+        "totalPoints": 4.39,
+        "averagePoints": 4.39,
+        "kicktippControlValue": 4.39,
         "validated": true,
         "source": "Kicktipp-kontrollierter Mitglieder-Durchschnitt"
       },
@@ -10586,12 +10586,12 @@
         "active": true,
         "label": "DFB-Pokal Achtelfinale",
         "round": "Achtelfinale",
-        "completed": 2,
+        "completed": 4,
         "total": 8,
-        "notice": "Zwischenstand nach 2 von 8 Spielen – die Spieltagswertung wird am Spieltagsende finalisiert."
+        "notice": "Zwischenstand nach 4 von 8 Spielen – die Spieltagswertung wird am Spieltagsende finalisiert."
       },
-      "matchdayNotice": "Zwischenstand nach 2 von 8 Spielen – die Spieltagswertung wird am Spieltagsende finalisiert.",
-      "matchdayLabel": "DFB-Pokal Achtelfinale · Zwischenstand nach 2 von 8 Spielen – die Spieltagswertung wird am Spieltagsende finalisiert."
+      "matchdayNotice": "Zwischenstand nach 4 von 8 Spielen – die Spieltagswertung wird am Spieltagsende finalisiert.",
+      "matchdayLabel": "DFB-Pokal Achtelfinale · Zwischenstand nach 4 von 8 Spielen – die Spieltagswertung wird am Spieltagsende finalisiert."
     },
     "relegation": {
       "id": "relegation",

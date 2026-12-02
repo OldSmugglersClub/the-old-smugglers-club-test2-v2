@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
   "datenVersion": 66,
-  "aktualisiertAm": "2026-12-01T20:57:47.659Z",
+  "aktualisiertAm": "2026-12-02T04:08:21.243Z",
   "aktiveSaison": "2026-27",
-  "quelle": "TOSMC-Admin 7.1.5 Zwischenstand",
+  "quelle": "TOSMC-Admin 7.1.6 Zwischenstand",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -18773,7 +18773,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-01T20:57:47.659Z",
+              "stand": "2026-12-02T04:08:21.243Z",
               "abgegeben": 62,
               "nichtAbgegeben": 20,
               "verborgen": 0,
@@ -18792,7 +18792,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-01T20:57:47.659Z"
+            "aktualisiertAm": "2026-12-02T04:08:21.243Z"
           },
           {
             "id": "dfb-2026-27-af-02",
@@ -18819,7 +18819,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-01T20:57:47.659Z",
+              "stand": "2026-12-02T04:08:21.243Z",
               "abgegeben": 62,
               "nichtAbgegeben": 20,
               "verborgen": 0,
@@ -18838,7 +18838,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-01T20:57:47.659Z"
+            "aktualisiertAm": "2026-12-02T04:08:21.243Z"
           },
           {
             "id": "dfb-2026-27-af-03",
@@ -18856,12 +18856,35 @@
             "terminBestaetigt": true,
             "heimTeamId": "moenchengladbach",
             "auswaertsTeamId": "darmstadt-98",
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "heimtore": 1,
+            "auswaertstore": 2,
+            "status": "beendet",
+            "ergebnisNach90MinutenBestaetigt": true,
             "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
-            "quelleStand": "2026-11-04"
+            "quelleStand": "2026-11-04",
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-02T04:08:21.243Z",
+              "abgegeben": 64,
+              "nichtAbgegeben": 18,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 48,
+                  "prozent": 75
+                },
+                "2": {
+                  "anzahl": 7,
+                  "prozent": 10.9
+                },
+                "X": {
+                  "anzahl": 9,
+                  "prozent": 14.1
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-02T04:08:21.243Z"
           },
           {
             "id": "dfb-2026-27-af-04",
@@ -18879,12 +18902,35 @@
             "terminBestaetigt": true,
             "heimTeamId": "bayern-muenchen",
             "auswaertsTeamId": "hertha-bsc",
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "heimtore": 6,
+            "auswaertstore": 1,
+            "status": "beendet",
+            "ergebnisNach90MinutenBestaetigt": true,
             "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
-            "quelleStand": "2026-11-04"
+            "quelleStand": "2026-11-04",
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-02T04:08:21.243Z",
+              "abgegeben": 64,
+              "nichtAbgegeben": 18,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 57,
+                  "prozent": 89.1
+                },
+                "2": {
+                  "anzahl": 4,
+                  "prozent": 6.3
+                },
+                "X": {
+                  "anzahl": 3,
+                  "prozent": 4.7
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-02T04:08:21.243Z"
           },
           {
             "id": "dfb-2026-27-af-05",
@@ -968047,8 +968093,8 @@
         "wertung": "dfb-pokal",
         "label": "DFB-Pokal",
         "runde": "Achtelfinale",
-        "erstelltAm": "2026-12-01T20:57:04.972Z",
-        "aktualisiertAm": "2026-12-01T20:57:47.817Z",
+        "erstelltAm": "2026-12-02T04:07:32.413Z",
+        "aktualisiertAm": "2026-12-02T04:08:21.425Z",
         "spiele": [
           {
             "id": "dfb-2026-27-af-01",
@@ -968121,10 +968167,10 @@
             "terminBestaetigt": true,
             "heimTeamId": "moenchengladbach",
             "auswaertsTeamId": "darmstadt-98",
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "heimtore": 1,
+            "auswaertstore": 2,
+            "status": "beendet",
+            "ergebnisNach90MinutenBestaetigt": true,
             "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
             "quelleStand": "2026-11-04",
             "tippStatus": "vorlaeufig",
@@ -968148,10 +968194,10 @@
             "terminBestaetigt": true,
             "heimTeamId": "bayern-muenchen",
             "auswaertsTeamId": "hertha-bsc",
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "heimtore": 6,
+            "auswaertstore": 1,
+            "status": "beendet",
+            "ergebnisNach90MinutenBestaetigt": true,
             "quelle": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
             "quelleStand": "2026-11-04",
             "tippStatus": "vorlaeufig",
@@ -968269,7 +968315,7 @@
         ],
         "tippImportHistorie": [],
         "status": "teilweise",
-        "statusErmitteltAm": "2026-12-01T20:57:04.972Z"
+        "statusErmitteltAm": "2026-12-02T04:07:32.413Z"
       }
     ]
   },
