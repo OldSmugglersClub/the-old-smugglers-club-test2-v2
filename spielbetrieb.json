@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
   "datenVersion": 71,
-  "aktualisiertAm": "2026-12-06T19:21:28.989Z",
+  "aktualisiertAm": "2026-12-06T20:13:13.280Z",
   "aktiveSaison": "2026-27",
-  "quelle": "TOSMC-Admin 7.1.7",
+  "quelle": "TOSMC-Admin 7.1.8",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -8077,7 +8077,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 65,
               "nichtAbgegeben": 18,
               "verborgen": 0,
@@ -8096,7 +8096,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-101",
@@ -8124,7 +8124,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 65,
               "nichtAbgegeben": 18,
               "verborgen": 0,
@@ -8143,7 +8143,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-102",
@@ -8171,7 +8171,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 65,
               "nichtAbgegeben": 18,
               "verborgen": 0,
@@ -8190,7 +8190,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-103",
@@ -8218,7 +8218,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 65,
               "nichtAbgegeben": 18,
               "verborgen": 0,
@@ -8237,7 +8237,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-104",
@@ -8265,7 +8265,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 65,
               "nichtAbgegeben": 18,
               "verborgen": 0,
@@ -8284,7 +8284,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-105",
@@ -8312,7 +8312,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 65,
               "nichtAbgegeben": 18,
               "verborgen": 0,
@@ -8331,7 +8331,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-106",
@@ -8359,7 +8359,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 65,
               "nichtAbgegeben": 18,
               "verborgen": 0,
@@ -8378,7 +8378,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-107",
@@ -8406,7 +8406,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 64,
               "nichtAbgegeben": 19,
               "verborgen": 0,
@@ -8425,7 +8425,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-12-108",
@@ -8453,7 +8453,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-06T19:21:28.989Z",
+              "stand": "2026-12-06T20:13:13.280Z",
               "abgegeben": 64,
               "nichtAbgegeben": 19,
               "verborgen": 0,
@@ -8472,7 +8472,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-06T19:21:28.989Z"
+            "aktualisiertAm": "2026-12-06T20:13:13.280Z"
           },
           {
             "id": "bl-2026-27-13-109",
@@ -567274,9 +567274,9 @@
       {
         "id": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
         "fachlicheId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
-        "erstelltAm": "2026-12-06T19:21:28.989Z",
-        "aktualisiertAm": "2026-12-06T19:21:28.989Z",
-        "gespeichertAm": "2026-12-06T19:21:28.989Z",
+        "erstelltAm": "2026-12-06T20:13:13.280Z",
+        "aktualisiertAm": "2026-12-06T20:13:13.280Z",
+        "gespeichertAm": "2026-12-06T20:13:13.280Z",
         "modus": "test",
         "wertung": "bundesliga",
         "label": "Bundesliga",
@@ -1033029,9 +1033029,9 @@
         "label": "Bundesliga",
         "runde": "12. Spieltag",
         "status": "abgeschlossen",
-        "erstelltAm": "2026-12-06T19:21:28.989Z",
-        "aktualisiertAm": "2026-12-06T19:21:28.989Z",
-        "abgeschlossenAm": "2026-12-06T19:21:28.989Z",
+        "erstelltAm": "2026-12-06T20:13:13.280Z",
+        "aktualisiertAm": "2026-12-06T20:13:13.280Z",
+        "abgeschlossenAm": "2026-12-06T20:13:13.280Z",
         "migriertAusAbgeschlossenemAuftrag": true,
         "spiele": [
           {
