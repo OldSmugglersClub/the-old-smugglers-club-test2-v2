@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 59,
-  "aktualisiert": "2026-12-05",
+  "datenVersion": 60,
+  "aktualisiert": "2026-12-06",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -652,6 +652,10 @@
     },
     {
       "name": "A. Ilic",
+      "tore": 1
+    },
+    {
+      "name": "F. Chaïbi",
       "tore": 1
     },
     {
