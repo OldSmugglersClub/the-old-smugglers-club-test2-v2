@@ -6393,14 +6393,38 @@
           "datumAnzeige": "11.12.2026",
           "anstoss": "20:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 3,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "hamburger-sv",
-          "auswaertsTeamId": "schalke-04"
+          "auswaertsTeamId": "schalke-04",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-11T22:46:42.015Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 46,
+                "prozent": 74.2
+              },
+              "2": {
+                "anzahl": 7,
+                "prozent": 11.3
+              },
+              "X": {
+                "anzahl": 9,
+                "prozent": 14.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-11T22:46:42.015Z"
         },
         {
           "id": "bl-2026-27-13-115",
@@ -15546,7 +15570,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 54,
             "nichtAbgegeben": 29,
             "verborgen": 0,
@@ -15565,7 +15589,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87479",
@@ -15593,7 +15617,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 54,
             "nichtAbgegeben": 29,
             "verborgen": 0,
@@ -15612,7 +15636,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87480",
@@ -15640,7 +15664,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 56,
             "nichtAbgegeben": 27,
             "verborgen": 0,
@@ -15659,7 +15683,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87481",
@@ -15687,7 +15711,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 56,
             "nichtAbgegeben": 27,
             "verborgen": 0,
@@ -15706,7 +15730,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87482",
@@ -15734,7 +15758,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 56,
             "nichtAbgegeben": 27,
             "verborgen": 0,
@@ -15753,7 +15777,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87483",
@@ -15781,7 +15805,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 56,
             "nichtAbgegeben": 27,
             "verborgen": 0,
@@ -15800,7 +15824,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87484",
@@ -15828,7 +15852,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 56,
             "nichtAbgegeben": 27,
             "verborgen": 0,
@@ -15847,7 +15871,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87485",
@@ -15875,7 +15899,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 56,
             "nichtAbgegeben": 27,
             "verborgen": 0,
@@ -15894,7 +15918,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87486",
@@ -15922,7 +15946,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 56,
             "nichtAbgegeben": 27,
             "verborgen": 0,
@@ -15941,7 +15965,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87487",
@@ -15969,7 +15993,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 58,
             "nichtAbgegeben": 25,
             "verborgen": 0,
@@ -15988,7 +16012,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87488",
@@ -16016,7 +16040,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 58,
             "nichtAbgegeben": 25,
             "verborgen": 0,
@@ -16035,7 +16059,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87489",
@@ -16063,7 +16087,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 57,
             "nichtAbgegeben": 26,
             "verborgen": 0,
@@ -16082,7 +16106,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87490",
@@ -16110,7 +16134,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 57,
             "nichtAbgegeben": 26,
             "verborgen": 0,
@@ -16129,7 +16153,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87491",
@@ -16157,7 +16181,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 57,
             "nichtAbgegeben": 26,
             "verborgen": 0,
@@ -16176,7 +16200,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87492",
@@ -16204,7 +16228,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 57,
             "nichtAbgegeben": 26,
             "verborgen": 0,
@@ -16223,7 +16247,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87493",
@@ -16251,7 +16275,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 57,
             "nichtAbgegeben": 26,
             "verborgen": 0,
@@ -16270,7 +16294,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87494",
@@ -16298,7 +16322,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 57,
             "nichtAbgegeben": 26,
             "verborgen": 0,
@@ -16317,7 +16341,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87495",
@@ -16345,7 +16369,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-10T04:07:40.402Z",
+            "stand": "2026-12-10T04:17:48.321Z",
             "abgegeben": 57,
             "nichtAbgegeben": 26,
             "verborgen": 0,
@@ -16364,7 +16388,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-10T04:07:40.402Z"
+          "aktualisiertAm": "2026-12-10T04:17:48.321Z"
         },
         {
           "id": "ucl-2026-27-7-spieltag-87496",
@@ -17601,6 +17625,6 @@
       ]
     }
   ],
-  "datenVersion": 127,
-  "aktualisiert": "2026-12-10"
+  "datenVersion": 128,
+  "aktualisiert": "2026-12-11"
 }
