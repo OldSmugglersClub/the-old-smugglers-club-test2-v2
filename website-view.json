@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "datenVersion": 1,
-  "aktualisiertAm": "2026-12-11T22:46:42.015Z",
+  "aktualisiertAm": "2026-12-11T23:19:58.959Z",
   "saison": "2026-27",
   "modus": "test",
-  "quelle": "TOSMC-Admin 7.1.10 Zwischenstand",
+  "quelle": "TOSMC-Admin 7.1.11 Zwischenstand",
   "highscore": {
     "wettbewerbe": {
       "bundesliga": {

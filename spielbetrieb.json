@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
   "datenVersion": 74,
-  "aktualisiertAm": "2026-12-11T22:46:42.015Z",
+  "aktualisiertAm": "2026-12-11T23:19:58.959Z",
   "aktiveSaison": "2026-27",
-  "quelle": "TOSMC-Admin 7.1.10 Zwischenstand",
+  "quelle": "TOSMC-Admin 7.1.11 Zwischenstand",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -2203,6 +2203,25 @@
         },
         "kicktipp": {
           "importiertAm": "2026-12-10",
+          "punkte": 0,
+          "position": 83,
+          "quelle": "Kicktipp-Mitgliederexport",
+          "teamId": "new-smugglers"
+        }
+      },
+      {
+        "id": "sunshineonleith",
+        "name": "SunshineOnLeith",
+        "team": "New Smugglers Team",
+        "aktiv": true,
+        "mitgliedSeit": "2026-12-11T07:13:36+00:00",
+        "sprache": "de",
+        "profil": {
+          "anzeigename": "SunshineOnLeith",
+          "notiz": null
+        },
+        "kicktipp": {
+          "importiertAm": "2026-12-11",
           "punkte": 0,
           "position": 83,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -8615,7 +8634,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-11T22:46:42.015Z",
+              "stand": "2026-12-11T23:19:58.959Z",
               "abgegeben": 62,
               "nichtAbgegeben": 22,
               "verborgen": 0,
@@ -8634,7 +8653,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-11T22:46:42.015Z"
+            "aktualisiertAm": "2026-12-11T23:19:58.959Z"
           },
           {
             "id": "bl-2026-27-13-115",
@@ -1101345,8 +1101364,8 @@
         "wertung": "bundesliga",
         "label": "Bundesliga",
         "runde": "13. Spieltag",
-        "erstelltAm": "2026-12-11T22:45:50.275Z",
-        "aktualisiertAm": "2026-12-11T22:46:42.216Z",
+        "erstelltAm": "2026-12-11T23:19:16.666Z",
+        "aktualisiertAm": "2026-12-11T23:19:59.152Z",
         "spiele": [
           {
             "id": "bl-2026-27-13-114",
@@ -1101585,7 +1101604,7 @@
         ],
         "tippImportHistorie": [],
         "status": "teilweise",
-        "statusErmitteltAm": "2026-12-11T22:45:50.275Z"
+        "statusErmitteltAm": "2026-12-11T23:19:16.666Z"
       }
     ]
   },
