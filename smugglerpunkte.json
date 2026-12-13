@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 39,
+  "datenVersion": 40,
   "aktualisiert": "2026-12-13",
   "saison": "2026-27",
   "hinweis": "Kumulative Smugglerwertung; S-Wert aus der offiziellen Kicktipp-Gesamtübersicht (ausgeschiedene Teilnehmer: letzter belegter Gesamtwert).",
-  "berechnetAm": "2026-12-13T17:47:00.000Z",
+  "berechnetAm": "2026-12-13T21:33:33.355Z",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
