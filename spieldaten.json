@@ -765,7 +765,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-19T14:30:29.052Z",
+            "stand": "2026-12-19T15:22:33.367Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -784,7 +784,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-19T14:30:29.052Z"
+          "aktualisiertAm": "2026-12-19T15:22:33.367Z"
         },
         {
           "id": "sma-2026-27-17-147",
@@ -6761,7 +6761,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-18T22:42:57.462Z",
+            "stand": "2026-12-19T21:18:29.202Z",
             "abgegeben": 63,
             "nichtAbgegeben": 21,
             "verborgen": 0,
@@ -6780,7 +6780,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-18T22:42:57.462Z"
+          "aktualisiertAm": "2026-12-19T21:18:29.202Z"
         },
         {
           "id": "bl-2026-27-14-119",
@@ -6796,14 +6796,38 @@
           "datumAnzeige": "19.12.2026",
           "anstoss": "18:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "rb-leipzig",
-          "auswaertsTeamId": "dortmund"
+          "auswaertsTeamId": "dortmund",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:18:29.202Z",
+            "abgegeben": 63,
+            "nichtAbgegeben": 21,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 16,
+                "prozent": 25.4
+              },
+              "2": {
+                "anzahl": 27,
+                "prozent": 42.9
+              },
+              "X": {
+                "anzahl": 20,
+                "prozent": 31.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:18:29.202Z"
         },
         {
           "id": "bl-2026-27-14-120",
@@ -6826,7 +6850,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "leverkusen",
-          "auswaertsTeamId": "frankfurt"
+          "auswaertsTeamId": "frankfurt",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:18:29.202Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 48,
+                "prozent": 77.4
+              },
+              "2": {
+                "anzahl": 5,
+                "prozent": 8.1
+              },
+              "X": {
+                "anzahl": 9,
+                "prozent": 14.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:18:29.202Z"
         },
         {
           "id": "bl-2026-27-14-121",
@@ -6872,7 +6920,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "augsburg",
-          "auswaertsTeamId": "paderborn"
+          "auswaertsTeamId": "paderborn",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:18:29.202Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 54,
+                "prozent": 87.1
+              },
+              "2": {
+                "anzahl": 2,
+                "prozent": 3.2
+              },
+              "X": {
+                "anzahl": 6,
+                "prozent": 9.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:18:29.202Z"
         },
         {
           "id": "bl-2026-27-14-123",
@@ -6895,7 +6967,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "mainz-05",
-          "auswaertsTeamId": "koeln"
+          "auswaertsTeamId": "koeln",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:18:29.202Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 20,
+                "prozent": 32.3
+              },
+              "2": {
+                "anzahl": 18,
+                "prozent": 29
+              },
+              "X": {
+                "anzahl": 24,
+                "prozent": 38.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:18:29.202Z"
         },
         {
           "id": "bl-2026-27-14-124",
@@ -6964,7 +7060,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-19",
           "heimTeamId": "elversberg",
-          "auswaertsTeamId": "hamburger-sv"
+          "auswaertsTeamId": "hamburger-sv",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T21:18:29.202Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 40,
+                "prozent": 64.5
+              },
+              "2": {
+                "anzahl": 11,
+                "prozent": 17.7
+              },
+              "X": {
+                "anzahl": 11,
+                "prozent": 17.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T21:18:29.202Z"
         },
         {
           "id": "bl-2026-27-15-127",
@@ -17889,6 +18009,6 @@
       ]
     }
   ],
-  "datenVersion": 137,
+  "datenVersion": 138,
   "aktualisiert": "2026-12-19"
 }
