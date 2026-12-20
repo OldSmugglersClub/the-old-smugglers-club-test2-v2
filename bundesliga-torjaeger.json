@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 70,
-  "aktualisiert": "2026-12-19",
+  "datenVersion": 71,
+  "aktualisiert": "2026-12-20",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -43,12 +43,12 @@
       "tore": 7
     },
     {
-      "name": "F. Nmecha",
+      "name": "Y. Suzuki",
       "tore": 7
     },
     {
-      "name": "Y. Suzuki",
-      "tore": 6
+      "name": "F. Nmecha",
+      "tore": 7
     },
     {
       "name": "J. Burkardt",
@@ -92,6 +92,10 @@
     },
     {
       "name": "D. Upamecano",
+      "tore": 4
+    },
+    {
+      "name": "A. Daghim",
       "tore": 4
     },
     {
@@ -143,10 +147,6 @@
       "tore": 3
     },
     {
-      "name": "A. Daghim",
-      "tore": 3
-    },
-    {
       "name": "L. Petkov",
       "tore": 3
     },
@@ -176,6 +176,14 @@
     },
     {
       "name": "R. Fellhauer",
+      "tore": 3
+    },
+    {
+      "name": "M. Mittelstädt",
+      "tore": 3
+    },
+    {
+      "name": "A. Hložek",
       "tore": 3
     },
     {
@@ -255,14 +263,6 @@
       "tore": 2
     },
     {
-      "name": "M. Mittelstädt",
-      "tore": 2
-    },
-    {
-      "name": "A. Hložek",
-      "tore": 2
-    },
-    {
       "name": "Y. Engelhardt",
       "tore": 2
     },
@@ -311,11 +311,11 @@
       "tore": 2
     },
     {
-      "name": "B. Conté",
+      "name": "T. Moffi",
       "tore": 2
     },
     {
-      "name": "T. Moffi",
+      "name": "B. Conté",
       "tore": 2
     },
     {
@@ -332,6 +332,10 @@
     },
     {
       "name": "K. Karaman",
+      "tore": 2
+    },
+    {
+      "name": "K. Goto",
       "tore": 2
     },
     {
@@ -483,11 +487,15 @@
       "tore": 1
     },
     {
+      "name": "N. Schlotterbeck",
+      "tore": 1
+    },
+    {
       "name": "Daniel Svensson",
       "tore": 1
     },
     {
-      "name": "N. Schlotterbeck",
+      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -496,10 +504,6 @@
     },
     {
       "name": "R. Andrich",
-      "tore": 1
-    },
-    {
-      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -512,10 +516,6 @@
     },
     {
       "name": "Í. Jóhannesson",
-      "tore": 1
-    },
-    {
-      "name": "K. Goto",
       "tore": 1
     },
     {
