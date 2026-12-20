@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 71,
+  "datenVersion": 72,
   "aktualisiert": "2026-12-20",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -67,6 +67,10 @@
       "tore": 5
     },
     {
+      "name": "A. Daghim",
+      "tore": 5
+    },
+    {
       "name": "S. Guirassy",
       "tore": 5
     },
@@ -92,10 +96,6 @@
     },
     {
       "name": "D. Upamecano",
-      "tore": 4
-    },
-    {
-      "name": "A. Daghim",
       "tore": 4
     },
     {
@@ -144,6 +144,10 @@
     },
     {
       "name": "R. Baku",
+      "tore": 3
+    },
+    {
+      "name": "T. Skarke",
       "tore": 3
     },
     {
@@ -216,10 +220,6 @@
     },
     {
       "name": "Aleksandar Pavlovic",
-      "tore": 2
-    },
-    {
-      "name": "T. Skarke",
       "tore": 2
     },
     {
@@ -384,6 +384,10 @@
     },
     {
       "name": "D. Zeitler",
+      "tore": 2
+    },
+    {
+      "name": "Hee-Chan Hwang",
       "tore": 2
     },
     {
@@ -663,11 +667,11 @@
       "tore": 1
     },
     {
-      "name": "F. Chaïbi",
+      "name": "M.Schmetgens",
       "tore": 1
     },
     {
-      "name": "M.Schmetgens",
+      "name": "F. Chaïbi",
       "tore": 1
     },
     {
@@ -680,10 +684,6 @@
     },
     {
       "name": "M. Sylla",
-      "tore": 1
-    },
-    {
-      "name": "Hee-Chan Hwang",
       "tore": 1
     },
     {
@@ -724,6 +724,22 @@
     },
     {
       "name": "S. Sebulonsen",
+      "tore": 1
+    },
+    {
+      "name": "V. Lässig",
+      "tore": 1
+    },
+    {
+      "name": "Vladimir Coufal",
+      "tore": 1
+    },
+    {
+      "name": "T. Kleindienst",
+      "tore": 1
+    },
+    {
+      "name": "Mertcan Ayhan",
       "tore": 1
     }
   ]
