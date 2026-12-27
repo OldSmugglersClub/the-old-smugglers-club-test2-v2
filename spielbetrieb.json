@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "datenVersion": 81,
-  "aktualisiertAm": "2026-12-21T10:19:34.401Z",
+  "datenVersion": 82,
+  "aktualisiertAm": "2026-12-27T19:54:33.638Z",
   "aktiveSaison": "2026-27",
-  "quelle": "TOSMC-Admin 7.1.14",
+  "quelle": "TOSMC-Admin 7.1.14 Zwischenstand",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -25,7 +25,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 377,
           "position": 15,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -44,7 +44,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 329,
           "position": 47,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -63,7 +63,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 319,
           "position": 49,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -101,7 +101,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 355,
           "position": 25,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -139,7 +139,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 165,
           "position": 67,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -158,7 +158,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 336,
           "position": 41,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -234,7 +234,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 374,
           "position": 19,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -253,7 +253,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 373,
           "position": 20,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -309,7 +309,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 367,
           "position": 21,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -366,7 +366,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 375,
           "position": 18,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -385,7 +385,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 380,
           "position": 12,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -404,7 +404,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 404,
           "position": 3,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -442,7 +442,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 355,
           "position": 26,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -461,7 +461,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 317,
           "position": 50,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -518,7 +518,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 394,
           "position": 6,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -537,7 +537,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 330,
           "position": 46,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -556,7 +556,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 341,
           "position": 38,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -631,7 +631,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 367,
           "position": 22,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -650,7 +650,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 347,
           "position": 34,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -669,7 +669,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 62,
           "position": 78,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -688,7 +688,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 312,
           "position": 52,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -707,7 +707,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 379,
           "position": 14,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -726,7 +726,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 366,
           "position": 23,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -763,7 +763,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 153,
           "position": 68,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -801,7 +801,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 136,
           "position": 69,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -820,7 +820,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 253,
           "position": 62,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -839,7 +839,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 267,
           "position": 59,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -858,7 +858,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 321,
           "position": 48,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -877,7 +877,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 335,
           "position": 43,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -896,7 +896,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 332,
           "position": 45,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -952,7 +952,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 286,
           "position": 56,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -971,7 +971,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 94,
           "position": 73,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1028,7 +1028,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 94,
           "position": 74,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1047,7 +1047,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 353,
           "position": 30,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1066,7 +1066,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 354,
           "position": 27,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1085,7 +1085,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 354,
           "position": 28,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1104,7 +1104,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 295,
           "position": 55,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1142,7 +1142,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 386,
           "position": 9,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1161,7 +1161,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 377,
           "position": 16,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1180,7 +1180,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 277,
           "position": 58,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1199,7 +1199,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 98,
           "position": 72,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1218,7 +1218,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 76,
           "position": 76,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1237,7 +1237,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 338,
           "position": 40,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1293,7 +1293,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 387,
           "position": 8,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1312,7 +1312,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 77,
           "position": 75,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1331,7 +1331,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 43,
           "position": 79,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1350,7 +1350,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 240,
           "position": 65,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1369,7 +1369,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 338,
           "position": 39,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1406,7 +1406,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 408,
           "position": 2,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1425,7 +1425,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 391,
           "position": 7,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1444,7 +1444,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 349,
           "position": 32,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1463,7 +1463,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 399,
           "position": 5,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1482,7 +1482,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 65,
           "position": 77,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1501,7 +1501,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 246,
           "position": 63,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1520,7 +1520,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 347,
           "position": 33,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1558,7 +1558,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 385,
           "position": 10,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1595,7 +1595,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 300,
           "position": 53,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1614,7 +1614,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 241,
           "position": 64,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1633,7 +1633,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 350,
           "position": 31,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1670,7 +1670,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 343,
           "position": 37,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1689,7 +1689,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 258,
           "position": 61,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1708,7 +1708,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 335,
           "position": 42,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1727,7 +1727,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 346,
           "position": 35,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1746,7 +1746,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 333,
           "position": 44,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1765,7 +1765,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 382,
           "position": 11,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1784,7 +1784,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 346,
           "position": 36,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1803,7 +1803,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 353,
           "position": 29,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1822,7 +1822,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 375,
           "position": 17,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1841,7 +1841,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 191,
           "position": 66,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1898,7 +1898,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 364,
           "position": 24,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1936,7 +1936,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 380,
           "position": 13,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1974,7 +1974,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 316,
           "position": 51,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1993,7 +1993,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 402,
           "position": 4,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2012,7 +2012,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 11,
           "position": 81,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2031,7 +2031,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 425,
           "position": 1,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2050,7 +2050,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 265,
           "position": 60,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2069,7 +2069,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 298,
           "position": 54,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2107,7 +2107,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 284,
           "position": 57,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2126,7 +2126,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 108,
           "position": 70,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2145,7 +2145,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 6,
           "position": 83,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2164,7 +2164,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 98,
           "position": 71,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2183,7 +2183,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 7,
           "position": 82,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2202,7 +2202,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 0,
           "position": 84,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2221,9 +2221,28 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-21",
+          "importiertAm": "2026-12-20",
           "punkte": 28,
           "position": 80,
+          "quelle": "Kicktipp-Mitgliederexport",
+          "teamId": "new-smugglers"
+        }
+      },
+      {
+        "id": "mbappe",
+        "name": "Mbappé",
+        "team": "New Smugglers Team",
+        "aktiv": true,
+        "mitgliedSeit": "2026-12-26T19:41:08+00:00",
+        "sprache": "de",
+        "profil": {
+          "anzeigename": "Mbappé",
+          "notiz": null
+        },
+        "kicktipp": {
+          "importiertAm": "2026-12-27",
+          "punkte": 0,
+          "position": 84,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -8990,7 +9009,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 63,
               "nichtAbgegeben": 21,
               "verborgen": 0,
@@ -9009,7 +9028,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-119",
@@ -9037,7 +9056,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 63,
               "nichtAbgegeben": 21,
               "verborgen": 0,
@@ -9056,7 +9075,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-120",
@@ -9084,7 +9103,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 62,
               "nichtAbgegeben": 22,
               "verborgen": 0,
@@ -9103,7 +9122,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-121",
@@ -9131,7 +9150,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 62,
               "nichtAbgegeben": 22,
               "verborgen": 0,
@@ -9150,7 +9169,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-122",
@@ -9178,7 +9197,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 62,
               "nichtAbgegeben": 22,
               "verborgen": 0,
@@ -9197,7 +9216,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-123",
@@ -9225,7 +9244,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 62,
               "nichtAbgegeben": 22,
               "verborgen": 0,
@@ -9244,7 +9263,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-124",
@@ -9272,7 +9291,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 63,
               "nichtAbgegeben": 21,
               "verborgen": 0,
@@ -9291,7 +9310,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-125",
@@ -9312,14 +9331,14 @@
             "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-            "quelleStand": "2026-12-20",
+            "quelleStand": "2026-11-05",
             "heimTeamId": "schalke-04",
             "auswaertsTeamId": "moenchengladbach",
             "ergebnisNach90MinutenBestaetigt": true,
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 63,
               "nichtAbgegeben": 21,
               "verborgen": 0,
@@ -9338,7 +9357,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-14-126",
@@ -9366,7 +9385,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-12-21T10:19:34.401Z",
+              "stand": "2026-12-20T21:20:23.622Z",
               "abgegeben": 62,
               "nichtAbgegeben": 22,
               "verborgen": 0,
@@ -9385,7 +9404,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-12-21T10:19:34.401Z"
+            "aktualisiertAm": "2026-12-20T21:20:23.622Z"
           },
           {
             "id": "bl-2026-27-15-127",
@@ -13763,16 +13782,40 @@
             "datumAnzeige": "27.12.2026",
             "anstoss": "17:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 0,
+            "status": "beendet",
             "sonderwertungen": [
               "weihnachtsregatta"
             ],
             "notiz": "Smugglers Weihnachtsregatta",
             "quelleStand": "2026-07-30",
             "heimTeamId": "manchester-united",
-            "auswaertsTeamId": "nottingham-forest"
+            "auswaertsTeamId": "nottingham-forest",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-27T19:54:33.638Z",
+              "abgegeben": 57,
+              "nichtAbgegeben": 28,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 37,
+                  "prozent": 64.9
+                },
+                "2": {
+                  "anzahl": 10,
+                  "prozent": 17.5
+                },
+                "X": {
+                  "anzahl": 10,
+                  "prozent": 17.5
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-27T19:54:33.638Z"
           },
           {
             "id": "wr-2026-27-02",
@@ -649709,10 +649752,10 @@
       {
         "id": "2026-27__bundesliga__14-spieltag__bl-2026-27-14-118-bl-2026-27-14-119-bl-2026-27-14-120-bl-2026-27-14-121-bl-2026-27-14-122-bl-2026-27-14-123-bl-2026-27-14-124-bl-2026-27-14-125-bl-2026-27-14-126",
         "fachlicheId": "2026-27__bundesliga__14-spieltag__bl-2026-27-14-118-bl-2026-27-14-119-bl-2026-27-14-120-bl-2026-27-14-121-bl-2026-27-14-122-bl-2026-27-14-123-bl-2026-27-14-124-bl-2026-27-14-125-bl-2026-27-14-126",
-        "erstelltAm": "2026-12-21T10:19:34.401Z",
-        "aktualisiertAm": "2026-12-21T10:19:34.401Z",
-        "gespeichertAm": "2026-12-21T10:19:34.401Z",
-        "modus": "test",
+        "erstelltAm": "2026-12-20T21:20:23.622Z",
+        "aktualisiertAm": "2026-12-20T21:20:23.622Z",
+        "gespeichertAm": "2026-12-20T21:20:23.622Z",
+        "modus": "produktiv",
         "wertung": "bundesliga",
         "label": "Bundesliga",
         "runde": "14. Spieltag",
@@ -997157,6 +997200,3294 @@
             "matchdayRank": 12
           }
         ]
+      },
+      {
+        "gespeichertAm": "2026-12-20T21:20:23.622Z",
+        "auftragId": "2026-27__bundesliga__14-spieltag__bl-2026-27-14-118-bl-2026-27-14-119-bl-2026-27-14-120-bl-2026-27-14-121-bl-2026-27-14-122-bl-2026-27-14-123-bl-2026-27-14-124-bl-2026-27-14-125-bl-2026-27-14-126",
+        "wertung": "bundesliga",
+        "runde": "14. Spieltag",
+        "gesamt": [
+          {
+            "rank": 1,
+            "sourceRank": 1,
+            "participantId": "olympiakos",
+            "name": "Olympiakos",
+            "memberSince": "2026-08-13T10:48:33+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 425,
+            "matchdayWins": 1.22,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 2,
+            "sourceRank": 2,
+            "participantId": "opipeter",
+            "name": "Opipeter",
+            "memberSince": "2026-07-27T16:51:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 408,
+            "matchdayWins": 1.25,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 3,
+            "sourceRank": 3,
+            "participantId": "dani1893",
+            "name": "Dani1893",
+            "memberSince": "2026-07-27T09:20:10+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 404,
+            "matchdayWins": 1.32,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 4,
+            "sourceRank": 4,
+            "participantId": "g-threepwood",
+            "name": "G.Threepwood",
+            "memberSince": "2026-08-12T17:30:04+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 402,
+            "matchdayWins": 1.34,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 5,
+            "sourceRank": 5,
+            "participantId": "pochzerjung",
+            "name": "PochzerJung",
+            "memberSince": "2026-07-28T09:36:37+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 399,
+            "matchdayWins": 1.9,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 6,
+            "sourceRank": 6,
+            "participantId": "finch",
+            "name": "Finch",
+            "memberSince": "2026-07-29T21:14:02+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 394,
+            "matchdayWins": 0.26,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 7,
+            "sourceRank": 7,
+            "participantId": "pauli",
+            "name": "Pauli",
+            "memberSince": "2026-07-30T18:59:14+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 391,
+            "matchdayWins": 0.55,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 8,
+            "sourceRank": 8,
+            "participantId": "mythos",
+            "name": "Mythos",
+            "memberSince": "2026-07-26T08:31:03+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 387,
+            "matchdayWins": 1.59,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 9,
+            "sourceRank": 9,
+            "participantId": "marius",
+            "name": "Marius",
+            "memberSince": "2026-05-22T11:09:12+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 386,
+            "matchdayWins": 0.48,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 10,
+            "sourceRank": 10,
+            "participantId": "rk69",
+            "name": "RK69",
+            "memberSince": "2026-07-26T06:04:04+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 385,
+            "matchdayWins": 0.28,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 11,
+            "sourceRank": 11,
+            "participantId": "tribuna33",
+            "name": "TRIBUNA33",
+            "memberSince": "2026-07-27T18:21:33+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 382,
+            "matchdayWins": 0.24,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 12,
+            "sourceRank": 12,
+            "participantId": "cobra75",
+            "name": "Cobra75",
+            "memberSince": "2026-07-27T00:15:52+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 380,
+            "matchdayWins": 1.14,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 13,
+            "sourceRank": 13,
+            "participantId": "sgbw",
+            "name": "sgbw",
+            "memberSince": "2026-08-07T11:24:18+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 380,
+            "matchdayWins": 0.19,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 14,
+            "sourceRank": 14,
+            "participantId": "handgottes",
+            "name": "HandGottes",
+            "memberSince": "2026-05-22T06:24:35+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 379,
+            "matchdayWins": 0.15,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 15,
+            "sourceRank": 15,
+            "participantId": "11le",
+            "name": "11LE",
+            "memberSince": "2026-06-10T09:01:05+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 377,
+            "matchdayWins": 0.48,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 16,
+            "sourceRank": 16,
+            "participantId": "mariusv",
+            "name": "mariusv",
+            "memberSince": "2026-07-26T07:10:24+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 377,
+            "matchdayWins": 0.18,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 17,
+            "sourceRank": 17,
+            "participantId": "xib0o",
+            "name": "Xib0o",
+            "memberSince": "2026-07-30T00:50:41+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 375,
+            "matchdayWins": 1.64,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 18,
+            "sourceRank": 18,
+            "participantId": "cobra",
+            "name": "cobra",
+            "memberSince": "2026-07-26T14:25:16+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 375,
+            "matchdayWins": 0.19,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 19,
+            "sourceRank": 19,
+            "participantId": "best10",
+            "name": "Best10",
+            "memberSince": "2026-07-26T14:55:09+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 374,
+            "matchdayWins": 0.07,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 20,
+            "sourceRank": 20,
+            "participantId": "bigdog",
+            "name": "Bigdog",
+            "memberSince": "2026-07-26T05:16:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 373,
+            "matchdayWins": 1.29,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 21,
+            "sourceRank": 21,
+            "participantId": "bvb09-opam",
+            "name": "BvB09-OpaM",
+            "memberSince": "2026-07-27T19:47:41+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 367,
+            "matchdayWins": 0.21,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 22,
+            "sourceRank": 22,
+            "participantId": "gerrit1887",
+            "name": "Gerrit1887",
+            "memberSince": "2026-07-29T20:44:14+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 367,
+            "matchdayWins": 0.17,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 23,
+            "sourceRank": 23,
+            "participantId": "hardy17",
+            "name": "Hardy17",
+            "memberSince": "2026-07-25T12:07:55+00:00",
+            "points": 0,
+            "bonusPoints": 10,
+            "matchdayWinner": 0,
+            "totalPoints": 366,
+            "matchdayWins": 1.01,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 24,
+            "sourceRank": 24,
+            "participantId": "zweikampfgott",
+            "name": "ZweikampfGott",
+            "memberSince": "2026-05-22T03:16:39+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 364,
+            "matchdayWins": 0.13,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 25,
+            "sourceRank": 25,
+            "participantId": "andy1304",
+            "name": "Andy1304",
+            "memberSince": "2026-07-26T18:19:00+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 355,
+            "matchdayWins": 0.74,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 26,
+            "sourceRank": 26,
+            "participantId": "dominik1966",
+            "name": "dominik1966",
+            "memberSince": "2026-07-27T13:41:00+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 355,
+            "matchdayWins": 0.29,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 27,
+            "sourceRank": 27,
+            "participantId": "maikiliii",
+            "name": "Maikiliii",
+            "memberSince": "2026-07-25T21:11:04+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 354,
+            "matchdayWins": 0.25,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 28,
+            "sourceRank": 28,
+            "participantId": "manuel",
+            "name": "Manuel",
+            "memberSince": "2026-05-22T03:28:35+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 354,
+            "matchdayWins": 0.18,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 29,
+            "sourceRank": 29,
+            "participantId": "wildemoni",
+            "name": "WildeMoni",
+            "memberSince": "2026-07-25T15:16:12+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 353,
+            "matchdayWins": 1.45,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 30,
+            "sourceRank": 30,
+            "participantId": "luki1887",
+            "name": "Luki1887",
+            "memberSince": "2026-07-27T06:02:34+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 353,
+            "matchdayWins": 1.31,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 31,
+            "sourceRank": 31,
+            "participantId": "sam-entspender",
+            "name": "SAM_ENTSPENDER",
+            "memberSince": "2026-07-29T14:18:36+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 350,
+            "matchdayWins": 0.3,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 32,
+            "sourceRank": 32,
+            "participantId": "playboymarc88",
+            "name": "PlayBoyMarc88",
+            "memberSince": "2026-07-28T07:20:54+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 349,
+            "matchdayWins": 0.21,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 33,
+            "sourceRank": 33,
+            "participantId": "realzaragoza",
+            "name": "Realzaragoza",
+            "memberSince": "2026-07-26T20:22:04+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 347,
+            "matchdayWins": 0.29,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 34,
+            "sourceRank": 34,
+            "participantId": "glatze583",
+            "name": "Glatze583",
+            "memberSince": "2026-07-26T14:12:00+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 347,
+            "matchdayWins": 0.11,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 35,
+            "sourceRank": 35,
+            "participantId": "sven-huhn",
+            "name": "Sven_Huhn",
+            "memberSince": "2026-07-25T10:44:13+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 346,
+            "matchdayWins": 0.29,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 36,
+            "sourceRank": 36,
+            "participantId": "waltersen",
+            "name": "Waltersen",
+            "memberSince": "2026-07-28T17:56:59+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 346,
+            "matchdayWins": 0.19,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 37,
+            "sourceRank": 37,
+            "participantId": "souvard",
+            "name": "Souvard",
+            "memberSince": "2026-07-26T09:02:20+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 343,
+            "matchdayWins": 0.17,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 38,
+            "sourceRank": 38,
+            "participantId": "flying-dutchman",
+            "name": "Flying-Dutchman",
+            "memberSince": "2026-07-24T18:12:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 341,
+            "matchdayWins": 0.11,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 39,
+            "sourceRank": 39,
+            "participantId": "oifinger",
+            "name": "Oifinger",
+            "memberSince": "2026-07-26T11:54:58+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 338,
+            "matchdayWins": 1.62,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 40,
+            "sourceRank": 40,
+            "participantId": "mikoog",
+            "name": "MiKoog",
+            "memberSince": "2026-07-27T18:03:58+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 338,
+            "matchdayWins": 0.54,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 41,
+            "sourceRank": 41,
+            "participantId": "baslermario",
+            "name": "baslermario",
+            "memberSince": "2026-07-25T17:38:37+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 336,
+            "matchdayWins": 0.44,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 42,
+            "sourceRank": 42,
+            "participantId": "stevie26",
+            "name": "Stevie26",
+            "memberSince": "2026-07-31T08:58:17+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 335,
+            "matchdayWins": 1.73,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 43,
+            "sourceRank": 43,
+            "participantId": "kevin",
+            "name": "Kevin",
+            "memberSince": "2026-05-22T06:14:28+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 335,
+            "matchdayWins": 0.18,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 44,
+            "sourceRank": 44,
+            "participantId": "tortugasge",
+            "name": "TortugaSGE",
+            "memberSince": "2026-07-27T18:53:44+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 333,
+            "matchdayWins": 0.24,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 45,
+            "sourceRank": 45,
+            "participantId": "kleinersachse",
+            "name": "kleinersachse",
+            "memberSince": "2026-05-22T03:58:20+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 332,
+            "matchdayWins": 0.38,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 46,
+            "sourceRank": 46,
+            "participantId": "flokicker94",
+            "name": "FloKicker94",
+            "memberSince": "2026-07-27T17:02:40+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 330,
+            "matchdayWins": 0.24,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 47,
+            "sourceRank": 47,
+            "participantId": "18amfg99",
+            "name": "18AMFG99",
+            "memberSince": "2026-07-29T02:23:14+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 329,
+            "matchdayWins": 0.25,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 48,
+            "sourceRank": 48,
+            "participantId": "kev1999",
+            "name": "Kev1999",
+            "memberSince": "2026-07-26T05:55:12+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 321,
+            "matchdayWins": 1.35,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 49,
+            "sourceRank": 49,
+            "participantId": "adamj",
+            "name": "AdamJ",
+            "memberSince": "2026-07-26T06:27:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 319,
+            "matchdayWins": 0.2,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 50,
+            "sourceRank": 50,
+            "participantId": "eckes2359",
+            "name": "Eckes2359",
+            "memberSince": "2026-07-31T08:10:00+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 317,
+            "matchdayWins": 0.74,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 51,
+            "sourceRank": 51,
+            "participantId": "vebfriwiwerk",
+            "name": "VebFriwiwerk",
+            "memberSince": "2026-05-22T03:31:28+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 316,
+            "matchdayWins": 0.6,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 52,
+            "sourceRank": 52,
+            "participantId": "gruber",
+            "name": "gRuBer",
+            "memberSince": "2026-07-26T09:17:01+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 312,
+            "matchdayWins": 0.68,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 53,
+            "sourceRank": 53,
+            "participantId": "salas1904",
+            "name": "Salas1904",
+            "memberSince": "2026-07-25T05:16:32+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 300,
+            "matchdayWins": 0.23,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 54,
+            "sourceRank": 54,
+            "participantId": "kevinhick",
+            "name": "Kevinhick",
+            "memberSince": "2026-08-17T18:50:03+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 298,
+            "matchdayWins": 0.53,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 55,
+            "sourceRank": 55,
+            "participantId": "marc86",
+            "name": "Marc86",
+            "memberSince": "2026-07-30T05:36:59+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 295,
+            "matchdayWins": 0.22,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 56,
+            "sourceRank": 56,
+            "participantId": "lattenkracher",
+            "name": "Lattenkracher",
+            "memberSince": "2026-07-26T21:44:51+00:00",
+            "points": 0,
+            "bonusPoints": 10,
+            "matchdayWinner": 0,
+            "totalPoints": 286,
+            "matchdayWins": 0.67,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 57,
+            "sourceRank": 57,
+            "participantId": "mrjensationell",
+            "name": "MrJensationell",
+            "memberSince": "2026-08-18T01:08:05+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 284,
+            "matchdayWins": 0.07,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 58,
+            "sourceRank": 58,
+            "participantId": "mary-grace",
+            "name": "Mary-Grace",
+            "memberSince": "2026-05-22T04:02:09+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 277,
+            "matchdayWins": 0.4,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 59,
+            "sourceRank": 59,
+            "participantId": "jwfussball",
+            "name": "JWFUSSBALL",
+            "memberSince": "2026-07-29T16:10:16+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 267,
+            "matchdayWins": 0.25,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 60,
+            "sourceRank": 60,
+            "participantId": "seboso",
+            "name": "Seboso",
+            "memberSince": "2026-08-11T19:50:07+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 265,
+            "matchdayWins": 1.04,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 61,
+            "sourceRank": 61,
+            "participantId": "steff77",
+            "name": "Steff77",
+            "memberSince": "2026-07-28T21:18:40+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 258,
+            "matchdayWins": 1.15,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 62,
+            "sourceRank": 62,
+            "participantId": "juri",
+            "name": "JuRi",
+            "memberSince": "2026-07-27T05:39:29+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 253,
+            "matchdayWins": 2.04,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 63,
+            "sourceRank": 63,
+            "participantId": "quick",
+            "name": "Quick",
+            "memberSince": "2026-07-23T19:26:30+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 246,
+            "matchdayWins": 0.04,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 64,
+            "sourceRank": 64,
+            "participantId": "sam2004",
+            "name": "Sam2004",
+            "memberSince": "2026-07-28T10:57:45+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 241,
+            "matchdayWins": 0.23,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 65,
+            "sourceRank": 65,
+            "participantId": "nurderscf",
+            "name": "NurDerSCF",
+            "memberSince": "2026-07-28T05:34:15+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 240,
+            "matchdayWins": 0.23,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 66,
+            "sourceRank": 66,
+            "participantId": "ximmox",
+            "name": "xIMMOx",
+            "memberSince": "2026-05-22T05:50:59+00:00",
+            "points": 0,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 191,
+            "matchdayWins": 0.15,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 67,
+            "sourceRank": 67,
+            "participantId": "aufdieblaue",
+            "name": "AufdieBlaue",
+            "memberSince": "2026-07-27T08:54:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 165,
+            "matchdayWins": 0.04,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 68,
+            "sourceRank": 68,
+            "participantId": "jakob",
+            "name": "Jakob",
+            "memberSince": "2026-07-26T11:51:29+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 153,
+            "matchdayWins": 0.16,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 69,
+            "sourceRank": 69,
+            "participantId": "jungunddurstig",
+            "name": "JungundDurstig",
+            "memberSince": "2026-06-10T16:33:19+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 136,
+            "matchdayWins": 0.06,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 70,
+            "sourceRank": 70,
+            "participantId": "heini1860",
+            "name": "Heini1860",
+            "memberSince": "2026-11-08T07:37:56+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 108,
+            "matchdayWins": 0.5,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 71,
+            "sourceRank": 71,
+            "participantId": "max",
+            "name": "Max",
+            "memberSince": "2026-11-19T19:07:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 98,
+            "matchdayWins": 0.02,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 72,
+            "sourceRank": 72,
+            "participantId": "maxpam",
+            "name": "MaxPam",
+            "memberSince": "2026-07-28T12:39:56+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 98,
+            "matchdayWins": 0.02,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 73,
+            "sourceRank": 73,
+            "participantId": "luca",
+            "name": "Luca",
+            "memberSince": "2026-07-25T12:05:50+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 94,
+            "matchdayWins": 0.14,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 74,
+            "sourceRank": 74,
+            "participantId": "lucipher",
+            "name": "LuCipher",
+            "memberSince": "2026-07-25T12:29:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 94,
+            "matchdayWins": 0.1,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 75,
+            "sourceRank": 75,
+            "participantId": "nick-zg-1501",
+            "name": "Nick_ZG_1501",
+            "memberSince": "2026-07-24T17:45:44+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 77,
+            "matchdayWins": 0.19,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 76,
+            "sourceRank": 76,
+            "participantId": "medic",
+            "name": "Medic",
+            "memberSince": "2026-07-26T12:27:22+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 76,
+            "matchdayWins": 0.09,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 77,
+            "sourceRank": 77,
+            "participantId": "potterhead",
+            "name": "Potterhead",
+            "memberSince": "2026-07-27T16:26:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 65,
+            "matchdayWins": 0.02,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 78,
+            "sourceRank": 78,
+            "participantId": "glueckspfennig",
+            "name": "Glückspfennig",
+            "memberSince": "2026-05-22T07:03:31+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 62,
+            "matchdayWins": 0.08,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 79,
+            "sourceRank": 79,
+            "participantId": "normiks",
+            "name": "Normiks",
+            "memberSince": "2026-05-22T06:08:59+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 43,
+            "matchdayWins": 0.02,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 80,
+            "sourceRank": 80,
+            "participantId": "sunshineonleith",
+            "name": "SunshineOnLeith",
+            "memberSince": "2026-12-11T07:13:36+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 28,
+            "matchdayWins": 0,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 81,
+            "sourceRank": 81,
+            "participantId": "gordinho",
+            "name": "Gordinho",
+            "memberSince": "2026-08-12T18:54:43+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 11,
+            "matchdayWins": 0,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 82,
+            "sourceRank": 82,
+            "participantId": "majus",
+            "name": "Majus",
+            "memberSince": "2026-12-01T18:09:31+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 7,
+            "matchdayWins": 0,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 83,
+            "sourceRank": 83,
+            "participantId": "benjamin",
+            "name": "Benjamin",
+            "memberSince": "2026-11-13T21:56:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 6,
+            "matchdayWins": 0,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 84,
+            "sourceRank": 84,
+            "participantId": "olise",
+            "name": "Olise",
+            "memberSince": "2026-12-02T20:28:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 0,
+            "matchdayWins": 0,
+            "matchdayRank": 1
+          }
+        ],
+        "spieltag": [
+          {
+            "rank": 1,
+            "sourceRank": 1,
+            "participantId": "olympiakos",
+            "name": "Olympiakos",
+            "memberSince": "2026-08-13T10:48:33+00:00",
+            "points": 17,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 425,
+            "matchdayWins": 1.22,
+            "matchdayRank": 21
+          },
+          {
+            "rank": 2,
+            "sourceRank": 2,
+            "participantId": "opipeter",
+            "name": "Opipeter",
+            "memberSince": "2026-07-27T16:51:27+00:00",
+            "points": 15,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 408,
+            "matchdayWins": 1.25,
+            "matchdayRank": 31
+          },
+          {
+            "rank": 3,
+            "sourceRank": 3,
+            "participantId": "dani1893",
+            "name": "Dani1893",
+            "memberSince": "2026-07-27T09:20:10+00:00",
+            "points": 15,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 404,
+            "matchdayWins": 1.32,
+            "matchdayRank": 31
+          },
+          {
+            "rank": 4,
+            "sourceRank": 4,
+            "participantId": "g-threepwood",
+            "name": "G.Threepwood",
+            "memberSince": "2026-08-12T17:30:04+00:00",
+            "points": 21,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 402,
+            "matchdayWins": 1.34,
+            "matchdayRank": 7
+          },
+          {
+            "rank": 5,
+            "sourceRank": 5,
+            "participantId": "pochzerjung",
+            "name": "PochzerJung",
+            "memberSince": "2026-07-28T09:36:37+00:00",
+            "points": 19,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 399,
+            "matchdayWins": 1.9,
+            "matchdayRank": 11
+          },
+          {
+            "rank": 6,
+            "sourceRank": 6,
+            "participantId": "finch",
+            "name": "Finch",
+            "memberSince": "2026-07-29T21:14:02+00:00",
+            "points": 19,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 394,
+            "matchdayWins": 0.26,
+            "matchdayRank": 11
+          },
+          {
+            "rank": 7,
+            "sourceRank": 7,
+            "participantId": "pauli",
+            "name": "Pauli",
+            "memberSince": "2026-07-30T18:59:14+00:00",
+            "points": 14,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 391,
+            "matchdayWins": 0.55,
+            "matchdayRank": 35
+          },
+          {
+            "rank": 8,
+            "sourceRank": 8,
+            "participantId": "mythos",
+            "name": "Mythos",
+            "memberSince": "2026-07-26T08:31:03+00:00",
+            "points": 24,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 387,
+            "matchdayWins": 1.59,
+            "matchdayRank": 4
+          },
+          {
+            "rank": 9,
+            "sourceRank": 9,
+            "participantId": "marius",
+            "name": "Marius",
+            "memberSince": "2026-05-22T11:09:12+00:00",
+            "points": 25,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 386,
+            "matchdayWins": 0.48,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 10,
+            "sourceRank": 10,
+            "participantId": "rk69",
+            "name": "RK69",
+            "memberSince": "2026-07-26T06:04:04+00:00",
+            "points": 20,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 385,
+            "matchdayWins": 0.28,
+            "matchdayRank": 8
+          },
+          {
+            "rank": 11,
+            "sourceRank": 11,
+            "participantId": "tribuna33",
+            "name": "TRIBUNA33",
+            "memberSince": "2026-07-27T18:21:33+00:00",
+            "points": 11,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 382,
+            "matchdayWins": 0.24,
+            "matchdayRank": 49
+          },
+          {
+            "rank": 12,
+            "sourceRank": 12,
+            "participantId": "cobra75",
+            "name": "Cobra75",
+            "memberSince": "2026-07-27T00:15:52+00:00",
+            "points": 7,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 380,
+            "matchdayWins": 1.14,
+            "matchdayRank": 59
+          },
+          {
+            "rank": 13,
+            "sourceRank": 13,
+            "participantId": "sgbw",
+            "name": "sgbw",
+            "memberSince": "2026-08-07T11:24:18+00:00",
+            "points": 18,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 380,
+            "matchdayWins": 0.19,
+            "matchdayRank": 17
+          },
+          {
+            "rank": 14,
+            "sourceRank": 14,
+            "participantId": "handgottes",
+            "name": "HandGottes",
+            "memberSince": "2026-05-22T06:24:35+00:00",
+            "points": 14,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 379,
+            "matchdayWins": 0.15,
+            "matchdayRank": 35
+          },
+          {
+            "rank": 15,
+            "sourceRank": 15,
+            "participantId": "11le",
+            "name": "11LE",
+            "memberSince": "2026-06-10T09:01:05+00:00",
+            "points": 15,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 377,
+            "matchdayWins": 0.48,
+            "matchdayRank": 31
+          },
+          {
+            "rank": 16,
+            "sourceRank": 16,
+            "participantId": "mariusv",
+            "name": "mariusv",
+            "memberSince": "2026-07-26T07:10:24+00:00",
+            "points": 11,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 377,
+            "matchdayWins": 0.18,
+            "matchdayRank": 49
+          },
+          {
+            "rank": 17,
+            "sourceRank": 17,
+            "participantId": "xib0o",
+            "name": "Xib0o",
+            "memberSince": "2026-07-30T00:50:41+00:00",
+            "points": 7,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 375,
+            "matchdayWins": 1.64,
+            "matchdayRank": 59
+          },
+          {
+            "rank": 18,
+            "sourceRank": 18,
+            "participantId": "cobra",
+            "name": "cobra",
+            "memberSince": "2026-07-26T14:25:16+00:00",
+            "points": 18,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 375,
+            "matchdayWins": 0.19,
+            "matchdayRank": 17
+          },
+          {
+            "rank": 19,
+            "sourceRank": 19,
+            "participantId": "best10",
+            "name": "Best10",
+            "memberSince": "2026-07-26T14:55:09+00:00",
+            "points": 13,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 374,
+            "matchdayWins": 0.07,
+            "matchdayRank": 40
+          },
+          {
+            "rank": 20,
+            "sourceRank": 20,
+            "participantId": "bigdog",
+            "name": "Bigdog",
+            "memberSince": "2026-07-26T05:16:51+00:00",
+            "points": 16,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 373,
+            "matchdayWins": 1.29,
+            "matchdayRank": 24
+          },
+          {
+            "rank": 21,
+            "sourceRank": 21,
+            "participantId": "bvb09-opam",
+            "name": "BvB09-OpaM",
+            "memberSince": "2026-07-27T19:47:41+00:00",
+            "points": 4,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 367,
+            "matchdayWins": 0.21,
+            "matchdayRank": 62
+          },
+          {
+            "rank": 22,
+            "sourceRank": 22,
+            "participantId": "gerrit1887",
+            "name": "Gerrit1887",
+            "memberSince": "2026-07-29T20:44:14+00:00",
+            "points": 14,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 367,
+            "matchdayWins": 0.17,
+            "matchdayRank": 35
+          },
+          {
+            "rank": 23,
+            "sourceRank": 23,
+            "participantId": "hardy17",
+            "name": "Hardy17",
+            "memberSince": "2026-07-25T12:07:55+00:00",
+            "points": 20,
+            "bonusPoints": 10,
+            "matchdayWinner": 0,
+            "totalPoints": 366,
+            "matchdayWins": 1.01,
+            "matchdayRank": 8
+          },
+          {
+            "rank": 24,
+            "sourceRank": 24,
+            "participantId": "zweikampfgott",
+            "name": "ZweikampfGott",
+            "memberSince": "2026-05-22T03:16:39+00:00",
+            "points": 17,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 364,
+            "matchdayWins": 0.13,
+            "matchdayRank": 21
+          },
+          {
+            "rank": 25,
+            "sourceRank": 25,
+            "participantId": "andy1304",
+            "name": "Andy1304",
+            "memberSince": "2026-07-26T18:19:00+00:00",
+            "points": 26,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 355,
+            "matchdayWins": 0.74,
+            "matchdayRank": 2
+          },
+          {
+            "rank": 26,
+            "sourceRank": 26,
+            "participantId": "dominik1966",
+            "name": "dominik1966",
+            "memberSince": "2026-07-27T13:41:00+00:00",
+            "points": 22,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 355,
+            "matchdayWins": 0.29,
+            "matchdayRank": 6
+          },
+          {
+            "rank": 27,
+            "sourceRank": 27,
+            "participantId": "maikiliii",
+            "name": "Maikiliii",
+            "memberSince": "2026-07-25T21:11:04+00:00",
+            "points": 14,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 354,
+            "matchdayWins": 0.25,
+            "matchdayRank": 35
+          },
+          {
+            "rank": 28,
+            "sourceRank": 28,
+            "participantId": "manuel",
+            "name": "Manuel",
+            "memberSince": "2026-05-22T03:28:35+00:00",
+            "points": 20,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 354,
+            "matchdayWins": 0.18,
+            "matchdayRank": 8
+          },
+          {
+            "rank": 29,
+            "sourceRank": 29,
+            "participantId": "wildemoni",
+            "name": "WildeMoni",
+            "memberSince": "2026-07-25T15:16:12+00:00",
+            "points": 16,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 353,
+            "matchdayWins": 1.45,
+            "matchdayRank": 24
+          },
+          {
+            "rank": 30,
+            "sourceRank": 30,
+            "participantId": "luki1887",
+            "name": "Luki1887",
+            "memberSince": "2026-07-27T06:02:34+00:00",
+            "points": 12,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 353,
+            "matchdayWins": 1.31,
+            "matchdayRank": 47
+          },
+          {
+            "rank": 31,
+            "sourceRank": 31,
+            "participantId": "sam-entspender",
+            "name": "SAM_ENTSPENDER",
+            "memberSince": "2026-07-29T14:18:36+00:00",
+            "points": 16,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 350,
+            "matchdayWins": 0.3,
+            "matchdayRank": 24
+          },
+          {
+            "rank": 32,
+            "sourceRank": 32,
+            "participantId": "playboymarc88",
+            "name": "PlayBoyMarc88",
+            "memberSince": "2026-07-28T07:20:54+00:00",
+            "points": 18,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 349,
+            "matchdayWins": 0.21,
+            "matchdayRank": 17
+          },
+          {
+            "rank": 33,
+            "sourceRank": 33,
+            "participantId": "realzaragoza",
+            "name": "Realzaragoza",
+            "memberSince": "2026-07-26T20:22:04+00:00",
+            "points": 19,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 347,
+            "matchdayWins": 0.29,
+            "matchdayRank": 11
+          },
+          {
+            "rank": 34,
+            "sourceRank": 34,
+            "participantId": "glatze583",
+            "name": "Glatze583",
+            "memberSince": "2026-07-26T14:12:00+00:00",
+            "points": 14,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 347,
+            "matchdayWins": 0.11,
+            "matchdayRank": 35
+          },
+          {
+            "rank": 35,
+            "sourceRank": 35,
+            "participantId": "sven-huhn",
+            "name": "Sven_Huhn",
+            "memberSince": "2026-07-25T10:44:13+00:00",
+            "points": 19,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 346,
+            "matchdayWins": 0.29,
+            "matchdayRank": 11
+          },
+          {
+            "rank": 36,
+            "sourceRank": 36,
+            "participantId": "waltersen",
+            "name": "Waltersen",
+            "memberSince": "2026-07-28T17:56:59+00:00",
+            "points": 6,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 346,
+            "matchdayWins": 0.19,
+            "matchdayRank": 61
+          },
+          {
+            "rank": 37,
+            "sourceRank": 37,
+            "participantId": "souvard",
+            "name": "Souvard",
+            "memberSince": "2026-07-26T09:02:20+00:00",
+            "points": 8,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 343,
+            "matchdayWins": 0.17,
+            "matchdayRank": 58
+          },
+          {
+            "rank": 38,
+            "sourceRank": 38,
+            "participantId": "flying-dutchman",
+            "name": "Flying-Dutchman",
+            "memberSince": "2026-07-24T18:12:55+00:00",
+            "points": 16,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 341,
+            "matchdayWins": 0.11,
+            "matchdayRank": 24
+          },
+          {
+            "rank": 39,
+            "sourceRank": 39,
+            "participantId": "oifinger",
+            "name": "Oifinger",
+            "memberSince": "2026-07-26T11:54:58+00:00",
+            "points": 29,
+            "bonusPoints": 5,
+            "matchdayWinner": 1,
+            "totalPoints": 338,
+            "matchdayWins": 1.62,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 40,
+            "sourceRank": 40,
+            "participantId": "mikoog",
+            "name": "MiKoog",
+            "memberSince": "2026-07-27T18:03:58+00:00",
+            "points": 19,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 338,
+            "matchdayWins": 0.54,
+            "matchdayRank": 11
+          },
+          {
+            "rank": 41,
+            "sourceRank": 41,
+            "participantId": "baslermario",
+            "name": "baslermario",
+            "memberSince": "2026-07-25T17:38:37+00:00",
+            "points": 11,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 336,
+            "matchdayWins": 0.44,
+            "matchdayRank": 49
+          },
+          {
+            "rank": 42,
+            "sourceRank": 42,
+            "participantId": "stevie26",
+            "name": "Stevie26",
+            "memberSince": "2026-07-31T08:58:17+00:00",
+            "points": 18,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 335,
+            "matchdayWins": 1.73,
+            "matchdayRank": 17
+          },
+          {
+            "rank": 43,
+            "sourceRank": 43,
+            "participantId": "kevin",
+            "name": "Kevin",
+            "memberSince": "2026-05-22T06:14:28+00:00",
+            "points": 16,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 335,
+            "matchdayWins": 0.18,
+            "matchdayRank": 24
+          },
+          {
+            "rank": 44,
+            "sourceRank": 44,
+            "participantId": "tortugasge",
+            "name": "TortugaSGE",
+            "memberSince": "2026-07-27T18:53:44+00:00",
+            "points": 11,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 333,
+            "matchdayWins": 0.24,
+            "matchdayRank": 49
+          },
+          {
+            "rank": 45,
+            "sourceRank": 45,
+            "participantId": "kleinersachse",
+            "name": "kleinersachse",
+            "memberSince": "2026-05-22T03:58:20+00:00",
+            "points": 13,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 332,
+            "matchdayWins": 0.38,
+            "matchdayRank": 40
+          },
+          {
+            "rank": 46,
+            "sourceRank": 46,
+            "participantId": "flokicker94",
+            "name": "FloKicker94",
+            "memberSince": "2026-07-27T17:02:40+00:00",
+            "points": 13,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 330,
+            "matchdayWins": 0.24,
+            "matchdayRank": 40
+          },
+          {
+            "rank": 47,
+            "sourceRank": 47,
+            "participantId": "18amfg99",
+            "name": "18AMFG99",
+            "memberSince": "2026-07-29T02:23:14+00:00",
+            "points": 13,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 329,
+            "matchdayWins": 0.25,
+            "matchdayRank": 40
+          },
+          {
+            "rank": 48,
+            "sourceRank": 48,
+            "participantId": "kev1999",
+            "name": "Kev1999",
+            "memberSince": "2026-07-26T05:55:12+00:00",
+            "points": 16,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 321,
+            "matchdayWins": 1.35,
+            "matchdayRank": 24
+          },
+          {
+            "rank": 49,
+            "sourceRank": 49,
+            "participantId": "adamj",
+            "name": "AdamJ",
+            "memberSince": "2026-07-26T06:27:27+00:00",
+            "points": 9,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 319,
+            "matchdayWins": 0.2,
+            "matchdayRank": 55
+          },
+          {
+            "rank": 50,
+            "sourceRank": 50,
+            "participantId": "eckes2359",
+            "name": "Eckes2359",
+            "memberSince": "2026-07-31T08:10:00+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 317,
+            "matchdayWins": 0.74,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 51,
+            "sourceRank": 51,
+            "participantId": "vebfriwiwerk",
+            "name": "VebFriwiwerk",
+            "memberSince": "2026-05-22T03:31:28+00:00",
+            "points": 15,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 316,
+            "matchdayWins": 0.6,
+            "matchdayRank": 31
+          },
+          {
+            "rank": 52,
+            "sourceRank": 52,
+            "participantId": "gruber",
+            "name": "gRuBer",
+            "memberSince": "2026-07-26T09:17:01+00:00",
+            "points": 11,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 312,
+            "matchdayWins": 0.68,
+            "matchdayRank": 49
+          },
+          {
+            "rank": 53,
+            "sourceRank": 53,
+            "participantId": "salas1904",
+            "name": "Salas1904",
+            "memberSince": "2026-07-25T05:16:32+00:00",
+            "points": 11,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 300,
+            "matchdayWins": 0.23,
+            "matchdayRank": 49
+          },
+          {
+            "rank": 54,
+            "sourceRank": 54,
+            "participantId": "kevinhick",
+            "name": "Kevinhick",
+            "memberSince": "2026-08-17T18:50:03+00:00",
+            "points": 2,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 298,
+            "matchdayWins": 0.53,
+            "matchdayRank": 63
+          },
+          {
+            "rank": 55,
+            "sourceRank": 55,
+            "participantId": "marc86",
+            "name": "Marc86",
+            "memberSince": "2026-07-30T05:36:59+00:00",
+            "points": 9,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 295,
+            "matchdayWins": 0.22,
+            "matchdayRank": 55
+          },
+          {
+            "rank": 56,
+            "sourceRank": 56,
+            "participantId": "lattenkracher",
+            "name": "Lattenkracher",
+            "memberSince": "2026-07-26T21:44:51+00:00",
+            "points": 0,
+            "bonusPoints": 10,
+            "matchdayWinner": 0,
+            "totalPoints": 286,
+            "matchdayWins": 0.67,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 57,
+            "sourceRank": 57,
+            "participantId": "mrjensationell",
+            "name": "MrJensationell",
+            "memberSince": "2026-08-18T01:08:05+00:00",
+            "points": 13,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 284,
+            "matchdayWins": 0.07,
+            "matchdayRank": 40
+          },
+          {
+            "rank": 58,
+            "sourceRank": 58,
+            "participantId": "mary-grace",
+            "name": "Mary-Grace",
+            "memberSince": "2026-05-22T04:02:09+00:00",
+            "points": 23,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 277,
+            "matchdayWins": 0.4,
+            "matchdayRank": 5
+          },
+          {
+            "rank": 59,
+            "sourceRank": 59,
+            "participantId": "jwfussball",
+            "name": "JWFUSSBALL",
+            "memberSince": "2026-07-29T16:10:16+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 267,
+            "matchdayWins": 0.25,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 60,
+            "sourceRank": 60,
+            "participantId": "seboso",
+            "name": "Seboso",
+            "memberSince": "2026-08-11T19:50:07+00:00",
+            "points": 17,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 265,
+            "matchdayWins": 1.04,
+            "matchdayRank": 21
+          },
+          {
+            "rank": 61,
+            "sourceRank": 61,
+            "participantId": "steff77",
+            "name": "Steff77",
+            "memberSince": "2026-07-28T21:18:40+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 258,
+            "matchdayWins": 1.15,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 62,
+            "sourceRank": 62,
+            "participantId": "juri",
+            "name": "JuRi",
+            "memberSince": "2026-07-27T05:39:29+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 253,
+            "matchdayWins": 2.04,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 63,
+            "sourceRank": 63,
+            "participantId": "quick",
+            "name": "Quick",
+            "memberSince": "2026-07-23T19:26:30+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 246,
+            "matchdayWins": 0.04,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 64,
+            "sourceRank": 64,
+            "participantId": "sam2004",
+            "name": "Sam2004",
+            "memberSince": "2026-07-28T10:57:45+00:00",
+            "points": 13,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 241,
+            "matchdayWins": 0.23,
+            "matchdayRank": 40
+          },
+          {
+            "rank": 65,
+            "sourceRank": 65,
+            "participantId": "nurderscf",
+            "name": "NurDerSCF",
+            "memberSince": "2026-07-28T05:34:15+00:00",
+            "points": 16,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 240,
+            "matchdayWins": 0.23,
+            "matchdayRank": 24
+          },
+          {
+            "rank": 66,
+            "sourceRank": 66,
+            "participantId": "ximmox",
+            "name": "xIMMOx",
+            "memberSince": "2026-05-22T05:50:59+00:00",
+            "points": 19,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 191,
+            "matchdayWins": 0.15,
+            "matchdayRank": 11
+          },
+          {
+            "rank": 67,
+            "sourceRank": 67,
+            "participantId": "aufdieblaue",
+            "name": "AufdieBlaue",
+            "memberSince": "2026-07-27T08:54:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 165,
+            "matchdayWins": 0.04,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 68,
+            "sourceRank": 68,
+            "participantId": "jakob",
+            "name": "Jakob",
+            "memberSince": "2026-07-26T11:51:29+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 153,
+            "matchdayWins": 0.16,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 69,
+            "sourceRank": 69,
+            "participantId": "jungunddurstig",
+            "name": "JungundDurstig",
+            "memberSince": "2026-06-10T16:33:19+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 136,
+            "matchdayWins": 0.06,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 70,
+            "sourceRank": 70,
+            "participantId": "heini1860",
+            "name": "Heini1860",
+            "memberSince": "2026-11-08T07:37:56+00:00",
+            "points": 9,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 108,
+            "matchdayWins": 0.5,
+            "matchdayRank": 55
+          },
+          {
+            "rank": 71,
+            "sourceRank": 71,
+            "participantId": "max",
+            "name": "Max",
+            "memberSince": "2026-11-19T19:07:27+00:00",
+            "points": 12,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 98,
+            "matchdayWins": 0.02,
+            "matchdayRank": 47
+          },
+          {
+            "rank": 72,
+            "sourceRank": 72,
+            "participantId": "maxpam",
+            "name": "MaxPam",
+            "memberSince": "2026-07-28T12:39:56+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 98,
+            "matchdayWins": 0.02,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 73,
+            "sourceRank": 73,
+            "participantId": "luca",
+            "name": "Luca",
+            "memberSince": "2026-07-25T12:05:50+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 94,
+            "matchdayWins": 0.14,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 74,
+            "sourceRank": 74,
+            "participantId": "lucipher",
+            "name": "LuCipher",
+            "memberSince": "2026-07-25T12:29:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 94,
+            "matchdayWins": 0.1,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 75,
+            "sourceRank": 75,
+            "participantId": "nick-zg-1501",
+            "name": "Nick_ZG_1501",
+            "memberSince": "2026-07-24T17:45:44+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 77,
+            "matchdayWins": 0.19,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 76,
+            "sourceRank": 76,
+            "participantId": "medic",
+            "name": "Medic",
+            "memberSince": "2026-07-26T12:27:22+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 76,
+            "matchdayWins": 0.09,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 77,
+            "sourceRank": 77,
+            "participantId": "potterhead",
+            "name": "Potterhead",
+            "memberSince": "2026-07-27T16:26:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 65,
+            "matchdayWins": 0.02,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 78,
+            "sourceRank": 78,
+            "participantId": "glueckspfennig",
+            "name": "Glückspfennig",
+            "memberSince": "2026-05-22T07:03:31+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 62,
+            "matchdayWins": 0.08,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 79,
+            "sourceRank": 79,
+            "participantId": "normiks",
+            "name": "Normiks",
+            "memberSince": "2026-05-22T06:08:59+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 43,
+            "matchdayWins": 0.02,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 80,
+            "sourceRank": 80,
+            "participantId": "sunshineonleith",
+            "name": "SunshineOnLeith",
+            "memberSince": "2026-12-11T07:13:36+00:00",
+            "points": 13,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 28,
+            "matchdayWins": 0,
+            "matchdayRank": 40
+          },
+          {
+            "rank": 81,
+            "sourceRank": 81,
+            "participantId": "gordinho",
+            "name": "Gordinho",
+            "memberSince": "2026-08-12T18:54:43+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 11,
+            "matchdayWins": 0,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 82,
+            "sourceRank": 82,
+            "participantId": "majus",
+            "name": "Majus",
+            "memberSince": "2026-12-01T18:09:31+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 7,
+            "matchdayWins": 0,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 83,
+            "sourceRank": 83,
+            "participantId": "benjamin",
+            "name": "Benjamin",
+            "memberSince": "2026-11-13T21:56:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 6,
+            "matchdayWins": 0,
+            "matchdayRank": 64
+          },
+          {
+            "rank": 84,
+            "sourceRank": 84,
+            "participantId": "olise",
+            "name": "Olise",
+            "memberSince": "2026-12-02T20:28:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 0,
+            "matchdayWins": 0,
+            "matchdayRank": 64
+          }
+        ],
+        "bonus": [
+          {
+            "rank": 1,
+            "sourceRank": 1,
+            "participantId": "olympiakos",
+            "name": "Olympiakos",
+            "memberSince": "2026-08-13T10:48:33+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 425,
+            "matchdayWins": 1.22,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 2,
+            "sourceRank": 2,
+            "participantId": "opipeter",
+            "name": "Opipeter",
+            "memberSince": "2026-07-27T16:51:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 408,
+            "matchdayWins": 1.25,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 3,
+            "sourceRank": 3,
+            "participantId": "dani1893",
+            "name": "Dani1893",
+            "memberSince": "2026-07-27T09:20:10+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 404,
+            "matchdayWins": 1.32,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 4,
+            "sourceRank": 4,
+            "participantId": "g-threepwood",
+            "name": "G.Threepwood",
+            "memberSince": "2026-08-12T17:30:04+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 402,
+            "matchdayWins": 1.34,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 5,
+            "sourceRank": 5,
+            "participantId": "pochzerjung",
+            "name": "PochzerJung",
+            "memberSince": "2026-07-28T09:36:37+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 399,
+            "matchdayWins": 1.9,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 6,
+            "sourceRank": 6,
+            "participantId": "finch",
+            "name": "Finch",
+            "memberSince": "2026-07-29T21:14:02+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 394,
+            "matchdayWins": 0.26,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 7,
+            "sourceRank": 7,
+            "participantId": "pauli",
+            "name": "Pauli",
+            "memberSince": "2026-07-30T18:59:14+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 391,
+            "matchdayWins": 0.55,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 8,
+            "sourceRank": 8,
+            "participantId": "mythos",
+            "name": "Mythos",
+            "memberSince": "2026-07-26T08:31:03+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 387,
+            "matchdayWins": 1.59,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 9,
+            "sourceRank": 9,
+            "participantId": "marius",
+            "name": "Marius",
+            "memberSince": "2026-05-22T11:09:12+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 386,
+            "matchdayWins": 0.48,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 10,
+            "sourceRank": 10,
+            "participantId": "rk69",
+            "name": "RK69",
+            "memberSince": "2026-07-26T06:04:04+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 385,
+            "matchdayWins": 0.28,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 11,
+            "sourceRank": 11,
+            "participantId": "tribuna33",
+            "name": "TRIBUNA33",
+            "memberSince": "2026-07-27T18:21:33+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 382,
+            "matchdayWins": 0.24,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 12,
+            "sourceRank": 12,
+            "participantId": "cobra75",
+            "name": "Cobra75",
+            "memberSince": "2026-07-27T00:15:52+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 380,
+            "matchdayWins": 1.14,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 13,
+            "sourceRank": 13,
+            "participantId": "sgbw",
+            "name": "sgbw",
+            "memberSince": "2026-08-07T11:24:18+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 380,
+            "matchdayWins": 0.19,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 14,
+            "sourceRank": 14,
+            "participantId": "handgottes",
+            "name": "HandGottes",
+            "memberSince": "2026-05-22T06:24:35+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 379,
+            "matchdayWins": 0.15,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 15,
+            "sourceRank": 15,
+            "participantId": "11le",
+            "name": "11LE",
+            "memberSince": "2026-06-10T09:01:05+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 377,
+            "matchdayWins": 0.48,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 16,
+            "sourceRank": 16,
+            "participantId": "mariusv",
+            "name": "mariusv",
+            "memberSince": "2026-07-26T07:10:24+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 377,
+            "matchdayWins": 0.18,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 17,
+            "sourceRank": 17,
+            "participantId": "xib0o",
+            "name": "Xib0o",
+            "memberSince": "2026-07-30T00:50:41+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 375,
+            "matchdayWins": 1.64,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 18,
+            "sourceRank": 18,
+            "participantId": "cobra",
+            "name": "cobra",
+            "memberSince": "2026-07-26T14:25:16+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 375,
+            "matchdayWins": 0.19,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 19,
+            "sourceRank": 19,
+            "participantId": "best10",
+            "name": "Best10",
+            "memberSince": "2026-07-26T14:55:09+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 374,
+            "matchdayWins": 0.07,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 20,
+            "sourceRank": 20,
+            "participantId": "bigdog",
+            "name": "Bigdog",
+            "memberSince": "2026-07-26T05:16:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 373,
+            "matchdayWins": 1.29,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 21,
+            "sourceRank": 21,
+            "participantId": "bvb09-opam",
+            "name": "BvB09-OpaM",
+            "memberSince": "2026-07-27T19:47:41+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 367,
+            "matchdayWins": 0.21,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 22,
+            "sourceRank": 22,
+            "participantId": "gerrit1887",
+            "name": "Gerrit1887",
+            "memberSince": "2026-07-29T20:44:14+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 367,
+            "matchdayWins": 0.17,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 23,
+            "sourceRank": 23,
+            "participantId": "hardy17",
+            "name": "Hardy17",
+            "memberSince": "2026-07-25T12:07:55+00:00",
+            "points": 10,
+            "bonusPoints": 10,
+            "matchdayWinner": 2,
+            "totalPoints": 366,
+            "matchdayWins": 1.01,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 24,
+            "sourceRank": 24,
+            "participantId": "zweikampfgott",
+            "name": "ZweikampfGott",
+            "memberSince": "2026-05-22T03:16:39+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 364,
+            "matchdayWins": 0.13,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 25,
+            "sourceRank": 25,
+            "participantId": "andy1304",
+            "name": "Andy1304",
+            "memberSince": "2026-07-26T18:19:00+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 355,
+            "matchdayWins": 0.74,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 26,
+            "sourceRank": 26,
+            "participantId": "dominik1966",
+            "name": "dominik1966",
+            "memberSince": "2026-07-27T13:41:00+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 355,
+            "matchdayWins": 0.29,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 27,
+            "sourceRank": 27,
+            "participantId": "maikiliii",
+            "name": "Maikiliii",
+            "memberSince": "2026-07-25T21:11:04+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 354,
+            "matchdayWins": 0.25,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 28,
+            "sourceRank": 28,
+            "participantId": "manuel",
+            "name": "Manuel",
+            "memberSince": "2026-05-22T03:28:35+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 354,
+            "matchdayWins": 0.18,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 29,
+            "sourceRank": 29,
+            "participantId": "wildemoni",
+            "name": "WildeMoni",
+            "memberSince": "2026-07-25T15:16:12+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 353,
+            "matchdayWins": 1.45,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 30,
+            "sourceRank": 30,
+            "participantId": "luki1887",
+            "name": "Luki1887",
+            "memberSince": "2026-07-27T06:02:34+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 353,
+            "matchdayWins": 1.31,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 31,
+            "sourceRank": 31,
+            "participantId": "sam-entspender",
+            "name": "SAM_ENTSPENDER",
+            "memberSince": "2026-07-29T14:18:36+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 350,
+            "matchdayWins": 0.3,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 32,
+            "sourceRank": 32,
+            "participantId": "playboymarc88",
+            "name": "PlayBoyMarc88",
+            "memberSince": "2026-07-28T07:20:54+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 349,
+            "matchdayWins": 0.21,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 33,
+            "sourceRank": 33,
+            "participantId": "realzaragoza",
+            "name": "Realzaragoza",
+            "memberSince": "2026-07-26T20:22:04+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 347,
+            "matchdayWins": 0.29,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 34,
+            "sourceRank": 34,
+            "participantId": "glatze583",
+            "name": "Glatze583",
+            "memberSince": "2026-07-26T14:12:00+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 347,
+            "matchdayWins": 0.11,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 35,
+            "sourceRank": 35,
+            "participantId": "sven-huhn",
+            "name": "Sven_Huhn",
+            "memberSince": "2026-07-25T10:44:13+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 346,
+            "matchdayWins": 0.29,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 36,
+            "sourceRank": 36,
+            "participantId": "waltersen",
+            "name": "Waltersen",
+            "memberSince": "2026-07-28T17:56:59+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 346,
+            "matchdayWins": 0.19,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 37,
+            "sourceRank": 37,
+            "participantId": "souvard",
+            "name": "Souvard",
+            "memberSince": "2026-07-26T09:02:20+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 343,
+            "matchdayWins": 0.17,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 38,
+            "sourceRank": 38,
+            "participantId": "flying-dutchman",
+            "name": "Flying-Dutchman",
+            "memberSince": "2026-07-24T18:12:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 341,
+            "matchdayWins": 0.11,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 39,
+            "sourceRank": 39,
+            "participantId": "oifinger",
+            "name": "Oifinger",
+            "memberSince": "2026-07-26T11:54:58+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 338,
+            "matchdayWins": 1.62,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 40,
+            "sourceRank": 40,
+            "participantId": "mikoog",
+            "name": "MiKoog",
+            "memberSince": "2026-07-27T18:03:58+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 338,
+            "matchdayWins": 0.54,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 41,
+            "sourceRank": 41,
+            "participantId": "baslermario",
+            "name": "baslermario",
+            "memberSince": "2026-07-25T17:38:37+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 336,
+            "matchdayWins": 0.44,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 42,
+            "sourceRank": 42,
+            "participantId": "stevie26",
+            "name": "Stevie26",
+            "memberSince": "2026-07-31T08:58:17+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 335,
+            "matchdayWins": 1.73,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 43,
+            "sourceRank": 43,
+            "participantId": "kevin",
+            "name": "Kevin",
+            "memberSince": "2026-05-22T06:14:28+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 335,
+            "matchdayWins": 0.18,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 44,
+            "sourceRank": 44,
+            "participantId": "tortugasge",
+            "name": "TortugaSGE",
+            "memberSince": "2026-07-27T18:53:44+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 333,
+            "matchdayWins": 0.24,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 45,
+            "sourceRank": 45,
+            "participantId": "kleinersachse",
+            "name": "kleinersachse",
+            "memberSince": "2026-05-22T03:58:20+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 332,
+            "matchdayWins": 0.38,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 46,
+            "sourceRank": 46,
+            "participantId": "flokicker94",
+            "name": "FloKicker94",
+            "memberSince": "2026-07-27T17:02:40+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 330,
+            "matchdayWins": 0.24,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 47,
+            "sourceRank": 47,
+            "participantId": "18amfg99",
+            "name": "18AMFG99",
+            "memberSince": "2026-07-29T02:23:14+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 329,
+            "matchdayWins": 0.25,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 48,
+            "sourceRank": 48,
+            "participantId": "kev1999",
+            "name": "Kev1999",
+            "memberSince": "2026-07-26T05:55:12+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 321,
+            "matchdayWins": 1.35,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 49,
+            "sourceRank": 49,
+            "participantId": "adamj",
+            "name": "AdamJ",
+            "memberSince": "2026-07-26T06:27:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 319,
+            "matchdayWins": 0.2,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 50,
+            "sourceRank": 50,
+            "participantId": "eckes2359",
+            "name": "Eckes2359",
+            "memberSince": "2026-07-31T08:10:00+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 317,
+            "matchdayWins": 0.74,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 51,
+            "sourceRank": 51,
+            "participantId": "vebfriwiwerk",
+            "name": "VebFriwiwerk",
+            "memberSince": "2026-05-22T03:31:28+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 316,
+            "matchdayWins": 0.6,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 52,
+            "sourceRank": 52,
+            "participantId": "gruber",
+            "name": "gRuBer",
+            "memberSince": "2026-07-26T09:17:01+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 312,
+            "matchdayWins": 0.68,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 53,
+            "sourceRank": 53,
+            "participantId": "salas1904",
+            "name": "Salas1904",
+            "memberSince": "2026-07-25T05:16:32+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 300,
+            "matchdayWins": 0.23,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 54,
+            "sourceRank": 54,
+            "participantId": "kevinhick",
+            "name": "Kevinhick",
+            "memberSince": "2026-08-17T18:50:03+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 298,
+            "matchdayWins": 0.53,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 55,
+            "sourceRank": 55,
+            "participantId": "marc86",
+            "name": "Marc86",
+            "memberSince": "2026-07-30T05:36:59+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 295,
+            "matchdayWins": 0.22,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 56,
+            "sourceRank": 56,
+            "participantId": "lattenkracher",
+            "name": "Lattenkracher",
+            "memberSince": "2026-07-26T21:44:51+00:00",
+            "points": 10,
+            "bonusPoints": 10,
+            "matchdayWinner": 2,
+            "totalPoints": 286,
+            "matchdayWins": 0.67,
+            "matchdayRank": 1
+          },
+          {
+            "rank": 57,
+            "sourceRank": 57,
+            "participantId": "mrjensationell",
+            "name": "MrJensationell",
+            "memberSince": "2026-08-18T01:08:05+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 284,
+            "matchdayWins": 0.07,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 58,
+            "sourceRank": 58,
+            "participantId": "mary-grace",
+            "name": "Mary-Grace",
+            "memberSince": "2026-05-22T04:02:09+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 277,
+            "matchdayWins": 0.4,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 59,
+            "sourceRank": 59,
+            "participantId": "jwfussball",
+            "name": "JWFUSSBALL",
+            "memberSince": "2026-07-29T16:10:16+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 267,
+            "matchdayWins": 0.25,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 60,
+            "sourceRank": 60,
+            "participantId": "seboso",
+            "name": "Seboso",
+            "memberSince": "2026-08-11T19:50:07+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 265,
+            "matchdayWins": 1.04,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 61,
+            "sourceRank": 61,
+            "participantId": "steff77",
+            "name": "Steff77",
+            "memberSince": "2026-07-28T21:18:40+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 258,
+            "matchdayWins": 1.15,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 62,
+            "sourceRank": 62,
+            "participantId": "juri",
+            "name": "JuRi",
+            "memberSince": "2026-07-27T05:39:29+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 253,
+            "matchdayWins": 2.04,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 63,
+            "sourceRank": 63,
+            "participantId": "quick",
+            "name": "Quick",
+            "memberSince": "2026-07-23T19:26:30+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 246,
+            "matchdayWins": 0.04,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 64,
+            "sourceRank": 64,
+            "participantId": "sam2004",
+            "name": "Sam2004",
+            "memberSince": "2026-07-28T10:57:45+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 241,
+            "matchdayWins": 0.23,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 65,
+            "sourceRank": 65,
+            "participantId": "nurderscf",
+            "name": "NurDerSCF",
+            "memberSince": "2026-07-28T05:34:15+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 240,
+            "matchdayWins": 0.23,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 66,
+            "sourceRank": 66,
+            "participantId": "ximmox",
+            "name": "xIMMOx",
+            "memberSince": "2026-05-22T05:50:59+00:00",
+            "points": 5,
+            "bonusPoints": 5,
+            "matchdayWinner": 0,
+            "totalPoints": 191,
+            "matchdayWins": 0.15,
+            "matchdayRank": 3
+          },
+          {
+            "rank": 67,
+            "sourceRank": 67,
+            "participantId": "aufdieblaue",
+            "name": "AufdieBlaue",
+            "memberSince": "2026-07-27T08:54:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 165,
+            "matchdayWins": 0.04,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 68,
+            "sourceRank": 68,
+            "participantId": "jakob",
+            "name": "Jakob",
+            "memberSince": "2026-07-26T11:51:29+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 153,
+            "matchdayWins": 0.16,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 69,
+            "sourceRank": 69,
+            "participantId": "jungunddurstig",
+            "name": "JungundDurstig",
+            "memberSince": "2026-06-10T16:33:19+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 136,
+            "matchdayWins": 0.06,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 70,
+            "sourceRank": 70,
+            "participantId": "heini1860",
+            "name": "Heini1860",
+            "memberSince": "2026-11-08T07:37:56+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 108,
+            "matchdayWins": 0.5,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 71,
+            "sourceRank": 71,
+            "participantId": "max",
+            "name": "Max",
+            "memberSince": "2026-11-19T19:07:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 98,
+            "matchdayWins": 0.02,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 72,
+            "sourceRank": 72,
+            "participantId": "maxpam",
+            "name": "MaxPam",
+            "memberSince": "2026-07-28T12:39:56+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 98,
+            "matchdayWins": 0.02,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 73,
+            "sourceRank": 73,
+            "participantId": "luca",
+            "name": "Luca",
+            "memberSince": "2026-07-25T12:05:50+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 94,
+            "matchdayWins": 0.14,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 74,
+            "sourceRank": 74,
+            "participantId": "lucipher",
+            "name": "LuCipher",
+            "memberSince": "2026-07-25T12:29:27+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 94,
+            "matchdayWins": 0.1,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 75,
+            "sourceRank": 75,
+            "participantId": "nick-zg-1501",
+            "name": "Nick_ZG_1501",
+            "memberSince": "2026-07-24T17:45:44+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 77,
+            "matchdayWins": 0.19,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 76,
+            "sourceRank": 76,
+            "participantId": "medic",
+            "name": "Medic",
+            "memberSince": "2026-07-26T12:27:22+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 76,
+            "matchdayWins": 0.09,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 77,
+            "sourceRank": 77,
+            "participantId": "potterhead",
+            "name": "Potterhead",
+            "memberSince": "2026-07-27T16:26:51+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 65,
+            "matchdayWins": 0.02,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 78,
+            "sourceRank": 78,
+            "participantId": "glueckspfennig",
+            "name": "Glückspfennig",
+            "memberSince": "2026-05-22T07:03:31+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 62,
+            "matchdayWins": 0.08,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 79,
+            "sourceRank": 79,
+            "participantId": "normiks",
+            "name": "Normiks",
+            "memberSince": "2026-05-22T06:08:59+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 43,
+            "matchdayWins": 0.02,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 80,
+            "sourceRank": 80,
+            "participantId": "sunshineonleith",
+            "name": "SunshineOnLeith",
+            "memberSince": "2026-12-11T07:13:36+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 28,
+            "matchdayWins": 0,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 81,
+            "sourceRank": 81,
+            "participantId": "gordinho",
+            "name": "Gordinho",
+            "memberSince": "2026-08-12T18:54:43+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 11,
+            "matchdayWins": 0,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 82,
+            "sourceRank": 82,
+            "participantId": "majus",
+            "name": "Majus",
+            "memberSince": "2026-12-01T18:09:31+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 7,
+            "matchdayWins": 0,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 83,
+            "sourceRank": 83,
+            "participantId": "benjamin",
+            "name": "Benjamin",
+            "memberSince": "2026-11-13T21:56:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 6,
+            "matchdayWins": 0,
+            "matchdayRank": 12
+          },
+          {
+            "rank": 84,
+            "sourceRank": 84,
+            "participantId": "olise",
+            "name": "Olise",
+            "memberSince": "2026-12-02T20:28:55+00:00",
+            "points": 0,
+            "bonusPoints": 0,
+            "matchdayWinner": 0,
+            "totalPoints": 0,
+            "matchdayWins": 0,
+            "matchdayRank": 12
+          }
+        ]
       }
     ],
     "aenderungsprotokoll": [
@@ -997398,6 +1000729,12 @@
         "zeitpunkt": "2026-12-19T15:22:33.367Z",
         "aktion": "Spieltag abgeschlossen",
         "auftragId": "2026-27__smugglerauftrag__16-spieltag__sma-2026-27-16-143",
+        "generatorVersion": "7.1.14"
+      },
+      {
+        "zeitpunkt": "2026-12-20T21:20:23.622Z",
+        "aktion": "Spieltag abgeschlossen",
+        "auftragId": "2026-27__bundesliga__14-spieltag__bl-2026-27-14-118-bl-2026-27-14-119-bl-2026-27-14-120-bl-2026-27-14-121-bl-2026-27-14-122-bl-2026-27-14-123-bl-2026-27-14-124-bl-2026-27-14-125-bl-2026-27-14-126",
         "generatorVersion": "7.1.14"
       }
     ],
@@ -1177001,9 +1180338,9 @@
         "label": "Bundesliga",
         "runde": "14. Spieltag",
         "status": "abgeschlossen",
-        "erstelltAm": "2026-12-21T10:19:34.401Z",
-        "aktualisiertAm": "2026-12-21T10:19:34.401Z",
-        "abgeschlossenAm": "2026-12-21T10:19:34.401Z",
+        "erstelltAm": "2026-12-20T21:20:23.622Z",
+        "aktualisiertAm": "2026-12-20T21:20:23.622Z",
+        "abgeschlossenAm": "2026-12-20T21:20:23.622Z",
         "migriertAusAbgeschlossenemAuftrag": true,
         "spiele": [
           {
@@ -1183382,6 +1186719,166 @@
             "tippImporte": []
           }
         ]
+      },
+      {
+        "id": "2026-27__weihnachtsregatta__smugglers-weihnachtsregatta__wr-2026-27-01-wr-2026-27-02-wr-2026-27-03-wr-2026-27-04-wr-2026-27-05",
+        "fachlicheId": "2026-27__weihnachtsregatta__smugglers-weihnachtsregatta__wr-2026-27-01-wr-2026-27-02-wr-2026-27-03-wr-2026-27-04-wr-2026-27-05",
+        "saison": "2026-27",
+        "wertung": "weihnachtsregatta",
+        "label": "Weihnachtsregatta",
+        "runde": "Smugglers Weihnachtsregatta",
+        "erstelltAm": "2026-12-27T19:44:18.439Z",
+        "aktualisiertAm": "2026-12-27T19:54:33.852Z",
+        "spiele": [
+          {
+            "id": "wr-2026-27-01",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2026-12-27",
+            "datumVon": "2026-12-27",
+            "datumBis": "2026-12-27",
+            "datumAnzeige": "27.12.2026",
+            "anstoss": "17:30",
+            "terminBestaetigt": true,
+            "heimtore": 2,
+            "auswaertstore": 0,
+            "status": "beendet",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "manchester-united",
+            "auswaertsTeamId": "nottingham-forest",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-02",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2026-12-29",
+            "datumVon": "2026-12-29",
+            "datumBis": "2026-12-29",
+            "datumAnzeige": "29.12.2026",
+            "anstoss": "21:45",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "benfica-lissabon",
+            "auswaertsTeamId": "sporting-lissabon",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-03",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2026-12-30",
+            "datumVon": "2026-12-30",
+            "datumBis": "2026-12-30",
+            "datumAnzeige": "30.12.2026",
+            "anstoss": "21:15",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "aston-villa",
+            "auswaertsTeamId": "fc-liverpool",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-04",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2027-01-03",
+            "datumVon": "2027-01-03",
+            "datumBis": "2027-01-03",
+            "datumAnzeige": "03.01.2027",
+            "anstoss": "17:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "manchester-city",
+            "auswaertsTeamId": "tottenham-hotspur",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "wr-2026-27-05",
+            "wettbewerb": "weihnachtsregatta",
+            "wettbewerbAnzeige": "Weihnachtsregatta",
+            "saison": "2026/2027",
+            "runde": "Smugglers Weihnachtsregatta",
+            "spieltagNummer": 1,
+            "spielNummer": null,
+            "datum": "2027-01-03",
+            "datumVon": "2027-01-03",
+            "datumBis": "2027-01-03",
+            "datumAnzeige": "03.01.2027",
+            "anstoss": "20:45",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [
+              "weihnachtsregatta"
+            ],
+            "notiz": "Smugglers Weihnachtsregatta",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "fc-bologna",
+            "auswaertsTeamId": "juventus-turin",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          }
+        ],
+        "tippImportHistorie": [],
+        "status": "teilweise",
+        "statusErmitteltAm": "2026-12-27T19:44:18.439Z"
       }
     ]
   },
