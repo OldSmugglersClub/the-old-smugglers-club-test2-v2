@@ -884,6 +884,54 @@ function wrFull(host){
  if(selected&&location.hash==="#wr-story")$("#wr-story")?.focus();
 }
 
+function matchReport(s,x){
+ const {stories,rows,comp}=x, i=stories.indexOf(s), n=i+1;
+ const old=window.TOSMCGameSnapshot;
+ const legacy=old?.id===x.kind&&old.season===x.season.id&&old.games.length===stories.length&&
+ stories.every(t=>old.games.some(g=>g.id===t.g.id&&g.score===t.score.replaceAll(" ","")));
+ const source=comp.playersByGame??(legacy?old.playersByGame:null);
+ const games=stories.map(t=>arr(comp.gameTeams??(legacy?old.games:[])).find(g=>g.id===t.g.id&&g.score===t.score.replaceAll(" ","")));
+ const fallback=()=>wrStory(s,x);
+ if(!source||!rows.length||new Set(rows.map(r=>r.participantId)).size!==rows.length)return fallback();
+ const sets=stories.map(t=>new Map(arr(source[t.g.id]).map(r=>[r.participantId,r.points])));
+ if(sets.some((m,k)=>m.size!==rows.length||source[stories[k].g.id].length!==rows.length||
+ [...m.values()].filter(v=>v>0).length!==stories[k].right))return fallback();
+ const people=rows.map(r=>({name:r.name,id:r.participantId,total:r.points,p:sets.map(m=>m.get(r.participantId))}));
+ const sum=a=>a.reduce((v,w)=>v+w,0);
+ if(people.some(r=>!r.name||r.p.some(v=>![0,2,3,5].includes(v))||sum(r.p)!==r.total))return fallback();
+ const card=(title,body,cls="story")=>'<article class="lb-highlight lb-highlight--'+cls+'" style="min-width:0;overflow-wrap:anywhere"><h3>'+esc(title)+'</h3>'+body+'</article>';
+ const names=a=>a.map(r=>esc(r.name)).join(", ");
+ const rank=k=>{
+   const a=people.map(r=>({...r,pts:sum(r.p.slice(0,k))})).sort((a,b)=>b.pts-a.pts||a.name.localeCompare(b.name,"de"));
+   a.forEach((r,j)=>r.pos=j&&a[j-1].pts===r.pts?a[j-1].pos:j+1);return a;
+ };
+ const now=rank(n),prev=rank(i),best=Math.max(...people.map(r=>r.p[i]));
+ const winners=people.filter(r=>r.p[i]===best), hits=v=>people.filter(r=>r.p[i]===v).length;
+ const exact=hits(5),perfect=people.filter(r=>r.p.slice(0,n).every(v=>v===5));
+ const opposition=s.right>0&&s.right<Math.max(...s.votes);
+ const headline=n>1&&perfect.length?"Die perfekte Serie":exact===1?"Der einsame Volltreffer":!exact?"Leere Schatztruhe":opposition?"Gegen den Strom":exact+" Volltreffer";
+ const lead=n>1&&perfect.length?names(perfect)+" · "+n+" Spiele, "+n+" exakte Tipps und "+(5*n)+" Punkte.":!exact?"Kein Tipp traf das Ergebnis exakt.":exact===1?names(winners)+" traf als einzige Person das Ergebnis exakt.":exact+" von "+s.d.abgegeben+" Tipps trafen das Ergebnis exakt.";
+ let html=card(headline,'<p><strong>'+esc(s.match)+' · '+esc(s.score)+'</strong></p><p>'+lead+'</p><p>'+esc(s.g.datumAnzeige||s.g.datum)+' · Spiel '+n+' von '+x.total+'</p>',"hero");
+ if(best)html+=card("Kapitäne des Spiels","<p>"+winners.length+" auf Platz 1 · je "+best+" Punkte</p><p>"+names(winners)+"</p>");
+ html+=card("Trefferbilanz","<p>"+exact+" exakt · "+hits(3)+" richtige Differenz · "+hits(2)+" nur Tendenz</p><p>"+(s.d.abgegeben-s.right)+" ohne Punkte · "+s.d.nichtAbgegeben+" Nichtabgaben</p><p>"+sum(people.map(r=>r.p[i]))+" Punkte aus "+s.d.abgegeben+" Tipps</p>");
+ const valid=k=>games[k]?.teams?.length===2&&games[k].teams.every(t=>t.memberCount>0&&Number.isFinite(t.averagePoints)&&Number.isInteger(t.pointsSum))&&sum(games[k].teams.map(t=>t.pointsSum))===sum(people.map(r=>r.p[k]));
+ if(valid(i)){
+  const winner=k=>{const [a,b]=games[k].teams;return a.averagePoints===b.averagePoints?"":a.averagePoints>b.averagePoints?a.name:b.name};
+  const win=winner(i),last=i&&valid(i-1)&&winner(i-1);
+  html+=card(win&&last&&last!==win?"Crew-Revanche":"Crewduell","<p>"+(win?esc(win)+" gewinnt.":"Gleichstand.")+"</p>"+games[i].teams.map(t=>"<p>"+esc(t.name)+" · <strong>"+t.averagePoints.toFixed(2).replace(".",",")+"</strong> Punkte pro Mitglied</p>").join(""));
+ }
+ const leaders=now.filter(r=>r.pos===1),next=now.filter(r=>r.pos===leaders.length+1);
+ const changed=i&&leaders.some(r=>prev.find(p=>p.id===r.id).pos!==1);
+ html+=card(changed?"Wechsel an der Spitze":"Punktestand nach Spiel "+n,"<p>Spitze nach "+n+" von "+x.total+" Spielen · "+now[0].pts+" Punkte</p><p>"+names(leaders)+"</p>"+(next.length?"<p>Dahinter mit "+next[0].pts+" Punkten · "+names(next)+"</p>":"")+'<details><summary>Alle Punktestände</summary>'+wrNames(now,r=>"Platz "+r.pos+" · "+r.pts+" Punkte")+"</details>");
+ if(i){
+  const moves=now.map(r=>({...r,from:prev.find(p=>p.id===r.id).pos}));
+  const gain=Math.max(...moves.map(r=>r.from-r.pos));
+  if(gain>0)html+=card("Aufholjagd","<p>Größter Sprung in der Punktewertung · "+gain+" Plätze</p>"+wrNames(moves.filter(r=>r.from-r.pos===gain),r=>"von "+r.from+" auf "+r.pos));
+ }
+ html+=card(opposition?"Gegen den Strom":"So tippte die Crew","<p>"+s.right+" von "+s.d.abgegeben+" Tipps lagen in der Tendenz richtig.</p><p>"+s.votes[0]+" Heimsieg · "+s.votes[1]+" Remis · "+s.votes[2]+" Auswärtssieg</p>");
+ return '<div class="lb-highlight-grid">'+html+'</div>';
+}
+
 function detailStory(){
  const host=$("#lb-current"),q=new URLSearchParams(location.search),id=q.get("logbuchId"),game=q.get("spiel");
  $(".lb-archive")?.remove();
@@ -903,7 +951,7 @@ function detailStory(){
  const select=$("#story-game");
  function show(s){
    select.value=s.g.id;
-   $("#story-report").innerHTML=wrStory(s,special);
+   $("#story-report").innerHTML=matchReport(s,special);
    document.title=s.match+" | "+title;
  }
  show(initial);
