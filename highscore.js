@@ -71,8 +71,26 @@ function current(){if(scope==='overall')return source.overall||{};return source.
 let chosenGame='';
 const singleRound=()=>scope==='weihnachtsregatta'||scope==='relegation';
 const gameView=()=>singleRound()&&view==='team';
+const playerGame=()=>singleRound()&&view==='matchday';
+function individualGameRows(){
+ const c=current(),g=selectedGame();
+ if(!g)return [];
+ const snapshot=window.TOSMCGameSnapshot;
+ const byGame=c.playersByGame||(
+    snapshot&&scope===snapshot.id&&source.meta?.season===snapshot.season&&
+    c.runningMatchday?.active&&c.runningMatchday.completed===snapshot.games.length&&
+    snapshot.games.every(x=>availableGames().some(y=>y.id===x.id&&y.score===x.score))?
+    snapshot.playersByGame:null);
+ const data=byGame?.[g.id];
+ if(!data||data.length!==c.matchday?.length)return [];
+ const names=new Map(c.matchday.map(r=>[r.participantId,r.name]));
+ if(data.some(r=>!names.has(r.participantId)))return [];
+ return data.map(r=>({...r,name:names.get(r.participantId),exactHits:Number(r.points===5),
+    differenceHits:Number(r.points===3),tendencyHits:Number(r.points===2)}));
+}
+
 function availableGames(){
- if(!gameView())return [];
+ if(!gameView()&&!playerGame())return [];
  const c=current();
  if(Array.isArray(c.gameTeams))return c.gameTeams;
  // Legacy export, bound to this installation's verified round and roster totals.
@@ -89,7 +107,7 @@ function selectedGame(){
 }
 function displayGames(){
  const panel=$('game-picker');
- panel.hidden=!gameView();
+ panel.hidden=!gameView()&&!playerGame();
  if(panel.hidden){chosenGame='';return;}
  const games=availableGames(),g=selectedGame(),select=$('game-selection');
  select.hidden=!g;
@@ -101,6 +119,17 @@ function displayGames(){
  $('game-info').textContent=g?'Teamdurchschnitt pro Spiel mit der Besetzung des aktuellen Exports.':info;
  $('ranking-caption').textContent=info;
  $('table-title').textContent=g?'Spiel '+g.number+' · '+g.home+' – '+g.away:'Spiel-Teamwertung';
+ if(playerGame()){
+  $('game-info').textContent=g&&individualGameRows().length?'Nur diese Begegnung zählt. Punktgleiche Spieler teilen sich den Rang.':'Noch keine Einzelspieldaten für diese Begegnung.';
+  if(!g||!individualGameRows().length){
+   $('ranking-caption').textContent=$('game-info').textContent;
+   $('table-title').textContent='Einzelspielwertung';
+   $('podium').textContent=$('game-info').textContent;
+   $('summary-team').textContent='Noch offen';
+   $('summary-team-points').textContent='Keine Spielwerte';
+  }
+  return;
+ }
  if(!g){
   $('summary-team').textContent='Noch offen';
   $('summary-team-points').textContent='Keine Spielwerte';
@@ -110,8 +139,8 @@ function displayGames(){
  }
 }
 
-function views(){return scope==='overall'?[['individual','Gesamt-Einzelwertung'],['team','Gesamt-Teamwertung'],['bonus','Gesamt-Bonuswertung']]:[['matchday','Spieltagswertung'],['individual','Gesamtwertung'],['team',singleRound()?'Spiel-Teamwertung':'Spieltags-Teamwertung'],['teamOverall','Gesamt-Teamwertung']];}
-function rows(){const c=current();if(scope==='overall'){if((view==='team'||view==='teamOverall'))return firstNonEmptyArray(c.team,source.teams?.overall,source.gesamt?.team,source.teamOverall);if(view==='bonus')return c.bonus||[];return c.individual||[];}if(view==='matchday')return c.matchday||[];if(view==='team')return gameView()?(selectedGame()?.teams||[]):(c.team||[]);if(view==='teamOverall')return teamOverallData?.[scope]||[];return c.overall||[];}
+function views(){return scope==='overall'?[['individual','Gesamt-Einzelwertung'],['team','Gesamt-Teamwertung'],['bonus','Gesamt-Bonuswertung']]:[['matchday',singleRound()?'Einzelspielwertung':'Spieltagswertung'],['individual','Gesamtwertung'],['team',singleRound()?'Spiel-Teamwertung':'Spieltags-Teamwertung'],['teamOverall','Gesamt-Teamwertung']];}
+function rows(){const c=current();if(scope==='overall'){if((view==='team'||view==='teamOverall'))return firstNonEmptyArray(c.team,source.teams?.overall,source.gesamt?.team,source.teamOverall);if(view==='bonus')return c.bonus||[];return c.individual||[];}if(view==='matchday')return playerGame()?individualGameRows():c.matchday||[];if(view==='team')return gameView()?(selectedGame()?.teams||[]):(c.team||[]);if(view==='teamOverall')return teamOverallData?.[scope]||[];return c.overall||[];}
 function rowRank(r,i){return r.rank??r.platz??i+1;}function rowName(r){return r.name||r.teilnehmer||r.team||'–';}function rowPoints(r){if((view==='team'||view==='teamOverall')||view==='teamOverall')return r.averagePoints??r.durchschnitt??r.totalPoints??0;if(view==='bonus')return r.bonusPoints??r.points??0;if(view==='matchday')return r.points??r.punkte??0;return r.totalPoints??r.punkte??0;}
 function allZero(list){return !list.length||list.every(r=>rowPoints(r)===0);}
 function rankBonusRows(list){
@@ -132,7 +161,7 @@ function renderTabs(){
  $('view-tabs').classList.toggle('hs-view-tabs--event',scope!=='overall');
  $('view-tabs').innerHTML=scope==='overall'
    ? allowed.map(([id,label])=>`<button class="hs-chip ${view===id?'is-active':''}" data-view="${id}" aria-pressed="${view===id}">${esc(label)}</button>`).join('')
-   : `<button class="hs-chip ${view==='matchday'?'is-active':''}" data-view="matchday" aria-pressed="${view==='matchday'}">Spieltagswertung</button><button class="hs-chip ${view==='individual'?'is-active':''}" data-view="individual" aria-pressed="${view==='individual'}">Gesamtwertung</button><label class="hs-team-select-wrap ${(view==='team'||view==='teamOverall')?'is-active':''}"><span class="sr-only">Teamwertung auswählen</span><span class="hs-team-select-mobile-label" aria-hidden="true"><span>Teamwertung</span><small>${view==='team'?(singleRound()?'Spiel':'Spieltag'):view==='teamOverall'?'Gesamt':'Auswählen'}</small></span><select class="hs-team-select" id="hs-team-select" aria-label="Teamwertung auswählen"><option value="" disabled ${(view!=='team'&&view!=='teamOverall')?'selected':''}>Teamwertung auswählen</option><option value="team" ${view==='team'?'selected':''}>${singleRound()?'Spiel-Teamwertung':'Spieltags-Teamwertung'}</option><option value="teamOverall" ${view==='teamOverall'?'selected':''}>Gesamt-Teamwertung</option></select></label>`;
+   : `<button class="hs-chip ${view==='matchday'?'is-active':''}" data-view="matchday" aria-pressed="${view==='matchday'}">${singleRound()?'Einzelspielwertung':'Spieltagswertung'}</button><button class="hs-chip ${view==='individual'?'is-active':''}" data-view="individual" aria-pressed="${view==='individual'}">Gesamtwertung</button><label class="hs-team-select-wrap ${(view==='team'||view==='teamOverall')?'is-active':''}"><span class="sr-only">Teamwertung auswählen</span><span class="hs-team-select-mobile-label" aria-hidden="true"><span>Teamwertung</span><small>${view==='team'?(singleRound()?'Spiel':'Spieltag'):view==='teamOverall'?'Gesamt':'Auswählen'}</small></span><select class="hs-team-select" id="hs-team-select" aria-label="Teamwertung auswählen"><option value="" disabled ${(view!=='team'&&view!=='teamOverall')?'selected':''}>Teamwertung auswählen</option><option value="team" ${view==='team'?'selected':''}>${singleRound()?'Spiel-Teamwertung':'Spieltags-Teamwertung'}</option><option value="teamOverall" ${view==='teamOverall'?'selected':''}>Gesamt-Teamwertung</option></select></label>`;
  $('competition-tabs').querySelectorAll('[data-scope]').forEach(b=>b.onclick=()=>{scope=b.dataset.scope;view=scope==='overall'?'individual':'matchday';query='';page=1;$('player-search').value='';render();});
  $('view-tabs').querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;query='';page=1;$('player-search').value='';render();if(view==='teamOverall')loadEventTeamOverall();});
  const teamSelect=$('hs-team-select');if(teamSelect)teamSelect.onchange=()=>{if(!['team','teamOverall'].includes(teamSelect.value))return;view=teamSelect.value;query='';page=1;$('player-search').value='';render();if(view==='teamOverall')loadEventTeamOverall();};
@@ -147,7 +176,7 @@ function renderSummary(list){
  $('summary-leader-label').textContent=(view==='team'||view==='teamOverall')?'Führendes Team':view==='bonus'?'Bonusführer':shared?'Gemeinsam Führende':'Führender';
  $('summary-leader').textContent=shared?`${sharedLeaders.length} Spieler`:leader?rowName(leader):'Noch offen';
  $('summary-leader-points').textContent=shared?`je ${fmt(rowPoints(sharedLeaders[0]))} Punkte`:leader?`${fmt(rowPoints(leader),(view==='team'||view==='teamOverall')?2:0)} Punkte`:'Noch ohne Wertung';
- const teams=gameView()?list:(scope==='overall'?source.overall?.team:view==='teamOverall'?teamOverallData?.[scope]:c.team)||[];
+ const teams=playerGame()?(selectedGame()?.teams||[]):gameView()?list:(scope==='overall'?source.overall?.team:view==='teamOverall'?teamOverallData?.[scope]:c.team)||[];
  const old=teams.find(x=>/old/i.test(rowName(x))),neu=teams.find(x=>/new/i.test(rowName(x)));
  const a=num(old?.averagePoints??old?.durchschnitt??old?.totalPoints),b=num(neu?.averagePoints??neu?.durchschnitt??neu?.totalPoints);
  $('summary-team-label').textContent=scope==='overall'?'Saison-Teamduell':'Teamduell';
